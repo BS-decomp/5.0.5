@@ -70,3 +70,93 @@ APK, verified with `sha256sum` and `stat -c %s` in `original/apk/` before commit
 | sha256 | `5139107c39a18757185d34d4e5aab62fa1e9545bc96190f55096e632144d6e23` |
 | zip entries | 838 (`exports/manifest.json`) |
 | Git limits | 50 MiB soft warning, 100 MiB hard reject per file — 57.6 MiB passes |
+
+### E2: AssetRipper 2.0.0 export, counts vs inventory
+
+Tool: AssetRipper `2.0.0`, asset `AssetRipper_linux_x64.tar.xz` (30 834 604 bytes,
+sha256 `6f5d4352d36795b944243eb3ec790ec37dbca6d6756e52605bc8616e042d384e`, matches the
+GitHub release digest), binary `tools-binaries/AssetRipper/AssetRipper.GUI.Free`,
+reported version `AssetRipper.GUI.Web 2.0.0+1ac666f47d8e9dedf96afb0b914c70d7656151ea`.
+
+2.0.0 ships only the web GUI: `--help` lists GUI options and no `--input`/`--output`, so the
+export was driven over HTTP on `127.0.0.1:18999` (`POST /LoadFolder`, then
+`POST /Export/UnityProject` with `Path=...`). No restart, no partial run: the log ends with
+`Finished post-export` and the export directory is 243 144 639 bytes / 264 MB on disk,
+10 322 files. Input `recovered/5.0.5/assets/bin/Data`, output
+`recovered/5.0.5/ripper-export/ExportedProject`, 2026-12-08T04:50:26Z →
+2026-12-08T04:51:40Z (74 s), 394 collections, 0 unparsed asset files.
+
+Export modes left at defaults: `ShaderExportMode: Dummy`, `SpriteExportMode: Yaml`,
+`ImageExportFormat: Png`, `ScriptExportMode: Hybrid`.
+
+Counting rule (`tools/count_export.py`): files are classified by content, not by name —
+`Mesh:`/`Sprite:` headers in the `.asset` YAML and importer type in the `.meta`
+(`TextureImporter`, `AudioImporter`, `TrueTypeFontImporter`, `TextScriptImporter`,
+`MonoImporter`). The rough `find` counts were wrong in three places: PNG-only textures,
+`.lua/.json/.bytes` counted as TextAssets, and `.unity` counted against 71 instead of 72.
+
+AssetRipper's own parse log matches the WS-2 inventory exactly before export: Mesh 3586,
+Texture2D 337, Sprite 7, Shader 66, Material 148, AudioClip 29, Font 5, TextAsset 20,
+MonoScript 799 assets / 796 unique names.
+
+| metric | expected | actual | delta | cause |
+|---|---|---|---|---|
+| scenes | 71 | 72 | +1 | boot scene from `mainData` (see below) |
+| meshes | 3586 | 3573 | −13 | 13 built-in meshes in `unity default resources` |
+| textures | 337 | 286 | −51 | 45 built-in + 2 built-in-extra sprites + 4 `Font Texture` inside Roboto TTFs |
+| sprites | 7 | 5 | −2 | built-in `UISprite`, `Background` |
+| shaders | 66 | 44 | −22 | 18 built-in (`unity default resources`) + 4 (`unity_builtin_extra`) |
+| materials | 148 | 141 | −7 | 6 built-in/embedded + 1 real loss (`Default-Diffuse`) |
+| audio | 29 | 29 | 0 | 17 mp3 + 12 wav |
+| fonts | 5 | 4 | −1 | built-in `Arial` |
+| textassets | 20 | 20 | 0 | — |
+| monoscript names | 796 | 681 | −115 | 109 DLL-backed types + 6 name-shadowed |
+
+Built-in collections behind the deficits: `unity default resources` (84 assets: Texture2D
+45, Shader 18, Mesh 13, Material 2 — `Font Material`, `Sprites-Default` — Font 1 (Arial),
+MonoBehaviour 1, MonoScript 4; stamped `4.6.4p4` while the game is `4.7.2f1`),
+`unity_builtin_extra` (4 shaders: `Normal-VertexLit`, `Normal-Diffuse`, `UI-Default`,
+`UI-DefaultFont`), and bundle `0000000000000000f000000000000000` (2 Texture2D + 2 Sprite:
+`UISprite`, `Background`).
+
+One real loss: material `Default-Diffuse` (`sharedassets50.assets`, pathID 2, built-in
+shader `Normal-Diffuse`). The log shows `Exporting 'Default-Diffuse'` (3245/4344), but no
+`.mat` exists on disk and no error was logged. Everything else missing is a built-in or
+embedded object that AssetRipper does not write as a project asset.
+
+The 115 missing MonoScript names are not losses either: 109 are declared in plugin DLLs
+(UnityEngine.UI, DOTween, …) and have no C# source anywhere in the APK, and 6 shadow a
+same-named `.cs` (`AssemblyInfo`, `BetterList`, `CircularBuffer`, `HttpResponseMessage`,
+`LeanClassPool`, `TaskCompletionSource`). All 223 script GUIDs referenced by the exported
+scenes/prefabs/assets resolve to an exported `.cs`; the 460 unused `.cs.meta` come from
+the hybrid script export.
+
+#### Scenes: why 72, and what the 72nd file is
+
+The export contains 72 `.unity` files and `ProjectSettings/EditorBuildSettings.asset` lists
+72 entries. Entry 0 is `Assets/Levels/tkfg7ti6jozMcw==.unity` — the boot scene, which is
+serialized inside `mainData` and has no `level*` file in `Data/`. Entries 1..71 map 1:1 and
+in order to `level0`..`level70` (`level0` → `u1#m6g==`, `level1` → `ulXv8A==` (largest:
+7740 YAML documents, 1998 GameObjects), `level70` → `Hot Knife/v1#1pfaHhI#H`). So the
+inventory figure of 71 is the number of `level*` files, not the number of scenes: the game
+has 72. Full mapping in `exports/ripper.json` → `level_map`.
+
+Names are opaque/base64-like and contain `=`, `#`, `+`; they decode to binary, not text.
+Folder names still carry the game mode (`Levels`, `Maps/BunnyHop`, `Maps/DeathRun`,
+`Maps/MiniGames`, …). Conclusion for issue No. 2: there is no separate encryption layer over
+the scene list — the obfuscation is in the asset file names themselves, and the build order
+is intact. No decryption was attempted in this stage.
+
+#### Shaders: 44 exported, 38 of them placeholders
+
+44 exported shaders = 66 game shaders − 22 built-in. Of the 44, only 6 carry real
+fixed-function text: `Mobile-Lightmap-Unlit`, `Mobile-Particle-Add`,
+`Mobile-Particle-Alpha-VertexLit`, `Mobile-Particle-Alpha`,
+`Particles Additive Culled`, `TextureSimple`. The other 38 (all of
+`Assets/Resources/shaders/Unlit - *`, `MADFINGER-*`, `WFX_S*`, `pb_*`,
+`Mobile-VertexLit*`, `DiffuseVertexColor`, `Unlit-Alpha`, `UnlitSolidColor`, `Shader.shader`)
+are `DummyShaderTextExporter` stubs with no shader code.
+
+This is the main WS-6 risk: those shaders exist in the APK only as compiled bytecode, and
+AssetRipper cannot decompile shader programs. Recovering them needs a separate path —
+decompiling the shader blobs from the bundles or substituting equivalent shaders by name.
