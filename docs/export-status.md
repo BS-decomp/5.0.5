@@ -160,3 +160,23 @@ are `DummyShaderTextExporter` stubs with no shader code.
 This is the main WS-6 risk: those shaders exist in the APK only as compiled bytecode, and
 AssetRipper cannot decompile shader programs. Recovering them needs a separate path —
 decompiling the shader blobs from the bundles or substituting equivalent shaders by name.
+
+## E3 — импорт в client/ и компиляция 2021.3.45f2
+
+- Импортирована копия `recovered/5.0.5/ripper-export/ExportedProject` (10 305 файлов,
+  5 020 `.meta`, 256 МиБ) в `client/`; `ProjectVersion.txt` переведён с `4.7.2f1`
+  на `2021.3.45f2 (88f88f591b2e)` до первого запуска.
+- Апгрейд/импорт: 2026-12-08 15:34–15:37, один проход (`-batchmode -quit`), затем
+  отдельные прогоны компиляции (см. `docs/unity2021-port.md`, §4).
+- Без libssl1.1 (Debian 13 → OpenSSL 3) Unity падает на Bee: `No usable version of
+  libssl was found`, exit 134. Рабочий запуск — с
+  `LD_LIBRARY_PATH=/home/vlal/libssl11/root/usr/lib/x86_64-linux-gnu`; система не менялась.
+- Профиль скриптинга: Mono, `apiCompatibilityLevel: 3` (.NET Framework), `allowUnsafeCode: 0`.
+- **`grep -c "error CS"` = 0** (лог `docs/logs/compile-final-20261208-1601.log`,
+  0 строк `Scripts have compiler errors`, финал `Exiting batchmode successfully now!`,
+  `Library/ScriptAssemblies/Assembly-CSharp.dll` 2 049 536 байт). Предупреждений 512 — не ошибки.
+- Динамика: 815 → 1071 (подключение `ugui`/`androidjni` открыло следующий слой) →
+  483 → 36 → 0. Триаж по категориям (a) артефакт / (b) удалённый API / (c) нет данных —
+  в `docs/unity2021-port.md`.
+- Ни один скрипт, компонент, коллайдер, GUID или `.meta` не удалён ради ошибки;
+  игровая логика не переписывалась.

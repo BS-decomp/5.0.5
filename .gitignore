@@ -10,3 +10,7 @@ __pycache__/
 **/.vs/
 *.suo
 tools-binaries/*.tar.xz
+client/UserSettings/
+docs/logs/
+logs/
+tmp/
