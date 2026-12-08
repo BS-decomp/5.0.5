@@ -23,3 +23,50 @@
 - Accept/reject behaviour was exercised: the first run rejected all 87 groups because the
   1-based assumption did not hold (`incomplete split groups (87)`), which is the intended
   loud failure. A missing part or a duplicated index raises the same exit 2.
+
+### E0 repository structure and APK baseline (verified)
+
+Organization convention, from `BS-decomp/.github` → `profile/README.md` (fetched
+2026-12-08 via raw.githubusercontent.com): every version repository carries
+`client/` (recovered Unity project), `original/` (reference material from the original
+release), `tools/` (scripts and editor tools), `docs/` (technical notes), and, where
+present, `AGENTS.md` with working rules in Russian. Repository names follow the game
+version. The profile README contains no other structural requirement: no naming rules for
+files inside `tools/` or `docs/`, no required docs set, no manifest format.
+
+Reference implementation `BS-decomp/3.7.0` (read through the GitHub API, nothing cloned or
+copied) matches this: `.gitignore`, `LICENSE`, `README.md`, `client/` (`Assets/`,
+`Packages/`, `ProjectSettings/`), `docs/` (11 notes including `export-status.md`),
+`original/apk/` with the APK committed (`com.rexetstudio.blockstrike-608.apk`,
+65 315 106 bytes, plain git object, no Git LFS), `tools/` (Python + PowerShell recovery
+scripts), and an extra `java/` directory that the convention does not mention. 3.7.0 has no
+`AGENTS.md` and no `.gitattributes`.
+
+Divergences found in this repository before the fix:
+
+- `AGENTS.md` was missing (profile README lists it, 3.7.0 also lacks it).
+- `README.md` was a thin stub: no "open the project" section, no `AGENTS.md` in the layout
+  table, and it claimed the APK was not committed. fixed: README now documents the target
+  editor 2021.3.45f2, how to open `client/`, the full layout, and the rights paragraph.
+- `.gitignore` ignored `original/apk/*.apk`, so the ground truth was absent from the
+  repository, while 3.7.0 commits its APK. fixed: the rule is gone; the APK is committed.
+- `original/README.md` said "not committed yet". fixed: it now states the file is
+  committed and why.
+- Two directories exist here that the convention does not name: `exports/` (generated
+  manifests, currently `manifest.json`, 116 823 bytes) and `recovered/` (unpacked APK
+  tree, git-ignored). Kept: `exports/manifest.json` is the input for every later step and
+  is reproducible from the APK, so it belongs in the repository; `recovered/` stays local.
+  Deviation noted, not a violation of the documented layout.
+
+Resulting top level: `AGENTS.md`, `README.md`, `LICENSE`, `.gitignore`, `client/`,
+`docs/`, `exports/`, `original/`, `tools/`, `recovered/` (ignored), `tools-binaries/`
+(ignored payloads).
+
+APK, verified with `sha256sum` and `stat -c %s` in `original/apk/` before committing:
+
+| check | value |
+|---|---|
+| size | 60 396 548 bytes |
+| sha256 | `5139107c39a18757185d34d4e5aab62fa1e9545bc96190f55096e632144d6e23` |
+| zip entries | 838 (`exports/manifest.json`) |
+| Git limits | 50 MiB soft warning, 100 MiB hard reject per file — 57.6 MiB passes |

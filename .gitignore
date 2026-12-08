@@ -10,7 +10,3 @@ __pycache__/
 **/.vs/
 *.suo
 tools-binaries/*.tar.xz
-
-# Temporary: the ground-truth APK is 57.6 MiB and this repository is public.
-# Committing it is an owner decision that has not been made yet.
-original/apk/*.apk
