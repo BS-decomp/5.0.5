@@ -88,9 +88,131 @@ msg='Lighting data asset is incompatible with the current Unity version.
 docs/logs/e8-probe-lda.log
 ```
 
-Unity 2021 only accepts lighting data it wrote itself (its binary
-`PreferBinarySerialization` blob); a text form has no version stamp and is
-refused. No workaround was applied: this is the blocker.
+### Container and version: tested and ruled out
+
+The "text has no version stamp" hypothesis was checked directly and is wrong.
+`AssetDatabase.ImportAsset` alone already turns the generated text file into
+Unity's own binary SerializedFile: 14384 bytes, head
+`0000000000000000...16000000...2e9d0000`, string table with the full
+`LightingDataAsset` type tree and the `2021.3.45f2` stamp. `isValid` stays
+`False` (`docs/logs/e8-diag7.log`, `e8-diag13.log`).
+
+Ruled out by measurement, on a scene with a genuine bake for comparison
+(genuine: 18416 bytes, `isValid=True`, 2 sub-objects `LightingDataAsset` +
+`LightProbes` localId `25800002`, name `LightingData`):
+
+* `EditorSettings.serializationMode = ForceBinary` +
+  `ForceReserializeAssets(ReserializeAssetsAndMetadata)` + `SaveAssets`:
+  file already binary, byte-identical size and head, `isValid=False`.
+  Mode restored to `ForceText` afterwards (`docs/logs/e8-diag7.log`).
+* `m_LightmapsMode` 0 vs 1 — no change (`e8-diag9.log`).
+* non-zero `m_BakedAmbientProbeInLinear` (`sh[0..2]`) — no change (`e8-diag9.log`).
+* explicit `m_Name: LightingData` — no change (`e8-diag9.log`).
+* `.meta mainObjectFileID` 0 -> 112000000 (as on a baked asset) — no change
+  (`e8-diag12.log`).
+* `m_LightProbes` PPtr to the baked probes asset, and a self-contained
+  multi-document file with its own `LightProbes` object (20232 bytes, 3
+  objects, probes strings present) — no change (`e8-diag13.log`).
+
+Type-tree diff against the genuine asset: identical field names, the genuine
+one additionally carries the embedded `LightProbes` / `LightProbeData` /
+`ProbeSetTetrahedralization` / `LightProbeOcclusion` blocks. Adding them to the
+YAML changed nothing.
+
+### serializedVersion: checked, applied, not the discriminator
+
+A text reference asset cannot be produced for class 1120: with
+`serializationMode=ForceText` a bake still writes a binary file (18416 bytes,
+head `0000...`) and `ForceReserializeAssets` on a copy leaves it binary too
+(18404 bytes). The class is force-binary, so its `serializedVersion` directives
+are not observable in any YAML file.
+
+They are observable through their effect. Our generator writes zero
+`serializedVersion` directives (measured: `svCount=0` on the generated text),
+i.e. Unity reads the object as version 1. Adding `serializedVersion: v` at the
+root for v=1..12 makes the imported asset grow from 14384 to 14736 bytes for
+v>=2 and stay exactly at 14736 for v=2..12. The delta is 352 bytes = 22
+renderers x 16 bytes, i.e. the versioned `explicitProbeSetHash` layout is
+parsed only from v>=2. So the directive is read and applied, not ignored, and
+12 is the top of any plausible version range for this class.
+
+Result over those variants (`docs/logs/e8-ref2b.log`): 37 variants
+(root v1..12, root+nested v1..12, `m_EnlightenDataVersion` 0..12) —
+`isValid=False` in all of them, message unchanged, and no
+"serializedVersion newer than supported" warning anywhere in the log.
+
+We also supplied the value fields our generator never wrote, which a genuine
+bake has: `m_EnlightenSceneMapping` (empty maps), `m_EnlightenSceneMappingRendererIDs`,
+`m_EnlightenData`, `m_EnlightenDataVersion` 0..8, `m_Lights`/`m_LightBakingOutputs`,
+`m_BakedReflectionProbe*` arrays. 14 further variants, all `isValid=False`
+(`docs/logs/e8-ref3.log`). The lights struct does get stored (file grows
+14384 -> 14420), so the fields are accepted.
+
+### Control experiment: same data, our container still rejected
+
+Owner-approved tie-breaker: bake a throwaway scene (`Assets/_E8Ctrl`, deleted
+after the run), keep the honest asset, then feed **our** generator the same
+data — same texture, same lightmap index, same scale/offset, same renderer —
+and put our asset in its place (`docs/logs/e8-ctrl1.log`).
+
+| | honest bake | our generator, same data |
+|---|---|---|
+| size | 18416 | 12368 |
+| sha256 (first 16 hex) | `29af5c0a3e57964e` | `284db69c19480891` |
+| `isValid` | **True** | **False** |
+| lightmaps read | 1 | 1 |
+| texture | `Lightmap-0_comp_light.exr` | the same one |
+| renderer | id 1044219200, index 0, ST (0.9523577, 0.9523577, -0.00386254, -0.00386254) | identical values written |
+
+Values are identical and the lightmap list still parses (`lightmaps=1`, the
+texture resolves), yet the verdict is False. So the generator does not lose
+values — it loses structure: the bake-internal part (embedded `LightProbes`
+object, Enlighten data, light outputs) that only the baker writes.
+
+Decision: stop authoring `LightingDataAsset`; bind the recovered atlases at
+runtime instead (next section).
+
+## 3b. Runtime binding (chosen route)
+
+Editor side — `Assets/Editor/BSRecovery/LightmapBinderTool.cs`, menu items
+`Tools/BS Recovery/Lightmaps/Build Runtime Binding`,
+`... (selected scene)`, `... Verify Runtime Binding`; the same code paths are
+reachable headless (`HeadlessBuildAll`, `HeadlessBuildOne`, `HeadlessVerify`).
+Source of truth is `tools/lightmaps/manifest.json` and its `lightmapsMode`,
+never guesses. For every scene with lightmaps it:
+
+* resolves each manifest renderer through `GlobalObjectId.targetObjectId` and
+  stores a stable hierarchy path (`Root/Child/Leaf`, `[n]` for same-named
+  siblings), the renderer type, `lightmapIndex` and `lightmapScaleOffset`;
+* writes `LightmapBinding.asset` next to the scene, holding the atlas textures
+  in slot order — those texture references are what puts the atlases into the
+  build;
+* adds exactly one `LightmapBinder` object to the scene and saves it through
+  `EditorSceneManager`; no existing component, scene object or GUID is touched.
+
+Runtime side — `Assets/Binding/LightmapBinder.cs` (`Awake`, i.e. before the
+first frame) sets `LightmapSettings.lightmapsMode` and
+`LightmapSettings.lightmaps` from the asset, resolves each stored path and
+assigns `lightmapIndex` / `lightmapScaleOffset`. With no binding it returns
+immediately and logs nothing. One log line per scene:
+`[LightmapBinder] <scene> atlases= renderers= applied= missing= badIndex= mismatched=0`.
+
+Numbers, fresh sessions:
+
+* build: `scenes=70 atlases=70 renderers=5165 errors=0`
+  (`docs/logs/e8-bind-all.log`);
+* verify: 70 scenes with a binding, atlases 70/70, `found=5165/5165`,
+  `missing=0`, `indexBad=0`, `offsetBad=0`, `ok=True`
+  (`exports/lightmap-bind-verify.json`, `docs/logs/e8-bind-verify2.log`);
+* runtime code path executed on two real scenes: `ulXv8A==` 22/22 and
+  `Maps/Others/Office/uFbn7N6M` 178/178 applied, `missing=0`, atlas =
+  `LightmapFar-0.png` from the APK (`docs/logs/e8-bind-runtime-test.log`);
+* Android: `-buildTarget Android`, `apis=OpenGLES3`, `gles3Only=True`, vulkan
+  absent, 46 shaders / 328 passes / 0 errors, `error CS` 0
+  (`exports/e8-pipeline.json`, `docs/logs/e8-bind-android-audit.log`).
+
+Left open: whether the engine renders these atlases exactly as 5.x did — the
+visual check is WS-11.
 
 ### Renderer mapping is already proven
 
@@ -241,8 +363,10 @@ bound lightmap in the manifest.
 
 ## 7. Unknown / open
 
-* `LightingDataAsset` cannot be authored by the editor → binding blocked
-  (exact error in §3). Next step needs a decision outside this stage's rule.
+* `LightingDataAsset` cannot be authored by the editor (control experiment in
+  §3), so binding goes through `LightmapBinding` + `LightmapBinder` (§3b); the
+  engine never sees a `LightingDataAsset` for these scenes.
+* Renderers whose APK `lightmapIndex` is 255 stay unbound by design.
 * `BoxRoad` has one lightmap but 0 manifest renderers (the atlas is shared with
   `50Traps`); its renderers stay unbound.
 * GraphicsSettings (class 30) is undecodable, so lightmap stripping/encoding

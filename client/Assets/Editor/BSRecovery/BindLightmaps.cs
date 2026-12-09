@@ -45,6 +45,7 @@ namespace BSRecovery
         {
             public string level;
             public string scenePath;
+            public int lightmapsMode;
             public int rendererCount;
             public int boundRenderers;
             public LightmapEntry[] lightmaps;

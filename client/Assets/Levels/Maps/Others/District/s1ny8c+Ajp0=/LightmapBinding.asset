@@ -1,0 +1,619 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14bf3340015fffa32bc40b63dafd6abd, type: 3}
+  m_Name: LightmapBinding
+  m_EditorClassIdentifier: 
+  scenePath: Assets/Levels/Maps/Others/District/s1ny8c+Ajp0=.unity
+  lightmapsMode: 0
+  atlases:
+  - {fileID: 2800000, guid: ffe0bbc9b9b562c47a9d86ba6a3083b4, type: 3}
+  entries:
+  - path: Wall/Wall[49]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.080078, y: 0.080078, z: 0.73668, w: 0.446641}
+  - path: Props/Barrel[13]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.901695, w: 0.638023}
+  - path: Wall/Wall[26]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.081055, y: 0.081055, z: 0.657559, w: 0.446621}
+  - path: Props/Barrel[8]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.874352, w: 0.638023}
+  - path: Wall/Wall[53]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.124023, y: 0.124023, z: -0.00248, w: 0.816855}
+  - path: Props/Box[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.027344, y: 0.027344, z: 0.93207, w: 0.143008}
+  - path: Wall/Wall[43]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.108398, y: 0.108398, z: 0.26834, w: 0.353301}
+  - path: Wall/Wall[52]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.094727, y: 0.094727, z: 0.375059, w: 0.828184}
+  - path: Wall/Wall[60]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.077148, y: 0.077148, z: 0.808027, w: 0.174238}
+  - path: Floor/Floor[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.152344, y: 0.152344, z: 0.267461, w: 0.172734}
+  - path: Wall/Wall[35]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.070312, y: 0.070312, z: 0.625547, w: 0.535703}
+  - path: Wall/Wall[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.061523, y: 0.061523, z: 0.941152, w: 0.535879}
+  - path: Props/Door[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.013672, y: 0.013672, z: 0.125703, w: 0.796602}
+  - path: Floor/Floor[23]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.175781, y: 0.175781, z: 0.174219, w: -0.003516}
+  - path: Props/Barrel[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.847008, w: 0.638023}
+  - path: Wall/Wall[41]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.098633, y: 0.098633, z: 0.37498, w: 0.543926}
+  - path: Wall/Wall[61]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.050781, y: 0.050781, z: 0.615195, w: 0.684531}
+  - path: Props/Box[5]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.036133, y: 0.036133, z: 0.960215, w: -0.000723}
+  - path: Props/Barrel[14]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.819664, w: 0.638023}
+  - path: Floor/Floor[6]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.107422, y: 0.107422, z: 0.416797, w: 0.173633}
+  - path: Floor/Floor[15]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.554961, w: 0.159453}
+  - path: Props/Box[14]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.016602, y: 0.016602, z: 0.646152, w: 0.159824}
+  - path: Wall/Wall[5]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.074219, y: 0.074219, z: 0.473125, w: 0.706523}
+  - path: Wall/Wall[63]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.067383, y: 0.067383, z: 0.548457, w: 0.666621}
+  - path: Floor/Floor[22]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.128906, y: 0.128906, z: -0.002578, w: 0.937852}
+  - path: Wall/Wall[48]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.115234, y: 0.115234, z: 0.139297, w: 0.627578}
+  - path: Props/Barrel[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.79232, w: 0.638023}
+  - path: Wall/Wall[42]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.128906, y: 0.128906, z: -0.002578, w: 0.690781}
+  - path: Props/Box[6]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.020508, y: 0.020508, z: 0.120684, w: 0.895098}
+  - path: Wall/Wall[22]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.121094, y: 0.121094, z: 0.13918, w: 0.283711}
+  - path: Floor/Floor[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.092773, y: 0.092773, z: 0.883887, w: 0.173926}
+  - path: Floor/Floor[7]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.117188, y: 0.117188, z: 0.816016, w: 0.141211}
+  - path: Wall/Wall[36]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.067383, y: 0.067383, z: 0.548457, w: 0.600215}
+  - path: Floor/Floor[8]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.108398, y: 0.108398, z: 0.888457, w: 0.248809}
+  - path: Props/Box[19]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.020508, y: 0.020508, z: 0.120684, w: 0.861895}
+  - path: Floor/Floor[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.134766, y: 0.134766, z: 0.520742, w: 0.173086}
+  - path: Props/Barrel[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.764977, w: 0.638023}
+  - path: Floor/Floor[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.074219, y: 0.074219, z: 0.473125, w: 0.908672}
+  - path: Props/Box[23]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.019531, y: 0.019531, z: 0.59043, w: 0.159766}
+  - path: Props/Door[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.013672, y: 0.013672, z: 0.125703, w: 0.785859}
+  - path: Wall/Wall[37]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.101563, y: 0.101562, z: 0.472578, w: 0.535078}
+  - path: Ceiling/Ceiling[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.058594, y: 0.058594, z: 0.42168, w: 0.160938}
+  - path: Wall/Wall[54]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.092773, y: 0.092773, z: 0.472754, w: 0.446387}
+  - path: Floor/Floor[21]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.165039, y: 0.165039, z: 0.508418, w: -0.003301}
+  - path: Wall/Wall[13]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.03418, y: 0.03418, z: 0.960254, w: 0.141895}
+  - path: Floor/Floor[19]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.023438, y: 0.023438, z: 0.746602, w: 0.150898}
+  - path: Props/Box[12]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.013672, y: 0.013672, z: 0.125703, w: 0.693086}
+  - path: Wall/Wall[59]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.09668, y: 0.09668, z: 0.37502, w: 0.640645}
+  - path: Props/Door[5]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.013672, y: 0.013672, z: 0.125703, w: 0.775117}
+  - path: Wall/Wall[55]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.107422, y: 0.107422, z: 0.268359, w: 0.773242}
+  - path: Props/Box[11]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.023438, y: 0.023438, z: 0.793477, w: 0.150898}
+  - path: Props/Box[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.016602, y: 0.016602, z: 0.628574, w: 0.159824}
+  - path: Wall/Wall[24]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.073242, y: 0.073242, z: 0.890137, w: 0.446777}
+  - path: Wall/Wall[16]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.107422, y: 0.107422, z: 0.268359, w: 0.66875}
+  - path: Floor/Floor[12]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.063477, y: 0.063477, z: 0.548535, w: 0.963574}
+  - path: Wall/Wall[45]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.155273, y: 0.155273, z: 0.66877, w: -0.003105}
+  - path: Wall/Wall[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.145508, y: 0.145508, z: -0.00291, w: 0.172871}
+  - path: Floor/Floor[17]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.074219, y: 0.074219, z: 0.348125, w: 0.160625}
+  - path: Wall/Wall[38]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.12207, y: 0.12207, z: 0.13916, w: 0.401855}
+  - path: Floor/Floor[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.056641, y: 0.056641, z: 0.684414, w: 0.60043}
+  - path: Ceiling/Ceiling[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.03125, y: 0.03125, z: 0.479844, w: 0.161484}
+  - path: Floor/Floor[9]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.131836, y: 0.131836, z: 0.138965, w: 0.173145}
+  - path: Floor/Floor[25]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.116211, y: 0.116211, z: 0.139277, w: 0.933223}
+  - path: Props/Box[15]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.020508, y: 0.020508, z: 0.120684, w: 0.84041}
+  - path: Wall/Wall[23]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.107422, y: 0.107422, z: 0.268359, w: 0.563281}
+  - path: Wall/Wall[34]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.110352, y: 0.110352, z: 0.139395, w: 0.734121}
+  - path: Props/Box[18]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.023438, y: 0.023438, z: 0.722188, w: 0.150898}
+  - path: Props/Box[13]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.016602, y: 0.016602, z: 0.610996, w: 0.159824}
+  - path: Wall/Wall[57]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.06543, y: 0.06543, z: 0.548496, w: 0.733066}
+  - path: Wall/Wall[25]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.091797, y: 0.091797, z: 0.790156, w: 0.353633}
+  - path: Wall/Wall[11]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.104492, y: 0.104492, z: 0.374863, w: 0.353379}
+  - path: Wall/Wall[64]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.070312, y: 0.070312, z: 0.473203, w: 0.842344}
+  - path: Props/Door[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.013672, y: 0.013672, z: 0.125703, w: 0.764375}
+  - path: Props/Box[27]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.020508, y: 0.020508, z: 0.120684, w: 0.878496}
+  - path: Floor/Floor[13]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.066406, y: 0.066406, z: 0.875625, w: 0.535781}
+  - path: Wall/Wall[66]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.110352, y: 0.110352, z: 0.268301, w: 0.24877}
+  - path: Props/Box[17]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.017578, y: 0.017578, z: 0.120742, w: 0.911758}
+  - path: Wall/Wall[6]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.081055, y: 0.081055, z: 0.728848, w: 0.17416}
+  - path: Props/Door[6]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.013672, y: 0.013672, z: 0.125703, w: 0.753633}
+  - path: Wall/Wall[17]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.05957, y: 0.05957, z: 0.818145, w: 0.535918}
+  - path: Wall/Wall[32]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.046875, y: 0.046875, z: 0.615273, w: 0.637734}
+  - path: Wall/Wall[20]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.106445, y: 0.106445, z: 0.479316, w: 0.248848}
+  - path: Wall/Wall[46]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.095703, y: 0.095703, z: 0.375039, w: 0.735391}
+  - path: Wall/Wall[29]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.070312, y: 0.070312, z: 0.614805, w: 0.600156}
+  - path: Props/Box[26]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.030273, y: 0.030273, z: 0.615605, w: 0.735723}
+  - path: Wall/Wall[56]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.092773, y: 0.092773, z: 0.880957, w: 0.353613}
+  - path: Props/Box[7]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.021484, y: 0.021484, z: 0.186094, w: 0.981016}
+  - path: Props/Box[22]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.012695, y: 0.012695, z: 0.125723, w: 0.707754}
+  - path: Props/Barrel[12]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.737633, w: 0.638023}
+  - path: Wall/Wall[28]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.105469, y: 0.105469, z: 0.268398, w: 0.87875}
+  - path: Wall/Wall[58]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.104492, y: 0.104492, z: 0.582871, w: 0.248887}
+  - path: Wall/Wall[10]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.036133, y: 0.036133, z: 0.963145, w: 0.44752}
+  - path: Wall/Wall[69]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.181641, y: 0.181641, z: -0.003633, w: -0.003633}
+  - path: Wall/Wall[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.071289, y: 0.071289, z: 0.473184, w: 0.772012}
+  - path: Props/Barrel[7]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.710289, w: 0.638023}
+  - path: Wall/Wall[47]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.102539, y: 0.102539, z: 0.690332, w: 0.353418}
+  - path: Wall/Wall[9]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.105469, y: 0.105469, z: 0.37582, w: 0.248867}
+  - path: Wall/Wall[62]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.078125, y: 0.078125, z: 0.814844, w: 0.44668}
+  - path: Wall/Wall[65]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.132812, y: 0.132812, z: -0.002656, w: 0.443633}
+  - path: Wall/Wall[51]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.133789, y: 0.133789, z: -0.002676, w: 0.312754}
+  - path: Wall/Wall[21]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.103516, y: 0.103516, z: 0.68543, w: 0.248906}
+  - path: Props/Box[8]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.036133, y: 0.036133, z: 0.960215, w: 0.071543}
+  - path: Props/Box[28]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.016602, y: 0.016602, z: 0.251621, w: 0.539707}
+  - path: Props/Box[21]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.021484, y: 0.021484, z: 0.141172, w: 0.981016}
+  - path: Wall/Wall[14]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.094727, y: 0.094727, z: 0.597656, w: 0.355469}
+  - path: Props/Box[16]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.017578, y: 0.017578, z: 0.251602, w: 0.521133}
+  - path: Floor/Floor[14]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.51084, w: 0.159277}
+  - path: Props/Barrel[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.615562, w: 0.965172}
+  - path: Wall/Wall[18]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.113281, y: 0.113281, z: 0.139336, w: 0.519219}
+  - path: Floor/Floor[11]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.051758, y: 0.051758, z: 0.741152, w: 0.600527}
+  - path: Wall/Wall[7]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.65375, w: 0.174258}
+  - path: Wall/Wall[30]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.050781, y: 0.050781, z: 0.548789, w: 0.914023}
+  - path: Wall/Wall[19]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.103516, y: 0.103516, z: 0.786992, w: 0.248906}
+  - path: Ceiling/Ceiling[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.054688, y: 0.054688, z: 0.897344, w: 0.600469}
+  - path: Floor/Floor[18]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.049805, y: 0.049805, z: 0.792949, w: 0.600566}
+  - path: Wall/Wall[68]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.058594, y: 0.058594, z: 0.548633, w: 0.797656}
+  - path: Floor/Floor[24]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.125977, y: 0.125977, z: 0.139082, w: 0.842207}
+  - path: Wall/Wall[33]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.078125, y: 0.078125, z: 0.548242, w: 0.535547}
+  - path: Props/Box[10]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.023438, y: 0.023438, z: 0.769063, w: 0.150898}
+  - path: Wall/Wall[39]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.061523, y: 0.061523, z: 0.757559, w: 0.535879}
+  - path: Props/Door[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.013672, y: 0.013672, z: 0.125703, w: 0.742891}
+  - path: Wall/Wall[44]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.146484, y: 0.146484, z: 0.81543, w: -0.00293}
+  - path: Props/Barrel[9]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.615562, w: 0.931969}
+  - path: Floor/Floor[16]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.046875, y: 0.046875, z: 0.952187, w: 0.600625}
+  - path: Props/Box[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.030273, y: 0.030273, z: 0.963262, w: 0.48377}
+  - path: Wall/Wall[40]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.099609, y: 0.099609, z: 0.374961, w: 0.44625}
+  - path: Props/Box[25]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.020508, y: 0.020508, z: 0.120684, w: 0.818926}
+  - path: Props/Box[24]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.03418, y: 0.03418, z: 0.960254, w: 0.107715}
+  - path: Wall/Wall[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.055664, y: 0.055664, z: 0.842637, w: 0.600449}
+  - path: Wall/Wall[12]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.107422, y: 0.107422, z: 0.268359, w: 0.457812}
+  - path: Props/Barrel[5]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.615562, w: 0.898766}
+  - path: Wall/Wall[67]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.048828, y: 0.048828, z: 0.661133, w: 0.637695}
+  - path: Props/Box[20]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.025391, y: 0.025391, z: 0.52293, w: 0.222148}
+  - path: Wall/Wall[27]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.058594, y: 0.058594, z: 0.548633, w: 0.85625}
+  - path: Wall/Wall[50]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.094727, y: 0.094727, z: 0.563535, w: 0.446348}
+  - path: Props/Box[9]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.036133, y: 0.036133, z: 0.960215, w: 0.03541}
+  - path: Wall/Wall[31]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.166016, y: 0.166016, z: 0.346289, w: -0.00332}
+  - path: Wall/Wall[15]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.09375, y: 0.09375, z: 0.375078, w: 0.920977}
+  - path: Floor/Floor[5]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.121094, y: 0.121094, z: 0.47707, w: 0.353047}
+  - path: Props/Door[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.013672, y: 0.013672, z: 0.125703, w: 0.732148}
+  - path: Props/Box[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.014648, y: 0.014648, z: 0.125684, w: 0.721387}
+  - path: Floor/Floor[10]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.072266, y: 0.072266, z: 0.473164, w: 0.635273}
+  - path: Wall/Wall[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.063477, y: 0.063477, z: 0.69502, w: 0.53584}
+  - path: Floor/Floor[20]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.050781, y: 0.050781, z: 0.670859, w: 0.150352}
+  - path: Props/Barrel[11]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.615562, w: 0.865562}
+  - path: Props/Barrel[6]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.615562, w: 0.832359}
+  - path: Props/Box[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.021484, y: 0.021484, z: 0.163633, w: 0.981016}
+  - path: Props/Barrel[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.615562, w: 0.799156}
+  - path: Props/Barrel[10]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.033203, y: 0.033203, z: 0.615562, w: 0.765953}
+  - path: Wall/Wall[8]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.139648, y: 0.139648, z: -0.002793, w: 0.573379}
