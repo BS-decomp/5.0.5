@@ -15,3 +15,5 @@ docs/logs/
 logs/
 tmp/
 tools-binaries/
+backups/
+exports/ripper.log
