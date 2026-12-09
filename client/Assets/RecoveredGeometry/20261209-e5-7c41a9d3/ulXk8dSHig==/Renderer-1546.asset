@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Renderer-1546
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 30
+    topology: 0
+    firstVertex: 0
+    vertexCount: 20
+    localAABB:
+      m_Center: {x: 3.5, y: -2.3, z: 4.5}
+      m_Extent: {x: 67, y: 2.45, z: 65}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes:
+  m_RootBoneNameHash: 0
+  m_MeshCompression: 0
+  m_StreamCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexBuffer: 0200010000000200030001000600050004000600070005000a00090008000a000b0009000e000d000c000e000f000d00120011001000120013001100
+  m_VertexData:
+    m_CurrentChannels: 63
+    m_VertexCount: 20
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 1
+      dimension: 4
+    - stream: 0
+      offset: 20
+      format: 2
+      dimension: 1
+    - stream: 0
+      offset: 24
+      format: 1
+      dimension: 2
+    - stream: 0
+      offset: 28
+      format: 1
+      dimension: 2
+    - stream: 0
+      offset: 32
+      format: 1
+      dimension: 4
+    m_Streams:
+    - channelMask: 63
+      offset: 0
+      stride: 40
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    m_DataSize: 800
+    _typelessdata: 00007ec29a99193e00008b4200002fbb0a370000ffffffff30589149c639713700bc0000000000bc00008d429a99193e00008b4200002fbb0a370000ffffffff00009149963b713700bc0000000000bc000056c2000098c000006e4200002fbb0a370000ffffffffc0570000ec39253700bc0000000000bc00007242000098c000006e4200002fbb0a370000ffffffff00490000703b243700bc0000000000bc00007ec29a99193e000072c20ab72fbb00000000ffffffff91490000c739d8332fbb0a37000000bc00007ec29a99193e00008b420ab72fbb00000000ffffffff91491058c63971372fbb0a37000000bc000056c2000098c000004ac20ab72fbb00000000ffffffff00000049ed3939342fbb0a37000000bc000056c2000098c000006e420ab72fbb00000000ffffffff00008057ec3925372fbb0a37000000bc00008d429999193e000072c200002fbb0ab70000ffffffff00000000973bd83300bc0000000000bc00007ec29a99193e000072c200002fbb0ab70000ffffffff30580000c739d83300bc0000000000bc00007242000098c000004ac200002fbb0ab70000ffffffff00499149713b383400bc0000000000bc000056c2000098c000004ac200002fbb0ab70000ffffffffc0579149ed39393400bc0000000000bc00008d429a99193e00008b420a372fbb00000000ffffffff00001058963b71372fbb0ab7000000bc00008d429999193e000072c20a372fbb00000000ffffffff00000000973bd8332fbb0ab7000000bc00007242000098c000006e420a372fbb00000000ffffffff91498057703b24372fbb0ab7000000bc00007242000098c000004ac20a372fbb00000000ffffffff91490049713b38342fbb0ab7000000bc000056c2000098c000006e42000000bc00000000ffffffff2057e056ec39253700bc0000000000bc00007242000098c000006e42000000bc00000000ffffffff0000e056703b243700bc0000000000bc000056c2000098c000004ac2000000bc00000000ffffffff20570000ed39393400bc0000000000bc00007242000098c000004ac2000000bc00000000ffffffff00000000713b383400bc0000000000bc

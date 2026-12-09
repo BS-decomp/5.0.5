@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Renderer-1327
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 30
+    topology: 0
+    firstVertex: 0
+    vertexCount: 20
+    localAABB:
+      m_Center: {x: -4.5, y: -1.25, z: 35}
+      m_Extent: {x: 2, y: 0.25, z: 11.5}
+  - serializedVersion: 2
+    firstByte: 60
+    indexCount: 6
+    topology: 0
+    firstVertex: 0
+    vertexCount: 6
+    localAABB:
+      m_Center: {x: -4.5, y: -1, z: 35}
+      m_Extent: {x: 1.5, y: 0, z: 11.5}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes:
+  m_RootBoneNameHash: 0
+  m_MeshCompression: 0
+  m_StreamCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexBuffer: 0200010000000200030001000600050004000600070005000a00090008000a000b0009000e000d000c000e000f000d00120011001000120013001100020003000000020005000300
+  m_VertexData:
+    m_CurrentChannels: 63
+    m_VertexCount: 26
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 1
+      dimension: 4
+    - stream: 0
+      offset: 20
+      format: 2
+      dimension: 1
+    - stream: 0
+      offset: 24
+      format: 1
+      dimension: 2
+    - stream: 0
+      offset: 28
+      format: 1
+      dimension: 2
+    - stream: 0
+      offset: 32
+      format: 1
+      dimension: 4
+    m_Streams:
+    - channelMask: 63
+      offset: 0
+      stride: 40
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    m_DataSize: 1040
+    _typelessdata: 0000d0c0000080bf0000bc410000003c00000000ffffffff80c6e04d8833ea3a003c0000000000bc0000c0c0000080bf0000bc410000003c00000000ffffffff00c6e04d8833ef3a003c0000000000bc0000d0c0000080bf00003a420000003c00000000ffffffff80c6d051e935ea3a003c0000000000bc0000c0c0000080bf00003a420000003c00000000ffffffff00c6d051e935ef3a003c0000000000bc000040c0000080bf0000bc410000003c00000000ffffffff00c2e04d8833133b003c0000000000bc000020c0000080bf0000bc410000003c00000000ffffffff00c1e04d8833193b003c0000000000bc000040c0000080bf00003a420000003c00000000ffffffff00c2d051e935133b003c0000000000bc000020c0000080bf00003a420000003c00000000ffffffff00c1d051e935193b003c0000000000bc000020c0000080bf00003a42003c000000000000ffffffffc04d00388833253b00000000003c00bc000020c0000080bf0000bc41003c000000000000ffffffff00000038e935253b00000000003c00bc000020c00000c0bf00003842003c000000000000ffffffffa04d00009f331f3b00000000003c00bc000020c00000c0bf0000c041003c000000000000ffffffff00380000dd351f3b00000000003c00bc000020c00000c0bf00003842000000bc00000000ffffffff0000804d8833663b00bc0000000000bc000020c00000c0bf0000c041000000bc00000000ffffffff00000000d135663b00bc0000000000bc0000d0c00000c0bf00003842000000bc00000000ffffffff0044804d8833363b00bc0000000000bc0000d0c00000c0bf0000c041000000bc00000000ffffffff00440000d135363b00bc0000000000bc0000d0c00000c0bf0000384200bc000000000000ffffffff00380000dd352b3b0000000000bc00bc0000d0c00000c0bf0000c04100bc000000000000ffffffffa04d00009f332b3b0000000000bc00bc0000d0c0000080bf00003a4200bc000000000000ffffffff00000038e935313b0000000000bc00bc0000d0c0000080bf0000bc4100bc000000000000ffffffffc04d00388833313b0000000000bc00bc0000c0c0000080bf0000bc410000003c00000000ffffffff00c6e04d8833ef3a003c0000000000bc0000d0c0000080bf00003a420000003c00000000ffffffff80c6d051e935ea3a003c0000000000bc0000c0c0000080bf00003a420000003c00000000ffffffff00c6d051e935ef3a003c0000000000bc000040c0000080bf0000bc410000003c00000000ffffffff00c2e04d8833133b003c0000000000bc000020c0000080bf0000bc410000003c00000000ffffffff00c1e04d8833193b003c0000000000bc000040c0000080bf00003a420000003c00000000ffffffff00c2d051e935133b003c0000000000bc

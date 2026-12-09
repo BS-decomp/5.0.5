@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Renderer-2215
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 6
+    topology: 0
+    firstVertex: 0
+    vertexCount: 4
+    localAABB:
+      m_Center: {x: 26.100004, y: 1.75, z: 14.500003}
+      m_Extent: {x: 0, y: 0.75, z: 0.5}
+  - serializedVersion: 2
+    firstByte: 12
+    indexCount: 24
+    topology: 0
+    firstVertex: 0
+    vertexCount: 16
+    localAABB:
+      m_Center: {x: 26.050003, y: 1.75, z: 14.500003}
+      m_Extent: {x: 0.050001144, y: 0.75, z: 0.5}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes:
+  m_RootBoneNameHash: 0
+  m_MeshCompression: 0
+  m_StreamCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexBuffer: 020001000000020003000100000001000200010003000200040005000600050007000600080009000a0009000b000a000c000d000e000d000f000e00
+  m_VertexData:
+    m_CurrentChannels: 63
+    m_VertexCount: 20
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 1
+      dimension: 4
+    - stream: 0
+      offset: 20
+      format: 2
+      dimension: 1
+    - stream: 0
+      offset: 24
+      format: 1
+      dimension: 2
+    - stream: 0
+      offset: 28
+      format: 1
+      dimension: 2
+    - stream: 0
+      offset: 32
+      format: 1
+      dimension: 4
+    m_Streams:
+    - channelMask: 63
+      offset: 0
+      stride: 40
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    m_DataSize: 800
+    _typelessdata: cfccd041000020400300704100bc000002800000ffffffff0000003cea3b0a360200000000bc00bccfccd0410000803f0300704100bc000002800000ffffffff07800080fb3b0a360200000000bc00bccfccd041000020400300604100bc000002800000ffffffff003c003cea3bf4350200000000bc00bccfccd0410000803f0300604100bc000002800000ffffffffff3b0080fb3bf4350200000000bc00bc0100d0410000803f030070410200000000bc0000ffffffff00000000fb3b0d36003c0000020000bc0100d04100002040030070410200000000bc0000ffffffff0000003eea3b0d36003c0000020000bccfccd0410000803f030070410200000000bc0000ffffffff662e0000fb3b0b36003c0000020000bccfccd04100002040030070410200000000bc0000ffffffff662e003eea3b0b36003c0000020000bc0100d0410000204003007041008000bc00000000ffffffff0000662ef53b13360200000000bc00bc0100d0410000204003006041008000bc00000000ffffffff003c662eea3b13360200000000bc00bccfccd0410000204003007041008000bc00000000ffffffff00000000f53b11360200000000bc00bccfccd0410000204003006041008000bc00000000ffffffff003c0000ea3b11360200000000bc00bc0100d041000020400300604102800000003c0000ffffffff662e003efb3b103600bc0000028000bc0100d0410000803f0300604102800000003c0000ffffffff662e0000ea3b103600bc0000028000bccfccd041000020400300604102800000003c0000ffffffff0000003efb3b0e3600bc0000028000bccfccd0410000803f0300604102800000003c0000ffffffff00000000ea3b0e3600bc0000028000bc0100d0410000803f030060410000003c00000000ffffffff0000662ef53b163602800000003c00bc0100d0410000803f030070410000003c00000000ffffffff003c662eea3b163602800000003c00bccfccd0410000803f030060410000003c00000000ffffffff00000000f53b143602800000003c00bccfccd0410000803f030070410000003c00000000ffffffff003c0000ea3b143602800000003c00bc

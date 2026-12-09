@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Renderer-2178
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 18
+    topology: 0
+    firstVertex: 0
+    vertexCount: 12
+    localAABB:
+      m_Center: {x: 48.500008, y: 6, z: -1.9999975}
+      m_Extent: {x: 0.5000038, y: 2, z: 4.000001}
+  - serializedVersion: 2
+    firstByte: 36
+    indexCount: 6
+    topology: 0
+    firstVertex: 0
+    vertexCount: 4
+    localAABB:
+      m_Center: {x: 48.00001, y: 3.5, z: -4.999998}
+      m_Extent: {x: 0, y: 0.5, z: 1.0000002}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes:
+  m_RootBoneNameHash: 0
+  m_MeshCompression: 0
+  m_StreamCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexBuffer: 0200010000000200030001000600050004000600070005000a00090008000a000b000900020001000000020003000100
+  m_VertexData:
+    m_CurrentChannels: 63
+    m_VertexCount: 16
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 1
+      dimension: 4
+    - stream: 0
+      offset: 20
+      format: 2
+      dimension: 1
+    - stream: 0
+      offset: 24
+      format: 1
+      dimension: 2
+    - stream: 0
+      offset: 28
+      format: 1
+      dimension: 2
+    - stream: 0
+      offset: 32
+      format: 1
+      dimension: 4
+    m_Streams:
+    - channelMask: 63
+      offset: 0
+      stride: 40
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    m_DataSize: 640
+    _typelessdata: 0300404200008040fdffbfc000bc208006800000ffffffff004000007e398f330600000000bc00bc0100404200000041e9ffbfc000bc2a801b800000ffffffffff3f00447e3916341b00008000bc00bc0300404200008040f8ff7fc000bc2a801b800000ffffffff9800000091398f331b00008000bc00bc010040420000c040d2ff7fc000bc3f8045800000ffffffff000000409139de334500000000bc00bc010040420000c040d2ff7fc000bc20001a000000ffffffffff4500009139de331a80000000bc00bc0100404200000041e9ffbfc000bc0d0015000000ffffffffff4700407e3916341580008000bc00bc030040420000c0400d00004000bc0d0015000000ffffffff00000000cd39de331580008000bc00bc03004042000000410d00004000bc000012000000ffffffff00000040cd3916341280000000bc00bc03004042000000410d0000400000003c00000000ffffffffff47003c7e392d3406800000003c00bc0100404200000041e9ffbfc00000003c00000000ffffffff0000003ccd392d3406800000003c00bc03004442000000410f0000400000003c00000000ffffffffff4740007e391a3406800000003c00bc0000444200000041e9ffbfc00000003c00000000ffffffff08804001cd391a3406800000003c00bc0300404200008040fdffbfc000bc000006800000ffffffff0040003c7e398f330600000000bc00bc0300404200008040f8ff7fc000bc000006800000ffffffff0880003c91398f330600000000bc00bc0300404200004040fdffbfc000bc000006800000ffffffff004000007e3968330600000000bc00bc0300404200004040f8ff7fc000bc000006800000ffffffff08800000913968330600000000bc00bc

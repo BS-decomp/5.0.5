@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Renderer-2112
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 6
+    topology: 0
+    firstVertex: 0
+    vertexCount: 4
+    localAABB:
+      m_Center: {x: -59.600002, y: 4.75, z: 56.5}
+      m_Extent: {x: 0, y: 0.75, z: 0.5}
+  - serializedVersion: 2
+    firstByte: 12
+    indexCount: 24
+    topology: 0
+    firstVertex: 0
+    vertexCount: 16
+    localAABB:
+      m_Center: {x: -59.550003, y: 4.75, z: 56.5}
+      m_Extent: {x: 0.050001144, y: 0.75, z: 0.5}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes:
+  m_RootBoneNameHash: 0
+  m_MeshCompression: 0
+  m_StreamCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexBuffer: 020001000000020003000100000001000200010003000200040005000600050007000600080009000a0009000b000a000c000d000e000d000f000e00
+  m_VertexData:
+    m_CurrentChannels: 63
+    m_VertexCount: 20
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 1
+      dimension: 4
+    - stream: 0
+      offset: 20
+      format: 2
+      dimension: 1
+    - stream: 0
+      offset: 24
+      format: 1
+      dimension: 2
+    - stream: 0
+      offset: 28
+      format: 1
+      dimension: 2
+    - stream: 0
+      offset: 32
+      format: 1
+      dimension: 4
+    m_Streams:
+    - channelMask: 63
+      offset: 0
+      stride: 40
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    m_DataSize: 800
+    _typelessdata: 67666ec20000804000006442003c000000000000ffffffffff3b0080aa3b0d3800000000003c00bc67666ec20000b04000006442003c000000000000ffffffffff3b003cbb3b0d3800000000003c00bc67666ec20000804000006042003c000000000000ffffffff02800080aa3b023800000000003c00bc67666ec20000b04000006042003c000000000000ffffffff0180003cbb3b023800000000003c00bc00006ec20000b040000064420000000000bc0000ffffffff662e003ebb3b0e38003c0000000000bc00006ec200008040000064420000000000bc0000ffffffff662e0000aa3b0e38003c0000000000bc67666ec20000b040000064420000000000bc0000ffffffff0000003ebb3b0d38003c0000000000bc67666ec200008040000064420000000000bc0000ffffffff00000000aa3b0d38003c0000000000bc00006ec200008040000064420000003c00000000ffffffff662e003cb53b1338003c0000000000bc00006ec200008040000060420000003c00000000ffffffff662e0000aa3b1338003c0000000000bc67666ec200008040000064420000003c00000000ffffffff0000003cb53b1238003c0000000000bc67666ec200008040000060420000003c00000000ffffffff00000000aa3b1238003c0000000000bc00006ec2000080400000604200000000003c0000ffffffff00000000bb3b103800bc0000000000bc00006ec20000b0400000604200000000003c0000ffffffff0000003eaa3b103800bc0000000000bc67666ec2000080400000604200000000003c0000ffffffff662e0000bb3b0f3800bc0000000000bc67666ec20000b0400000604200000000003c0000ffffffff662e003eaa3b0f3800bc0000000000bc00006ec20000b04000006042000000bc00000000ffffffff00000000b53b113800bc0000000000bc00006ec20000b04000006442000000bc00000000ffffffff0000003caa3b113800bc0000000000bc67666ec20000b04000006042000000bc00000000ffffffff662e0000b53b103800bc0000000000bc67666ec20000b04000006442000000bc00000000ffffffff662e003caa3b103800bc0000000000bc

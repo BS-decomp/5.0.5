@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Renderer-2214
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 6
+    topology: 0
+    firstVertex: 0
+    vertexCount: 4
+    localAABB:
+      m_Center: {x: -8.5, y: 8.75, z: 67.1}
+      m_Extent: {x: 0.5, y: 0.75, z: 0}
+  - serializedVersion: 2
+    firstByte: 12
+    indexCount: 24
+    topology: 0
+    firstVertex: 0
+    vertexCount: 16
+    localAABB:
+      m_Center: {x: -8.5, y: 8.75, z: 67.05}
+      m_Extent: {x: 0.5, y: 0.75, z: 0.049999237}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes:
+  m_RootBoneNameHash: 0
+  m_MeshCompression: 0
+  m_StreamCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexBuffer: 020001000000020003000100000001000200010003000200040005000600050007000600080009000a0009000b000a000c000d000e000d000f000e00
+  m_VertexData:
+    m_CurrentChannels: 63
+    m_VertexCount: 20
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 1
+      dimension: 4
+    - stream: 0
+      offset: 20
+      format: 2
+      dimension: 1
+    - stream: 0
+      offset: 24
+      format: 1
+      dimension: 2
+    - stream: 0
+      offset: 28
+      format: 1
+      dimension: 2
+    - stream: 0
+      offset: 32
+      format: 1
+      dimension: 4
+    m_Streams:
+    - channelMask: 63
+      offset: 0
+      stride: 40
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    m_DataSize: 800
+    _typelessdata: 000000c100000041333386420000000000bc0000ffffffffff3b00007436ca38003c0000000000bc000000c100001841333386420000000000bc0000ffffffff003c003c9936ca38003c0000000000bc000010c100000041333386420000000000bc0000ffffffff018000007436be38003c0000000000bc000010c100001841333386420000000000bc0000ffffffff0000003c9936be38003c0000000000bc000000c1000018410000864200bc000000000000ffffffff662e003e7436cb380000000000bc00bc000000c1000000410000864200bc000000000000ffffffff662e00009936cb380000000000bc00bc000000c1000018413333864200bc000000000000ffffffff0000003e7436cc380000000000bc00bc000000c1000000413333864200bc000000000000ffffffff000000009936cc380000000000bc00bc000000c100000041000086420000003c00000000ffffffff003c00007436d038003c0000000000bc000010c100000041000086420000003c00000000ffffffff000000008d36d038003c0000000000bc000000c100000041333386420000003c00000000ffffffff003c662e7436d138003c0000000000bc000010c100000041333386420000003c00000000ffffffff0000662e8d36d138003c0000000000bc000010c10000004100008642003c000000000000ffffffff000000007436cc3800000000003c00bc000010c10000184100008642003c000000000000ffffffff0000003e9936cc3800000000003c00bc000010c10000004133338642003c000000000000ffffffff662e00007436cd3800000000003c00bc000010c10000184133338642003c000000000000ffffffff662e003e9936cd3800000000003c00bc000010c10000184100008642000000bc00000000ffffffff003c00007436ce3800bc0000000000bc000000c10000184100008642000000bc00000000ffffffff000000008d36ce3800bc0000000000bc000010c10000184133338642000000bc00000000ffffffff003c662e7436cf3800bc0000000000bc000000c10000184133338642000000bc00000000ffffffff0000662e8d36cf3800bc0000000000bc
