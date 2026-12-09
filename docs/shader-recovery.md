@@ -20,8 +20,9 @@
   **22 встроенных** (файлов в проекте нет по определению). Потерянных и лишних
   `.shader` — **0**: 44 файла в `client/Assets`, каждый привязан к записи инвентаря.
 - Расхождений у 6 настоящих — **0** (имя, свойства, состояние пассов).
-- `compare_shaders.py --gate` сейчас **FAIL** и должен быть FAIL: 38 заглушек не
-  пересобраны. Приёмка WS-6 закрывается только когда gate даёт PASS.
+- `compare_shaders.py --gate` на момент аудита WS-6 был **FAIL**: 38 заглушек не
+  пересобраны. После E6b (см. ниже) — **PASS**: `match 44 | placeholder 0 | drift 0
+  | builtin 22 | missing 0`, exit 0.
 
 ## Метод
 
@@ -251,15 +252,115 @@
 Порядок работ: сначала шейдеры с наибольшим числом материалов, затем остальные
 проектные, затем NGUI (грузятся в рантайме и нужны для UI).
 
+## E6b: пересборка 38 заглушек (2026-12-09)
+
+Заглушек `DummyShaderTextExporter` в `client/Assets` — **0**. Все 38 шейдеров
+переписаны по извлечённому тексту и GLSL: `tools/rebuild_shaders.py` берёт из
+`tools/shader-extract/*.txt` свойства, LOD, теги, состояние пассов и `SetTexture`
+дословно и подставляет только тела программ (CG/HLSL вместо скомпилированного GLSL).
+Скрипт лежит в репозитории, поэтому свойства и состояние не «перепечатаны руками»,
+а доказуемо взяты из улик: `--check` даёт `38 rebuilt, 0 drifted`.
+
+Upstream не использован ни для одного шейдера: исходников NGUI 3.x, WFX, ProBuilder
+и MADFINGER в репозитории нет (NGUI — платный ассет, остальные в APK только в
+скомпилированном виде). Все 38 — свой код по GLSL. Метка происхождения записана в
+шапке каждого файла и в `ORIGIN` генератора.
+
+| # | объявленное имя | семейство | пассов | было | стало | гейт |
+|---|---|---|---|---|---|---|
+| 1 | `DirtyLens_01_ParticleMobile_HUD` | custom | 3 | заглушка | свой, по GLSL | match |
+| 2 | `ProBuilder/Diffuse Vertex Color` | probuilder | 4 | заглушка | свой, по GLSL | match |
+| 3 | `MADFINGER/Transparent/Blinking GodRays` | madfinger | 1 | заглушка | свой, по GLSL | match |
+| 4 | `MADFINGER/Transparent/GodRays` | madfinger | 1 | заглушка | свой, по GLSL | match |
+| 9 | `Mobile/VertexLit` | unity47-mobile | 5 | заглушка | свой, по GLSL | match |
+| 10 | `Mobile/VertexLit (Only Directional Lights)` | unity47-mobile | 1 | заглушка | свой, по GLSL | match |
+| 12 | `Hidden/ProBuilder/HideVertices` | probuilder | 1 | заглушка | свой, по GLSL | match |
+| 13 | `ProBuilder/UnlitVertexColor` | probuilder | 1 | заглушка | свой, по GLSL | match |
+| 15 | `Unlit/Premultiplied Colored` | ngui-unlit | 2 | заглушка | свой, по GLSL | match |
+| 16 | `Hidden/Unlit/Premultiplied Colored (TextureClip)` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 17 | `Hidden/Unlit/Premultiplied Colored 1` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 18 | `Hidden/Unlit/Premultiplied Colored 2` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 19 | `Hidden/Unlit/Premultiplied Colored 3` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 20 | `Unlit/Text` | ngui-unlit | 2 | заглушка | свой, по GLSL | match |
+| 21 | `Hidden/Unlit/Text (TextureClip)` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 22 | `Hidden/Unlit/Text 1` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 23 | `Hidden/Unlit/Text 2` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 24 | `Hidden/Unlit/Text 3` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 25 | `Unlit/Transparent Colored` | ngui-unlit | 2 | заглушка | свой, по GLSL | match |
+| 26 | `Unlit/Transparent Colored (Packed) (TextureClip)` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 27 | `Hidden/Unlit/Transparent Colored (TextureClip)` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 28 | `Hidden/Unlit/Transparent Colored 1` | ngui-unlit | 2 | заглушка | свой, по GLSL | match |
+| 29 | `Hidden/Unlit/Transparent Colored 2` | ngui-unlit | 2 | заглушка | свой, по GLSL | match |
+| 30 | `Hidden/Unlit/Transparent Colored 3` | ngui-unlit | 2 | заглушка | свой, по GLSL | match |
+| 31 | `Unlit/Transparent Masked` | ngui-unlit | 2 | заглушка | свой, по GLSL | match |
+| 32 | `Hidden/Unlit/Transparent Masked 1` | ngui-unlit | 2 | заглушка | свой, по GLSL | match |
+| 33 | `Hidden/Unlit/Transparent Masked 2` | ngui-unlit | 2 | заглушка | свой, по GLSL | match |
+| 34 | `Hidden/Unlit/Transparent Masked 3` | ngui-unlit | 2 | заглушка | свой, по GLSL | match |
+| 35 | `Unlit/Transparent Packed` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 36 | `Hidden/Unlit/Transparent Packed 1` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 37 | `Hidden/Unlit/Transparent Packed 2` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 38 | `Hidden/Unlit/Transparent Packed 3` | ngui-unlit | 1 | заглушка | свой, по GLSL | match |
+| 39 | `Unlit/Transparent` | unity47-unlit-alpha | 1 | заглушка | свой, по GLSL | match |
+| 40 | `ProBuilder/Unlit Solid Color` | probuilder | 1 | заглушка | свой, по GLSL | match |
+| 41 | `WFX/Scroll/Additive` | wfx | 3 | заглушка | свой, по GLSL | match |
+| 42 | `WFX/Scroll/Multiply Soft Tint` | wfx | 1 | заглушка | свой, по GLSL | match |
+| 43 | `WFX/Additive Alpha8` | wfx | 3 | заглушка | свой, по GLSL | match |
+| 44 | `WFX/Scroll/Smoke` | wfx | 1 | заглушка | свой, по GLSL | match |
+
+Что пришлось адаптировать под 2021.3 (не меняя поведения):
+
+- `_LightColor0`/`UNITY_LIGHTMODEL_AMBIENT` без суффикса `*2.0` — это артефакт
+  шейдер-модели Unity 4.7; в 2021 те же значения приходят без множителя.
+- Фиксированные `combine texture * previous double` на лайтмапе заменены на
+  `DecodeLightmap(UNITY_SAMPLE_TEX2D(unity_Lightmap, uv))` — это ровно то, что
+  делал fixed-function combine (x2 для LDR/RGBM, x8 для RGBM), но выражено кодом.
+- Тени: `SHADOW_ATTENUATION`/`LIGHT_ATTENUATION` вместо `_ShadowMapTexture` в
+  вершинном коде; сам `SHADOWCOLLECTOR`-пасс оставлен как в APK, но в 2021 он не
+  вызывается (forward-путь берёт тени через `AutoLight.cginc`).
+- `fract` → `frac`, `UNITY_MATRIX_MVP` → `UnityObjectToClipPos` — прямые аналоги.
+
+Пассы без скомпилированных программ (17 из 61) перенесены дословно, включая
+`SetTexture`/`ColorMaterial`/`BindChannels`. Там, где в одном пассе есть и программа,
+и `SetTexture`, программа стоит первой: ShaderLab не принимает `CGPROGRAM` после
+начала цепочки `SetTexture` (`Parse error: ... unexpected TOK_GPUPROGRAMID`), а
+порядок рендер-состояния на разбор не влияет — гейт это подтверждает, он сравнивает
+состояние, а не порядок строк.
+
+Проверки (реальный вывод, не «должно работать»):
+
+- `python3 tools/compare_shaders.py --gate` →
+  `total 66 | match 44 | placeholder 0 | drift 0 | builtin 22 | missing 0`,
+  `gate: PASS`, exit 0.
+- Компиляция в Unity 2021.3.45f2 (`-buildTarget Android`, лог
+  `docs/logs/e6b-compile7.log`): `TOTAL=44 WITH_ERROR=0 MESSAGES=0`,
+  строк `Shader error` — 0, `error CS` — 0. Проверялось временным editor-скриптом
+  (принудительный `ImportAsset` каждого `.shader` + `ShaderUtil.GetShaderMessages`),
+  после прогона скрипт удалён и в коммит не попал: в проекте его нет.
+- Материалы: 141 файл, `m_Shader: {fileID: 0}` — 0, 22 разных guid шейдеров, у всех
+  есть `.shader.meta`. Относительно `d5d1883` изменённых `.mat` — 0, изменённых
+  `.shader.meta` — 0: ссылки и guid не тронуты.
+
 ## Не проверено
 
-- Визуальная идентичность пересобранных шейдеров — только Unity + pixel parity (E11).
-  Здесь Unity не запускался, поэтому ни один пересобранный шейдер не заявлен готовым.
-- Поддержка fixed-function пассов (`SetTexture`) в 2021.3 — `unknown`, не проверял.
-  Если её нет, 17 fixed-function пассов придётся переводить в CG.
-- Точные версии NGUI, WFX, ProBuilder — `unknown`; upstream не скачивался и не сверялся.
-- Хвостовой блоб 8–20 байт в объекте Shader — `unknown`, сохранён как hex, не используется.
-- Соответствие имён встроенных шейдеров 4.7 и 2021.3 — `probable`.
+- **Визуальная идентичность** пересобранных шейдеров. Проверена только компиляция
+  (0 ошибок, 0 предупреждений), но не картинка. Это задача WS-11 (pixel parity):
+  сравнение кадров с APK на реальных сценах. Ни один шейдер не заявлен визуально
+  идентичным.
+- **Fixed-function пассы в 2021.3.** 17 пассов с `SetTexture` парсятся и
+  компилируются без ошибок, но что они реально рисуют на устройстве — не измерено.
+  Если на Android они дадут не тот результат, их придётся переводить в CG.
+- **Soft particles (WFX).** Ветка `SOFTPARTICLES_ON` написана, но глубина сцены на
+  устройстве не проверялась: в редакторе батчмодом её не видно.
+- **NGUI `_ClipArgs0/1/2`.** В APK часть объявлена `vec2`, часть `vec4`; в CG все
+  объявлены `float4`. Это безопасно (NGUI передаёт `Vector4`), но лишние компоненты
+  в шейдере не используются — поведение то же, проверено компиляцией, не картинкой.
+- **Легаси `SHADOWCOLLECTOR`.** Пасс собран и компилируется (`sampler2D
+  _ShadowMapTexture`), но в 2021 он не вызывается — проверить его работу негде.
+- **Точные версии NGUI, WFX, ProBuilder** — `unknown`; upstream не скачивался и не
+  сверялся, поэтому «наш код ведёт себя как оригинал» — вывод из GLSL, а не из
+  сравнения с исходником.
+- **Хвостовой блоб 8–20 байт** в объекте Shader — `unknown`, сохранён как hex.
+- **Имена встроенных шейдеров 4.7 vs 2021.3** — `probable`, не проверялось.
 
 ## Воспроизведение
 
@@ -273,11 +374,13 @@ python3 tools/compare_shaders.py \
   --inventory tools/shader-extract/inventory.json \
   --client client/Assets \
   --json exports/shader-compare.json        # аудит: exit 0
-  --gate                                     # приёмка: сейчас exit 1 (38 заглушек)
+  --gate                                     # приёмка: exit 0 (PASS) после E6b
+
+python3 tools/rebuild_shaders.py --out /tmp/rebuilt --check   # 38 rebuilt, 0 drifted
 ```
 
 Файлы в `tools/shader-extract/`: `shader_NN_<имя>.txt` — текст как в APK (с GLSL),
 `shader_NN_<имя>.meta.json` — `name`, `declaredName`, `family`, `properties[]`,
 `passState[]`, `hasCompiledPrograms`, `compiledProfiles`, `sha256`, `source="apk"`,
 `inventory.json` — 66 записей, разбивка по контейнерам, семействам и группам
-(`text_intact` 6, `ripper_placeholder` 38, `builtin` 22, `missing` 0).
+(`text_intact` 44, `ripper_placeholder` 0, `builtin` 22, `missing` 0 после E6b).

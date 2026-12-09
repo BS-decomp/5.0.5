@@ -138,9 +138,13 @@ def main(argv=None):
 
     # independent cross-check: does "AssetRipper stubbed it" line up with
     # "the shader has compiled programs in the APK"?
+    # only meaningful while stubs exist: "AssetRipper stubbed it" must line up with
+    # "the shader had compiled programs in the APK". Once the stubs are rebuilt the
+    # question no longer has a subject, so the field is n/a instead of a false.
     pairs = [(r['hasCompiledPrograms'], r['status'] == 'placeholder')
              for r in rows if r['status'] in ('placeholder', 'match')]
-    result['placeholder_equals_compiled_programs'] = all(a == b for a, b in pairs)
+    result['placeholder_equals_compiled_programs'] = (
+        all(a == b for a, b in pairs) if counts['placeholder'] else None)
 
     if not args.no_inventory:
         # the inventory is the single place that answers "what do we do with shader N"
@@ -184,7 +188,9 @@ def main(argv=None):
         if orphans:
             print('  ' + ', '.join(orphans))
         print('placeholder == hasCompiledPrograms: %s'
-              % result['placeholder_equals_compiled_programs'])
+              % ('n/a (no placeholders left)'
+                 if result['placeholder_equals_compiled_programs'] is None
+                 else result['placeholder_equals_compiled_programs']))
         for name, why in unexpected:
             print('UNEXPECTED %s: %s' % (name, why))
 

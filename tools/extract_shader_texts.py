@@ -449,9 +449,42 @@ def parse_pass(body):
     return dict(state=state, setTextures=settextures, programs=programs)
 
 
+_CODE_BLOCK_RE = re.compile(
+    r"\b(CGPROGRAM|CGINCLUDE|HLSLPROGRAM|HLSLINCLUDE|GLSLPROGRAM|GLSLINCLUDE)\b")
+_CODE_BLOCK_END = dict(CGPROGRAM="ENDCG", CGINCLUDE="ENDCG",
+                       HLSLPROGRAM="ENDHLSL", HLSLINCLUDE="ENDHLSL",
+                       GLSLPROGRAM="ENDGLSL", GLSLINCLUDE="ENDGLSL")
+
+
+def strip_code_blocks(text):
+    """Remove shader program bodies (CGPROGRAM .. ENDCG and friends).
+
+    A rebuilt .shader carries real code inside its passes; that code is not part of
+    the comparable surface (name, properties, subshader/pass state, SetTexture), and
+    without this the token walker reads every code line as a render-state key.
+    Extracted APK text has no code blocks, so this is a no-op for the evidence side.
+    """
+    out = []
+    i = 0
+    while True:
+        m = _CODE_BLOCK_RE.search(text, i)
+        if not m:
+            out.append(text[i:])
+            break
+        out.append(text[i:m.start()])
+        end = _CODE_BLOCK_END[m.group(1)]
+        j = text.find(end, m.end())
+        if j < 0:
+            out.append(text[m.start():])
+            break
+        out.append("\n")
+        i = j + len(end)
+    return "".join(out)
+
+
 def parse_shader(text):
     """Parse normalised shader source into a comparable structure."""
-    src = strip_comments(text)
+    src = strip_code_blocks(strip_comments(text))
     out = dict(name=None, properties=[], subshaders=[], fallback=None,
                customEditor=None, category=None)
     i = 0

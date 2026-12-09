@@ -3,14 +3,14 @@
  "client": "/home/vlal/bs505/client/Assets",
  "total": 66,
  "counts": {
-  "match": 6,
-  "placeholder": 38,
+  "match": 44,
+  "placeholder": 0,
   "drift": 0,
   "builtin": 22,
   "missing": 0
  },
  "stub_marker": "DummyShaderTextExporter",
- "placeholder_equals_compiled_programs": true,
+ "placeholder_equals_compiled_programs": null,
  "projectFiles": 44,
  "orphanProjectShaders": [],
  "shaders": [
@@ -24,12 +24,8 @@
    "properties": 3,
    "passes": 3,
    "projectFile": "client/Assets/Shader/Shader.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] LOD: apk=None project=200",
-    "subshader[0] tags: apk={'QUEUE': 'Overlay', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=3 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 3
   },
   {
@@ -42,11 +38,8 @@
    "properties": 1,
    "passes": 4,
    "projectFile": "client/Assets/Shader/DiffuseVertexColor.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] LOD: apk=None project=200",
-    "subshader[0] pass count: apk=4 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -59,12 +52,8 @@
    "properties": 13,
    "passes": 1,
    "projectFile": "client/Assets/Shader/MADFINGER-blinking-god-rays.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] LOD: apk=100 project=200",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 13
   },
   {
@@ -77,12 +66,8 @@
    "properties": 5,
    "passes": 1,
    "projectFile": "client/Assets/Shader/MADFINGER-god-rays.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] LOD: apk=100 project=200",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 5
   },
   {
@@ -151,11 +136,8 @@
    "properties": 1,
    "passes": 5,
    "projectFile": "client/Assets/Shader/Mobile-VertexLit.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] LOD: apk=80 project=200",
-    "subshader[0] pass count: apk=5 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -168,11 +150,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Shader/Mobile-VertexLit-OnlyDirectionalLights.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] LOD: apk=80 project=200",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -199,12 +178,8 @@
    "properties": 0,
    "passes": 1,
    "projectFile": "client/Assets/Shader/pb_HideVertices.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] LOD: apk=None project=200",
-    "subshader[0] tags: apk={'IGNOREPROJECTOR': 'true', 'RenderType': 'Geometry'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 0
   },
   {
@@ -217,12 +192,8 @@
    "properties": 0,
    "passes": 1,
    "projectFile": "client/Assets/Shader/pb_UnlitVertexColor.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] LOD: apk=None project=200",
-    "subshader[0] tags: apk={'QUEUE': 'AlphaTest', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 0
   },
   {
@@ -249,12 +220,8 @@
    "properties": 1,
    "passes": 2,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Premultiplied Colored.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader count: apk=2 project=1",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -267,11 +234,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Premultiplied Colored (TextureClip).shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -284,11 +248,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Premultiplied Colored 1.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -301,11 +262,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Premultiplied Colored 2.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -318,11 +276,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Premultiplied Colored 3.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -335,12 +290,8 @@
    "properties": 1,
    "passes": 2,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Text.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader count: apk=2 project=1",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -353,11 +304,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Text (TextureClip).shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -370,11 +318,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Text 1.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -387,11 +332,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Text 2.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -404,11 +346,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Text 3.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -421,12 +360,8 @@
    "properties": 1,
    "passes": 2,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Colored.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader count: apk=2 project=1",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -439,11 +374,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Colored (Packed) (TextureClip).shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -456,11 +388,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Colored (TextureClip).shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -473,12 +402,8 @@
    "properties": 1,
    "passes": 2,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Colored 1.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader count: apk=2 project=1",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -491,12 +416,8 @@
    "properties": 1,
    "passes": 2,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Colored 2.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader count: apk=2 project=1",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -509,12 +430,8 @@
    "properties": 1,
    "passes": 2,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Colored 3.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader count: apk=2 project=1",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -527,12 +444,8 @@
    "properties": 2,
    "passes": 2,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Masked.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader count: apk=2 project=1",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 2
   },
   {
@@ -545,12 +458,8 @@
    "properties": 2,
    "passes": 2,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Masked 1.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader count: apk=2 project=1",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 2
   },
   {
@@ -563,12 +472,8 @@
    "properties": 2,
    "passes": 2,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Masked 2.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader count: apk=2 project=1",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 2
   },
   {
@@ -581,12 +486,8 @@
    "properties": 2,
    "passes": 2,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Masked 3.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader count: apk=2 project=1",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 2
   },
   {
@@ -599,11 +500,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Packed.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -616,11 +514,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Packed 1.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -633,11 +528,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Packed 2.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -650,11 +542,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Packed 3.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -667,12 +556,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Shader/Unlit-Alpha.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] LOD: apk=100 project=200",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -685,12 +570,8 @@
    "properties": 1,
    "passes": 1,
    "projectFile": "client/Assets/Shader/UnlitSolidColor.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] LOD: apk=None project=200",
-    "subshader[0] tags: apk={'IGNOREPROJECTOR': 'true', 'RenderType': 'Geometry'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 1
   },
   {
@@ -703,13 +584,8 @@
    "properties": 3,
    "passes": 3,
    "projectFile": "client/Assets/Shader/WFX_S Add Scroll.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader count: apk=3 project=1",
-    "subshader[0] LOD: apk=None project=200",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 3
   },
   {
@@ -722,12 +598,8 @@
    "properties": 3,
    "passes": 1,
    "projectFile": "client/Assets/Shader/WFX_S Multiply Soft Scroll.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] LOD: apk=None project=200",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 3
   },
   {
@@ -740,13 +612,8 @@
    "properties": 3,
    "passes": 3,
    "projectFile": "client/Assets/Shader/WFX_S Particle Add A8.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader count: apk=3 project=1",
-    "subshader[0] LOD: apk=None project=200",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 3
   },
   {
@@ -759,12 +626,8 @@
    "properties": 3,
    "passes": 1,
    "projectFile": "client/Assets/Shader/WFX_S Smoke Scroll.shader",
-   "status": "placeholder",
-   "drift": [
-    "subshader[0] LOD: apk=None project=200",
-    "subshader[0] tags: apk={'QUEUE': 'Transparent', 'IGNOREPROJECTOR': 'true', 'RenderType': 'Transparent'} project={'RenderType': 'Opaque'}",
-    "subshader[0] pass count: apk=1 project=0"
-   ],
+   "status": "match",
+   "drift": [],
    "projectProperties": 3
   },
   {

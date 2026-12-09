@@ -1,26 +1,92 @@
+// Rebuilt from APK evidence: tools/shader-extract/shader_31_Unlit_-_Transparent_Masked.txt
+// Properties, subshader LOD/tags, pass state and SetTexture are copied verbatim
+// from the 5.0.5 Shader object; the program bodies are CG translations of the
+// compiled GLSL stored in the same file. Origin: own, from APK GLSL (NGUI 3.x family; no source in repo, upstream not taken)
 Shader "Unlit/Transparent Masked" {
 Properties {
  _MainTex ("Base (RGB), Alpha (A)", 2D) = "black" {}
  _Mask ("Alpha (A)", 2D) = "white" {}
 }
-	//DummyShaderTextExporter
-	
-	SubShader{
-		Tags { "RenderType" = "Opaque" }
-		LOD 200
-		CGPROGRAM
-#pragma surface surf Lambert
-#pragma target 3.0
-		sampler2D _MainTex;
-		struct Input
-		{
-			float2 uv_MainTex;
-		};
-		void surf(Input IN, inout SurfaceOutput o)
-		{
-			float4 c = tex2D(_MainTex, IN.uv_MainTex);
-			o.Albedo = c.rgb;
-		}
-		ENDCG
-	}
+SubShader {
+ 
+ LOD 200
+ Tags { "QUEUE"="Transparent" "IGNOREPROJECTOR"="true" "RenderType"="Transparent" }
+  Pass {
+    Tags { "QUEUE"="Transparent" "IGNOREPROJECTOR"="true" "RenderType"="Transparent" }
+    ZWrite Off
+    Cull Off
+    Fog { Mode Off }
+    Blend SrcAlpha OneMinusSrcAlpha
+    Offset -1, -1
+
+
+
+  CGPROGRAM
+  #pragma vertex vert
+  #pragma fragment frag
+  #include "UnityCG.cginc"
+
+  struct appdata_t {
+      float4 vertex : POSITION;
+      float4 color : COLOR;
+      float2 texcoord : TEXCOORD0;
+      float2 texcoord1 : TEXCOORD1;
+  };
+
+  struct v2f {
+      float4 pos : SV_POSITION;
+      fixed4 color : COLOR;
+      float2 uv : TEXCOORD0;
+      float2 uvmask : TEXCOORD1;
+  };
+
+  sampler2D _MainTex;
+  sampler2D _Mask;
+
+  float ngui_clip (float2 clipuv, float2 args)
+  {
+      float2 v = (1.0 - abs(clipuv)) * args;
+      return saturate(min(v.x, v.y));
+  }
+
+  v2f vert (appdata_t v)
+  {
+      v2f o;
+      o.pos = UnityObjectToClipPos(v.vertex);
+      o.color = v.color;
+      o.uv = v.texcoord.xy;
+      o.uvmask = v.texcoord1.xy;
+      return o;
+  }
+
+  fixed4 frag (v2f i) : SV_Target
+  {
+  fixed4 col = tex2D(_MainTex, i.uv) * i.color;
+      col.a *= tex2D(_Mask, i.uvmask).a;
+      return col;
+  }
+  ENDCG
+ }
+
+}
+
+SubShader {
+ 
+ LOD 100
+ Tags { "QUEUE"="Transparent" "IGNOREPROJECTOR"="true" "RenderType"="Transparent" }
+  Pass {
+    Tags { "QUEUE"="Transparent" "IGNOREPROJECTOR"="true" "RenderType"="Transparent" }
+    ZWrite Off
+    Cull Off
+    Fog { Mode Off }
+    Blend SrcAlpha OneMinusSrcAlpha
+    ColorMask RGB
+    ColorMaterial AmbientAndDiffuse
+    Offset -1, -1
+    SetTexture [_MainTex] { combine texture * primary }
+
+ }
+
+}
+
 }

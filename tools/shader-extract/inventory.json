@@ -20,9 +20,9 @@
   "wfx": 4
  },
  "groups": {
-  "text_intact": 6,
-  "ripper_placeholder": 38,
-  "needs_rebuild": 38,
+  "text_intact": 44,
+  "ripper_placeholder": 0,
+  "needs_rebuild": 0,
   "builtin": 22,
   "missing": 0,
   "note": "text_intact = project text equals the APK evidence; ripper_placeholder = AssetRipper wrote DummyShaderTextExporter; builtin = engine built-in, Unity 2021 supplies it"
@@ -43,9 +43,9 @@
    "byteSize": 91294,
    "sha256": "f452152e029071ed439dc7b6270bedc62fb1d2833e6a3d43d402ad439ec3e506",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/Shader.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 2,
@@ -61,9 +61,9 @@
    "byteSize": 123738,
    "sha256": "966437d372a2798b9b1a3c5dffc5cec4205bf56b48981cdaa592cf7c6f68c187",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/DiffuseVertexColor.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 3,
@@ -79,9 +79,9 @@
    "byteSize": 8115,
    "sha256": "6deb756a207482d093ac97df636ecb5925fda2204b33a73332196191b468ebb7",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/MADFINGER-blinking-god-rays.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 4,
@@ -97,9 +97,9 @@
    "byteSize": 4088,
    "sha256": "7306aa9742009c099283fd2f0e51ae48523bdd33ae986e156cbbaa53397e766d",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/MADFINGER-god-rays.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 5,
@@ -187,9 +187,9 @@
    "byteSize": 23801,
    "sha256": "16b1b82913f2c4a10f94dd4f6faecfb49afbd2d21f4c4fff0c7c7c46410ce0b3",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/Mobile-VertexLit.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 10,
@@ -205,9 +205,9 @@
    "byteSize": 54381,
    "sha256": "b97283b337c0fcbf79a3791fb5a7d17a45149ff8daae556b76593d2369e2e0cf",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/Mobile-VertexLit-OnlyDirectionalLights.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 11,
@@ -241,9 +241,9 @@
    "byteSize": 777,
    "sha256": "576dc5cbce434805d73f895cbebbbd70eeb04f5cbfaa795d5ab1980243732437",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/pb_HideVertices.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 13,
@@ -259,9 +259,9 @@
    "byteSize": 1313,
    "sha256": "0aa9c038a3973947ff5c9b775c3b8b30ac389894c169b6924fc228bc2f2b810f",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/pb_UnlitVertexColor.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 14,
@@ -295,9 +295,9 @@
    "byteSize": 2236,
    "sha256": "99d363d89add1a515c13c01a0be8055965e2cd4e1d475a6493f2070ed5a027df",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Premultiplied Colored.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 16,
@@ -313,9 +313,9 @@
    "byteSize": 2949,
    "sha256": "dceb0358fc2ae56bd46a162ae1f7257b4a60d1cef4e6f2122b29db74890cfb3a",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Premultiplied Colored (TextureClip).shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 17,
@@ -331,9 +331,9 @@
    "byteSize": 3177,
    "sha256": "3549308a7867ed259bf2a274cad818c57ef8e2971eb823af32d91ba71b6bc01a",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Premultiplied Colored 1.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 18,
@@ -349,9 +349,9 @@
    "byteSize": 4211,
    "sha256": "4f644cafef1fa13409b40d5531ed2c3249cfbe1a813cbf111cc63307d27c64a5",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Premultiplied Colored 2.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 19,
@@ -367,9 +367,9 @@
    "byteSize": 5298,
    "sha256": "d91fea07833d5a9babcefbac1b7e3791fed50958aed4908139818e5eba07512c",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Premultiplied Colored 3.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 20,
@@ -385,9 +385,9 @@
    "byteSize": 2392,
    "sha256": "3392ea012096c3ecd492c7284dad18e011e4fd19a4099f36152db16f44aac420",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Text.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 21,
@@ -403,9 +403,9 @@
    "byteSize": 2624,
    "sha256": "f37251f3a1f39b1591445daf5b0e43acd4d9ef46374d10bb42481a46f3f8794c",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Text (TextureClip).shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 22,
@@ -421,9 +421,9 @@
    "byteSize": 2794,
    "sha256": "d14e3a731326ddc9359c5826a3a97c5578402af3bf9fa7a856b78fcc2502abec",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Text 1.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 23,
@@ -439,9 +439,9 @@
    "byteSize": 3866,
    "sha256": "34d670b04a41efeddcc1232b70fb04d132404451368b889940d730ad4ea50742",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Text 2.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 24,
@@ -457,9 +457,9 @@
    "byteSize": 4921,
    "sha256": "25ca8157c95797641ab97389329a6744241d8a779bab331681c5ae06e9f3051e",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Text 3.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 25,
@@ -475,9 +475,9 @@
    "byteSize": 2408,
    "sha256": "c15a19ed702af1268fc670164d944a13708f4f4b128056b087bfac9d42f2f2b1",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Colored.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 26,
@@ -493,9 +493,9 @@
    "byteSize": 3572,
    "sha256": "593110ce8784706824cfdd78a02e4745adcd91a6278e5dc1d46b570346590e46",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Colored (Packed) (TextureClip).shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 27,
@@ -511,9 +511,9 @@
    "byteSize": 2772,
    "sha256": "15a6c94662b0d2d774f86cdd6eb21641c63b2c2c733870dbc26ff9ecc4d1ceb0",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Colored (TextureClip).shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 28,
@@ -529,9 +529,9 @@
    "byteSize": 3248,
    "sha256": "b7149b932540b05402672bc565e0fa168555021224e8cfb0d1f19576926ecf0a",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Colored 1.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 29,
@@ -547,9 +547,9 @@
    "byteSize": 4316,
    "sha256": "b4fc74c9a074ebe4c50d0ac6f322d3add722594197f3be6cd22431117f12a954",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Colored 2.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 30,
@@ -565,9 +565,9 @@
    "byteSize": 5371,
    "sha256": "15539cd2cda2097b24bebba0b7e7af9e1f7a68316997dfccb38c012389ce99c5",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Colored 3.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 31,
@@ -583,9 +583,9 @@
    "byteSize": 2955,
    "sha256": "d7f099edc92c21a5941bd97377b4d96d07b8b047b584eaa052977489430af893",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Masked.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 32,
@@ -601,9 +601,9 @@
    "byteSize": 3689,
    "sha256": "49b419a90694a955257aeca1a4b0ad7ec55700c08eb298db891fe9073498fcde",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Masked 1.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 33,
@@ -619,9 +619,9 @@
    "byteSize": 4757,
    "sha256": "e83d96c8a1d8dc563fc28aa5b1deba5f704eebc49f634c062ff3243d8327d3a8",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Masked 2.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 34,
@@ -637,9 +637,9 @@
    "byteSize": 5812,
    "sha256": "ad7d05ff4aece066120fb89961eebf9e26955e81770fc8336176144054ddbe64",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Masked 3.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 35,
@@ -655,9 +655,9 @@
    "byteSize": 2729,
    "sha256": "57485feb3361604253e40aa4651b7bb0d9d4590583269c3c969d4e1fd73815ca",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Packed.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 36,
@@ -673,9 +673,9 @@
    "byteSize": 3553,
    "sha256": "a202272c3ca88155eaafbf4cdc7a59f030cb0ff63c889ec0355e2f8e280b282b",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Packed 1.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 37,
@@ -691,9 +691,9 @@
    "byteSize": 4621,
    "sha256": "d965ed54cd134a8df8479b661f81ec902959ebe3e5949acf9da6b77c9feef08c",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Packed 2.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 38,
@@ -709,9 +709,9 @@
    "byteSize": 5682,
    "sha256": "97734a52b791d584ea6c338218d1a91614f06825c857f79611f9b2820d9cffcc",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Resources/shaders/Unlit - Transparent Packed 3.shader",
-   "projectDriftLines": 2
+   "projectDriftLines": 0
   },
   {
    "index": 39,
@@ -727,9 +727,9 @@
    "byteSize": 1862,
    "sha256": "fbed8fcaa7d84c1bcaa02bf8c09c19e974366631e52b7f2c348d28023bf1a368",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/Unlit-Alpha.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 40,
@@ -745,9 +745,9 @@
    "byteSize": 1152,
    "sha256": "3e59ab9c39477c1437901298afe8a6e153487ecefa738b7cb45bda0dd88ed6fb",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/UnlitSolidColor.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 41,
@@ -763,9 +763,9 @@
    "byteSize": 9483,
    "sha256": "901e7ed309addee8f50c9be2bad2a14cf5e8e82cb3b1bb1518fdca1e787c4a83",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/WFX_S Add Scroll.shader",
-   "projectDriftLines": 4
+   "projectDriftLines": 0
   },
   {
    "index": 42,
@@ -781,9 +781,9 @@
    "byteSize": 3592,
    "sha256": "53dd4ca0cee6ba987798150a7a5783c6b4ffadc59606fb6a598c4fc936cfe789",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/WFX_S Multiply Soft Scroll.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 43,
@@ -799,9 +799,9 @@
    "byteSize": 7239,
    "sha256": "748294d10a0ffd09d1d6754856ebb6a3fbb3f779a176249e74dc106de94737cb",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/WFX_S Particle Add A8.shader",
-   "projectDriftLines": 4
+   "projectDriftLines": 0
   },
   {
    "index": 44,
@@ -817,9 +817,9 @@
    "byteSize": 3481,
    "sha256": "199640ac220062597b598038c16740be6f403ebfb1edd461d3b3326a4f44b05e",
    "problems": [],
-   "projectStatus": "placeholder",
+   "projectStatus": "match",
    "projectFile": "client/Assets/Shader/WFX_S Smoke Scroll.shader",
-   "projectDriftLines": 3
+   "projectDriftLines": 0
   },
   {
    "index": 45,
@@ -1219,11 +1219,11 @@
   }
  ],
  "compare": {
-  "json": "/home/vlal/bs505/tmp/gate.json",
+  "json": "/home/vlal/bs505/exports/shader-compare.json",
   "total": 66,
   "counts": {
-   "match": 6,
-   "placeholder": 38,
+   "match": 44,
+   "placeholder": 0,
    "drift": 0,
    "builtin": 22,
    "missing": 0
