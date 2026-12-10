@@ -9,38 +9,10 @@ public class ConsoleManager : MonoBehaviour
 
 	public static List<string> list = new List<string>();
 
-	private void OnEnable()
-	{
-		Application.RegisterLogCallback(OnLogCallback);
-	}
-
-	private void OnDisable()
-	{
-		Application.RegisterLogCallback(null);
-	}
-
-	public static void Log(string message)
-	{
-		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.AppendLine("<color=grey>Log:</color> " + message);
-		list.Add(stringBuilder.ToString());
-	}
-
-	public static void LogWarning(string message)
-	{
-		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.AppendLine("<color=yellow>Warning:</color> " + message);
-		list.Add(stringBuilder.ToString());
-	}
-
-	public static void LogError(string message)
-	{
-		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.AppendLine("<color=red>Error:</color> " + message);
-		list.Add(stringBuilder.ToString());
-	}
-
-	private void OnLogCallback(string message, string stackTrace, LogType type)
+	// BS505: diagnostics - single entry point for log lines. Application.RegisterLogCallback
+	// is deprecated and would add every message twice, so registration now lives in
+	// BS505Diagnostics; this method only formats and stores what it is given.
+	public static void AddMessage(string message, string stackTrace, LogType type)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
 		switch (type)
@@ -63,10 +35,44 @@ public class ConsoleManager : MonoBehaviour
 		}
 		stringBuilder.Append("<color=grey>" + stackTrace + "</color>");
 		list.Add(stringBuilder.ToString());
+		// BS505: diagnostics - a long session must not turn this list into a leak.
+		if (list.Count > 400)
+		{
+			list.RemoveRange(0, list.Count - 400);
+		}
 		if (LogCallback != null)
 		{
-			LogCallback(message, stackTrace, type);
+			try
+			{
+				LogCallback(message, stackTrace, type);
+			}
+			catch (Exception)
+			{
+				// BS505: diagnostics - a broken subscriber must not stop log capture, and
+				// logging from here would re-enter this method forever.
+			}
 		}
+	}
+
+	public static void Log(string message)
+	{
+		StringBuilder stringBuilder = new StringBuilder();
+		stringBuilder.AppendLine("<color=grey>Log:</color> " + message);
+		list.Add(stringBuilder.ToString());
+	}
+
+	public static void LogWarning(string message)
+	{
+		StringBuilder stringBuilder = new StringBuilder();
+		stringBuilder.AppendLine("<color=yellow>Warning:</color> " + message);
+		list.Add(stringBuilder.ToString());
+	}
+
+	public static void LogError(string message)
+	{
+		StringBuilder stringBuilder = new StringBuilder();
+		stringBuilder.AppendLine("<color=red>Error:</color> " + message);
+		list.Add(stringBuilder.ToString());
 	}
 
 	public static void SetActive(bool active)

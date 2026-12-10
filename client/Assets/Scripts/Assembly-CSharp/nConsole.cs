@@ -38,7 +38,7 @@ public class nConsole : MonoBehaviour
 
 	private string text = string.Empty;
 
-	private bool showGUI;
+	private bool showGUI = true; // BS505: diagnostics - the log window starts open
 
 	private float dpi;
 
@@ -96,6 +96,26 @@ public class nConsole : MonoBehaviour
 		{
 			GameObject gameObject = new GameObject("nConsole");
 			gameObject.AddComponent<nConsole>();
+		}
+		// BS505: diagnostics - if something asks for the console, show it, not just create it.
+		SetVisible(true);
+	}
+
+	// BS505: diagnostics - the UI has to know whether it really exists before drawing
+	// its own fallback text, and it needs a way to open/close the window from touch.
+	public static bool IsReady
+	{
+		get
+		{
+			return instance != null;
+		}
+	}
+
+	public static void SetVisible(bool visible)
+	{
+		if (instance != null)
+		{
+			instance.showGUI = visible;
 		}
 	}
 
@@ -158,8 +178,18 @@ public class nConsole : MonoBehaviour
 
 	private void OnGUI()
 	{
+		if (rects == null)
+		{
+			// BS505: diagnostics - Start() may not have run yet in a broken first frame.
+			return;
+		}
 		if (!showGUI)
 		{
+			// BS505: diagnostics - touch toggle, survives collapsing the log window.
+			if (GUI.Button(xRect(90f, 2f, 8f, 5f), "LOG", styleButton))
+			{
+				showGUI = true;
+			}
 			return;
 		}
 		GUI.DrawTextureWithTexCoords(rects[0], background, new Rect(0f, 0f, 1f, 1f), true);
@@ -235,6 +265,11 @@ public class nConsole : MonoBehaviour
 		if (GUI.Button(rects[3], "Clear", styleButton))
 		{
 			ConsoleManager.list.Clear();
+		}
+		// BS505: diagnostics - drawn last so it stays tappable above the log area.
+		if (GUI.Button(xRect(90f, 2f, 8f, 5f), "HIDE", styleButton))
+		{
+			showGUI = false;
 		}
 	}
 

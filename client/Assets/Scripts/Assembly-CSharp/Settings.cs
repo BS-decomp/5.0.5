@@ -48,7 +48,7 @@ public class Settings
 	{
 		Font = GetInt("Font", 0);
 		FPSMeter = GetBool("FPSMeter", false);
-		Console = GetBool("Console", false);
+		Console = true; // BS505: diagnostics - in-game console must be on from the first frame
 		Chat = GetBool("Chat", true);
 		ShowDamage = GetBool("ShowDamage", false);
 		BulletHole = GetBool("BulletHole", true);
