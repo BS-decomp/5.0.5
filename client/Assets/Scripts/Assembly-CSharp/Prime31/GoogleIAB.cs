@@ -8,18 +8,25 @@ namespace Prime31
 
 		static GoogleIAB()
 		{
-			if (Application.platform != RuntimePlatform.Android)
+			// BS505: com.prime31.GoogleIABPlugin is absent from the APK. Billing is off:
+			// _plugin stays null and every method below returns early.
+			try
 			{
-				return;
+				Debug.Log("[BS505] GoogleIAB disabled (no Java SDK)");
 			}
-			using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.prime31.GoogleIABPlugin"))
+			catch (System.Exception ex)
 			{
-				_plugin = androidJavaClass.CallStatic<AndroidJavaObject>("instance", new object[0]);
+				Debug.LogWarning("[BS505] GoogleIAB log failed: " + ex.Message);
 			}
 		}
 
 		public static void enableLogging(bool shouldEnable)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				if (shouldEnable)
@@ -32,6 +39,11 @@ namespace Prime31
 
 		public static void setAutoVerifySignatures(bool shouldVerify)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("setAutoVerifySignatures", shouldVerify);
@@ -40,6 +52,11 @@ namespace Prime31
 
 		public static void init(string publicKey)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("init", publicKey);
@@ -48,6 +65,11 @@ namespace Prime31
 
 		public static void unbindService()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("unbindService");
@@ -56,6 +78,11 @@ namespace Prime31
 
 		public static bool areSubscriptionsSupported()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return default;
+			}
 			if (Application.platform != RuntimePlatform.Android)
 			{
 				return false;
@@ -65,6 +92,11 @@ namespace Prime31
 
 		public static void queryInventory(string[] skus)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("queryInventory", new object[1] { skus });
@@ -78,6 +110,11 @@ namespace Prime31
 
 		public static void purchaseProduct(string sku, string developerPayload)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("purchaseProduct", sku, developerPayload);
@@ -86,6 +123,11 @@ namespace Prime31
 
 		public static void consumeProduct(string sku)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("consumeProduct", sku);
@@ -94,6 +136,11 @@ namespace Prime31
 
 		public static void consumeProducts(string[] skus)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("consumeProducts", new object[1] { skus });

@@ -72,8 +72,23 @@ namespace AppodealAds.Unity.Android
 			return activity;
 		}
 
+		// BS505: com.appodeal.* is absent from the APK - ads are disabled completely.
+		private static readonly bool JavaSdkPresent = false;
+
 		public void initialize(string appKey, int adTypes)
 		{
+			if (!JavaSdkPresent)
+			{
+				try
+				{
+					UnityEngine.Debug.Log("[BS505] Appodeal disabled (no Java SDK)");
+				}
+				catch (System.Exception ex)
+				{
+					UnityEngine.Debug.LogWarning("[BS505] Appodeal log failed: " + ex.Message);
+				}
+				return;
+			}
 			getAppodealClass().CallStatic("setFramework", "unity", Appodeal.getPluginVersion());
 			if ((adTypes & 0x40) > 0)
 			{

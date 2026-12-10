@@ -98,7 +98,63 @@ public class BS505Diagnostics : MonoBehaviour
 		// BS505: diagnostics - logMessageReceivedThreaded also reports main thread logs,
 		// so one subscription is enough and nothing is captured twice.
 		Application.logMessageReceivedThreaded += OnLogMessage;
+		StartCoroutine(WatchScenes());
+		StartCoroutine(LogActiveSceneAfterStart());
 		UnityEngine.Debug.Log("[BS505] diagnostics active, console visible, log file: " + logPath);
+	}
+
+	// BS505: diagnostics - the project ships its own UnityEngine.SceneManagement.SceneManager
+	// shim without sceneLoaded/GetActiveScene, so scene changes are polled instead. The name
+	// is decrypted with the same key LevelManager uses (Utils.test), falling back to the raw
+	// encrypted name while the key is not set yet.
+	private static string CurrentSceneName()
+	{
+		try
+		{
+			string raw = Application.loadedLevelName;
+			if (string.IsNullOrEmpty(raw) || string.IsNullOrEmpty(Utils.test))
+			{
+				return raw;
+			}
+			return Utils.XOR(raw.Replace("#", "/"), Utils.test, false);
+		}
+		catch (Exception)
+		{
+			return "?";
+		}
+	}
+
+	private static int CurrentSceneIndex()
+	{
+		try
+		{
+			return Application.loadedLevel;
+		}
+		catch (Exception)
+		{
+			return -1;
+		}
+	}
+
+	private System.Collections.IEnumerator WatchScenes()
+	{
+		string last = null;
+		while (true)
+		{
+			string name = CurrentSceneName();
+			if (!string.IsNullOrEmpty(name) && name != last)
+			{
+				last = name;
+				UnityEngine.Debug.Log("[BS505] scene loaded: " + name + " buildIndex=" + CurrentSceneIndex());
+			}
+			yield return new WaitForSecondsRealtime(0.5f);
+		}
+	}
+
+	private System.Collections.IEnumerator LogActiveSceneAfterStart()
+	{
+		yield return new WaitForSecondsRealtime(2f);
+		UnityEngine.Debug.Log("[BS505] active scene after 2s: " + CurrentSceneName() + " buildIndex=" + CurrentSceneIndex());
 	}
 
 	private void OnDestroy()

@@ -6,6 +6,9 @@ public class YandexAppMetricaAndroid : BaseYandexAppMetrica
 {
 	private AndroidJavaClass metricaClass;
 
+	// BS505: com.yandex.metrica.* is absent from the APK - never touch the Java SDK.
+	private static readonly bool JavaSdkPresent = false;
+
 	public override bool CollectInstalledApps
 	{
 		get
@@ -51,6 +54,18 @@ public class YandexAppMetricaAndroid : BaseYandexAppMetrica
 
 	public override void ActivateWithAPIKey(string apiKey)
 	{
+		if (!JavaSdkPresent)
+		{
+			try
+			{
+				Debug.Log("[BS505] YandexAppMetrica disabled (no Java SDK)");
+			}
+			catch (System.Exception ex)
+			{
+				Debug.LogWarning("[BS505] YandexAppMetrica log failed: " + ex.Message);
+			}
+			return;
+		}
 		base.ActivateWithAPIKey(apiKey);
 		metricaClass = new AndroidJavaClass("com.yandex.metrica.YandexMetrica");
 		using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
@@ -62,6 +77,18 @@ public class YandexAppMetricaAndroid : BaseYandexAppMetrica
 
 	public override void ActivateWithConfiguration(YandexAppMetricaConfig config)
 	{
+		if (!JavaSdkPresent)
+		{
+			try
+			{
+				Debug.Log("[BS505] YandexAppMetrica disabled (no Java SDK)");
+			}
+			catch (System.Exception ex)
+			{
+				Debug.LogWarning("[BS505] YandexAppMetrica log failed: " + ex.Message);
+			}
+			return;
+		}
 		base.ActivateWithConfiguration(config);
 		metricaClass = new AndroidJavaClass("com.yandex.metrica.YandexMetrica");
 		using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))

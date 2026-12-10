@@ -26,6 +26,10 @@ public class AppMetrica : MonoBehaviour
 
 	private static object syncRoot = new UnityEngine.Object();
 
+	// BS505: com.yandex.metrica.* is not in the APK any more. Not const, so the compiler
+	// keeps the old code below reachable and does not warn about it.
+	private static readonly bool JavaSdkPresent = false;
+
 	public static IYandexAppMetrica Instance
 	{
 		get
@@ -63,6 +67,19 @@ public class AppMetrica : MonoBehaviour
 
 	private void Awake()
 	{
+		// BS505: analytics is off, the Java SDK is gone.
+		if (!JavaSdkPresent)
+		{
+			try
+			{
+				Debug.Log("[BS505] AppMetrica disabled (no Java SDK)");
+			}
+			catch (Exception ex)
+			{
+				Debug.LogWarning("[BS505] AppMetrica log failed: " + ex.Message);
+			}
+			return;
+		}
 		if (!_isInitialized)
 		{
 			_isInitialized = true;
@@ -77,6 +94,10 @@ public class AppMetrica : MonoBehaviour
 
 	private void Start()
 	{
+		if (!JavaSdkPresent)
+		{
+			return;
+		}
 		Instance.OnResumeApplication();
 	}
 

@@ -10,18 +10,26 @@ namespace Prime31
 
 		static PlayGameServices()
 		{
-			if (Application.platform != RuntimePlatform.Android)
+			// BS505: com.prime31.PlayGameServicesPlugin is absent from the APK. Sign-in,
+			// achievements and leaderboards are off: _plugin stays null and every method
+			// below returns early.
+			try
 			{
-				return;
+				Debug.Log("[BS505] PlayGameServices disabled (no Java SDK)");
 			}
-			using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.prime31.PlayGameServicesPlugin"))
+			catch (System.Exception ex)
 			{
-				_plugin = androidJavaClass.CallStatic<AndroidJavaObject>("instance", new object[0]);
+				Debug.LogWarning("[BS505] PlayGameServices log failed: " + ex.Message);
 			}
 		}
 
 		public static string getGamesServerAuthCode(string serverClientId)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return default;
+			}
 			if (Application.platform != RuntimePlatform.Android)
 			{
 				return null;
@@ -31,6 +39,11 @@ namespace Prime31
 
 		private static void getGamesServerAuthCode2(string serverClientId)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("getGamesServerAuthCode2", serverClientId);
@@ -49,6 +62,11 @@ namespace Prime31
 
 		public static void setMaxSnapshotConflictResolveRetries(int maxRetries)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("setMaxSnapshotConflictResolveRetries", maxRetries);
@@ -57,6 +75,11 @@ namespace Prime31
 
 		public static void enableDebugLog(bool shouldEnable)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("enableDebugLog", shouldEnable);
@@ -65,6 +88,11 @@ namespace Prime31
 
 		public static void setToastSettings(GPGToastPlacement placement)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("setToastSettings", (int)placement);
@@ -73,6 +101,11 @@ namespace Prime31
 
 		public static string getLaunchInvitation()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return default;
+			}
 			if (Application.platform != RuntimePlatform.Android)
 			{
 				return null;
@@ -86,6 +119,11 @@ namespace Prime31
 
 		public static void attemptSilentAuthentication()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("attemptSilentAuthentication");
@@ -94,6 +132,11 @@ namespace Prime31
 
 		public static void authenticate()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("authenticate");
@@ -102,6 +145,11 @@ namespace Prime31
 
 		public static void signOut()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("signOut");
@@ -110,6 +158,11 @@ namespace Prime31
 
 		public static bool isSignedIn()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return default;
+			}
 			if (Application.platform != RuntimePlatform.Android)
 			{
 				return false;
@@ -119,6 +172,11 @@ namespace Prime31
 
 		public static GPGPlayerInfo getLocalPlayerInfo()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return new GPGPlayerInfo();
+			}
 			GPGPlayerInfo result = new GPGPlayerInfo();
 			if (Application.platform != RuntimePlatform.Android)
 			{
@@ -130,6 +188,11 @@ namespace Prime31
 
 		public static void loadPlayer(string playerId)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("loadPlayer", playerId);
@@ -138,6 +201,11 @@ namespace Prime31
 
 		public static void loadPlayerStats(bool forceReload = false)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("loadPlayerStats", forceReload);
@@ -146,6 +214,11 @@ namespace Prime31
 
 		public static void reloadAchievementAndLeaderboardData()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("loadBasicModelData");
@@ -154,6 +227,11 @@ namespace Prime31
 
 		public static void loadProfileImageForUri(string uri)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("loadProfileImageForUri", uri);
@@ -162,6 +240,11 @@ namespace Prime31
 
 		public static void showShareDialog(string prefillText = null, string urlToShare = null)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("showShareDialog", prefillText, urlToShare);
@@ -170,6 +253,11 @@ namespace Prime31
 
 		public static void showVideoCaptureOverlay()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("showVideoCaptureOverlay");
@@ -178,6 +266,11 @@ namespace Prime31
 
 		public static void showAchievements()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("showAchievements");
@@ -186,6 +279,11 @@ namespace Prime31
 
 		public static void revealAchievement(string achievementId)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("revealAchievement", achievementId);
@@ -194,6 +292,11 @@ namespace Prime31
 
 		public static void unlockAchievement(string achievementId, bool showsCompletionNotification = true)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("unlockAchievement", achievementId, showsCompletionNotification);
@@ -202,6 +305,11 @@ namespace Prime31
 
 		public static void incrementAchievement(string achievementId, int numSteps)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("incrementAchievement", achievementId, numSteps);
@@ -210,6 +318,11 @@ namespace Prime31
 
 		public static void setAchievementSteps(string achievementId, int numStep)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("setAchievementSteps", achievementId, numStep);
@@ -218,6 +331,11 @@ namespace Prime31
 
 		public static List<GPGAchievementMetadata> getAllAchievementMetadata()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return new List<GPGAchievementMetadata>();
+			}
 			if (Application.platform != RuntimePlatform.Android)
 			{
 				return new List<GPGAchievementMetadata>();
@@ -228,6 +346,11 @@ namespace Prime31
 
 		public static void showLeaderboard(string leaderboardId)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("showLeaderboard", leaderboardId);
@@ -236,6 +359,11 @@ namespace Prime31
 
 		public static void showLeaderboard(string leaderboardId, GPGLeaderboardTimeScope timeScope)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("showLeaderboardWithTimeScope", leaderboardId, (int)timeScope);
@@ -244,6 +372,11 @@ namespace Prime31
 
 		public static void showLeaderboards()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("showLeaderboards");
@@ -252,6 +385,11 @@ namespace Prime31
 
 		public static void submitScore(string leaderboardId, long score, string scoreTag = "")
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("submitScore", leaderboardId, score, scoreTag);
@@ -260,6 +398,11 @@ namespace Prime31
 
 		public static void loadScoresForLeaderboard(string leaderboardId, GPGLeaderboardTimeScope timeScope, bool isSocial, bool personalWindow)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("loadScoresForLeaderboard", leaderboardId, (int)timeScope, isSocial, personalWindow);
@@ -268,6 +411,11 @@ namespace Prime31
 
 		public static void loadMoreScoresForLeaderboard(string leaderboardId)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("loadMoreScoresForLeaderboard", leaderboardId);
@@ -276,6 +424,11 @@ namespace Prime31
 
 		public static void loadCurrentPlayerLeaderboardScore(string leaderboardId, GPGLeaderboardTimeScope timeScope, bool isSocial)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("loadCurrentPlayerLeaderboardScore", leaderboardId, (int)timeScope, isSocial);
@@ -284,6 +437,11 @@ namespace Prime31
 
 		public static List<GPGLeaderboardMetadata> getAllLeaderboardMetadata()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return new List<GPGLeaderboardMetadata>();
+			}
 			if (Application.platform != RuntimePlatform.Android)
 			{
 				return new List<GPGLeaderboardMetadata>();
@@ -294,6 +452,11 @@ namespace Prime31
 
 		public static void loadAllEvents()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("loadAllEvents");
@@ -302,6 +465,11 @@ namespace Prime31
 
 		public static void incrementEvent(string eventId, int steps)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android && steps > 0)
 			{
 				_plugin.Call("incrementEvent", eventId, steps);
@@ -311,6 +479,11 @@ namespace Prime31
 		[Obsolete("Google has deprecated Quests. http://bit.ly/2nPCO8d")]
 		public static void loadAllQuests()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("loadAllQuests");
@@ -320,6 +493,11 @@ namespace Prime31
 		[Obsolete("Google has deprecated Quests. http://bit.ly/2nPCO8d")]
 		public static void showStateChangedPopup(string questId)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("showStateChangedPopup", questId);
@@ -329,6 +507,11 @@ namespace Prime31
 		[Obsolete("Google has deprecated Quests. http://bit.ly/2nPCO8d")]
 		public static void showQuestList()
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("showQuestList");
@@ -338,6 +521,11 @@ namespace Prime31
 		[Obsolete("Google has deprecated Quests. http://bit.ly/2nPCO8d")]
 		public static void claimQuestMilestone(string questId, string questMilestoneId)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("claimQuest", questId, questMilestoneId);
@@ -346,6 +534,11 @@ namespace Prime31
 
 		public static void showSnapshotList(int maxSavedGamesToShow, string title, bool allowAddButton, bool allowDelete)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("showSnapshotList", maxSavedGamesToShow, title, allowAddButton, allowDelete);
@@ -354,6 +547,11 @@ namespace Prime31
 
 		public static void saveSnapshot(string snapshotName, bool createIfMissing, byte[] data, string description, GPGSnapshotConflictPolicy conflictPolicy = GPGSnapshotConflictPolicy.MostRecentlyModified, long playedTimeMilliseconds = 0, long progressValue = -1)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("saveSnapshot", snapshotName, createIfMissing, data, description, (int)conflictPolicy, playedTimeMilliseconds, progressValue);
@@ -362,6 +560,11 @@ namespace Prime31
 
 		public static void loadSnapshot(string snapshotName)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("loadSnapshot", snapshotName);
@@ -370,6 +573,11 @@ namespace Prime31
 
 		public static void deleteSnapshot(string snapshotName)
 		{
+			// BS505: Java plugin absent - no-op.
+			if (_plugin == null)
+			{
+				return;
+			}
 			if (Application.platform == RuntimePlatform.Android)
 			{
 				_plugin.Call("deleteSnapshot", snapshotName);

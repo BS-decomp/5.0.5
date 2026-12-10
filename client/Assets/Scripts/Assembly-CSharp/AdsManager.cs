@@ -26,8 +26,23 @@ public class AdsManager : MonoBehaviour, IInterstitialAdListener, IRewardedVideo
 		Init();
 	}
 
+	// BS505: ad SDK removed; no javaclass, no callbacks.
+	private static readonly bool AdSdkPresent = false;
+
 	private void Init()
 	{
+		if (!AdSdkPresent)
+		{
+			try
+			{
+				UnityEngine.Debug.Log("[BS505] AdsManager disabled (no ad SDK)");
+			}
+			catch (System.Exception ex)
+			{
+				UnityEngine.Debug.LogWarning("[BS505] AdsManager log failed: " + ex.Message);
+			}
+			return;
+		}
 		Appodeal.disableNetwork("avocarrot");
 		Appodeal.disableNetwork("facebook");
 		Appodeal.disableNetwork("flurry");
@@ -63,6 +78,11 @@ public class AdsManager : MonoBehaviour, IInterstitialAdListener, IRewardedVideo
 
 	public static void ShowAny(string placement)
 	{
+		// BS505: no ad SDK -> nothing to show.
+		if (!AdSdkPresent)
+		{
+			return;
+		}
 		if (Appodeal.isLoaded(3))
 		{
 			isShow = true;
@@ -82,6 +102,11 @@ public class AdsManager : MonoBehaviour, IInterstitialAdListener, IRewardedVideo
 
 	public static void ShowInterstitial(string placement)
 	{
+		// BS505: no ad SDK -> nothing to show.
+		if (!AdSdkPresent)
+		{
+			return;
+		}
 		if (Appodeal.isLoaded(3))
 		{
 			isShow = true;
@@ -100,6 +125,13 @@ public class AdsManager : MonoBehaviour, IInterstitialAdListener, IRewardedVideo
 		RewardedVideoFailed = failed;
 		RewardedVideoAborted = aborted;
 		FinishRewardedVideo = -1;
+		// BS505: no ad SDK. Report "not available" through the same path as an empty
+		// inventory, so the UI unblocks and the player gets no reward.
+		if (!AdSdkPresent)
+		{
+			RewardedVideoFinished(2);
+			return;
+		}
 		if (Appodeal.isLoaded(128))
 		{
 			isShow = true;
