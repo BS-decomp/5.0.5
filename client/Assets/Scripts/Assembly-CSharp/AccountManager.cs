@@ -15,6 +15,8 @@ public class AccountManager : MonoBehaviour
 
 	private string OldData;
 
+	private static readonly bool anticheatEnabled = false; // BS505: anticheat disabled
+
 	public static CryptoBool isConnect;
 
 	public static CryptoString AccountID;
@@ -82,17 +84,13 @@ public class AccountManager : MonoBehaviour
 					break;
 				case "ban":
 					failed("Account Ban");
-					TimerManager.In(10f, false, () =>
-					{
-						Application.Quit();
-					});
+					// BS505: anticheat disabled - server ban reply no longer quits the app
+					Debug.LogWarning("[BS505] account ban quit suppressed");
 					break;
 				case "deviceban":
 					failed("Device Ban");
-					TimerManager.In(10f, false, () =>
-					{
-						Application.Quit();
-					});
+					// BS505: anticheat disabled - server ban reply no longer quits the app
+					Debug.LogWarning("[BS505] device ban quit suppressed");
 					break;
 				case "oldversion":
 					failed(Localization.Get("Old Version"));
@@ -130,6 +128,12 @@ public class AccountManager : MonoBehaviour
 
 	public static bool CheckAndroidEmulator()
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			Debug.LogWarning("[BS505] emulator check suppressed");
+			return false;
+		}
 		if (AndroidEmulatorDetector.isEmulator() && !CryptoPrefs.GetBool("AndroidEmulator", false))
 		{
 			TimerManager.In(0.2f, false, () =>
@@ -169,10 +173,8 @@ public class AccountManager : MonoBehaviour
 					break;
 				case "deviceban":
 					failed("Device Ban");
-					TimerManager.In(5f, false, () =>
-					{
-						Application.Quit();
-					});
+					// BS505: anticheat disabled - server ban reply no longer quits the app
+					Debug.LogWarning("[BS505] device ban quit suppressed");
 					break;
 				default:
 					data = Utils.XOR(data, GameSettings.instance.Keys[key], false);

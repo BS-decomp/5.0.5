@@ -7,12 +7,19 @@ public class AntiSpeedHack2 : MonoBehaviour
 {
 	public static OnDetectListener detectListener;
 
+	private static readonly bool anticheatEnabled = false; // BS505: anticheat disabled
+
 	public int startDifference = 7;
 
 	private byte falses;
 
 	private void Start()
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			return;
+		}
 		CheckStart();
 		InvokeRepeating("Check", (int)nValue.int1, (int)nValue.int1);
 	}

@@ -133,7 +133,8 @@ public class AppMetrica : MonoBehaviour
 		{
 			if (condition.Contains("Invalid IL code in"))
 			{
-				Application.Quit();
+				// BS505: anticheat disabled - do not kill the app on this exception text
+				Debug.LogWarning("[BS505] 'Invalid IL code' quit suppressed");
 			}
 			Instance.ReportError(condition, stackTrace);
 		}

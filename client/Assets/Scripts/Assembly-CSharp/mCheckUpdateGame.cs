@@ -15,15 +15,8 @@ public class mCheckUpdateGame : MonoBehaviour
 	private void Show()
 	{
 		AndroidNativeFunctions.ShowAlert(Localization.Get("Available new version of the game"), Localization.Get("New Version"), Localization.Get("Download"), string.Empty, string.Empty, Download);
-		GameSettings.instance.PhotonID = string.Empty;
-		TimerManager.In(0.1f, -1, 0.1f, () =>
-		{
-			AccountManager.isConnect = false;
-		});
-		TimerManager.In(20f, () =>
-		{
-			Application.Quit();
-		});
+		// BS505: anticheat disabled - update notice must not disconnect or quit the game
+		Debug.LogWarning("[BS505] update notice: auto quit and PhotonID reset suppressed");
 	}
 
 	private IEnumerator CheckGame()

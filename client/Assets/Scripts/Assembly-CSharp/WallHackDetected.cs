@@ -4,6 +4,8 @@ public class WallHackDetected : MonoBehaviour
 {
 	private CharacterController controller;
 
+	private static readonly bool anticheatEnabled = false; // BS505: anticheat disabled
+
 	private Transform controllerTransform;
 
 	private bool controllerVelocity;
@@ -16,6 +18,11 @@ public class WallHackDetected : MonoBehaviour
 
 	private void Start()
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			return;
+		}
 		GameObject gameObject = new GameObject("CharacterController");
 		controller = gameObject.AddComponent<CharacterController>();
 		controllerTransform = gameObject.transform;

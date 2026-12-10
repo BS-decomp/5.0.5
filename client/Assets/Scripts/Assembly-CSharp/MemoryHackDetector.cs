@@ -8,6 +8,8 @@ public class MemoryHackDetector : MonoBehaviour
 {
 	public int interval;
 
+	private static readonly bool anticheatEnabled = false; // BS505: anticheat disabled
+
 	private bool detect;
 
 	private Task task;
@@ -16,6 +18,11 @@ public class MemoryHackDetector : MonoBehaviour
 
 	private void Awake()
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			return;
+		}
 		pid = Process.GetCurrentProcess().Id.ToString();
 		TimerManager.In(2f, () =>
 		{

@@ -31,6 +31,8 @@ namespace CodeStage.AntiCheat.Detectors
 
 		private static int instancesInScene;
 
+		private static readonly bool anticheatEnabled = false; // BS505: anticheat disabled
+
 		private bool signaturesAreNotGenuine;
 
 		private AllowedAssembly[] allowedAssemblies;
@@ -135,6 +137,12 @@ namespace CodeStage.AntiCheat.Detectors
 
 		private void StartDetectionInternal(UnityAction callback, UnityAction<string> callbackWithArgument)
 		{
+			// BS505: anticheat disabled
+			if (!anticheatEnabled)
+			{
+				Debug.LogWarning("[BS505] InjectionDetector suppressed");
+				return;
+			}
 			if (isRunning)
 			{
 				Debug.LogWarning("[ACTk] Injection Detector: already running!", this);

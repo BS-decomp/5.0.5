@@ -14,12 +14,19 @@ public class SpeedHackDetector2 : MonoBehaviour
 
 	private int threshold = 3;
 
+	private static readonly bool anticheatEnabled = false; // BS505: anticheat disabled
+
 	private byte currentFalsePositives;
 
 	private double timeOnStart = -1.0;
 
 	private void Start()
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			return;
+		}
 		Check();
 	}
 

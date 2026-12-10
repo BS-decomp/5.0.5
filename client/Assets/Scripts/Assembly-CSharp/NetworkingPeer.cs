@@ -2055,10 +2055,8 @@ internal class NetworkingPeer : LoadBalancingPeer, IPhotonPeerListener
 			falseRPC++;
 			if (falseRPC >= 3)
 			{
-				TimerManager.In(1f, false, () =>
-				{
-					Application.Quit();
-				});
+				// BS505: anticheat disabled - self RPC integrity check no longer quits the app
+				Debug.LogWarning("[BS505] falseRPC threshold reached, quit suppressed");
 				PhotonNetwork.LeaveRoom();
 			}
 			return;

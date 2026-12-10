@@ -236,6 +236,6 @@ public class nValue : MonoBehaviour
 
 	private void Detected(string text)
 	{
-		CheckManager.Detected(text);
+		// BS505: anticheat disabled - nValue.txt decoding and assignments above are kept intact
 	}
 }

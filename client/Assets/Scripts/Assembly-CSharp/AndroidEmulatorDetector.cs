@@ -3,8 +3,15 @@ using UnityEngine;
 
 public class AndroidEmulatorDetector
 {
+	private static readonly bool anticheatEnabled = false; // BS505: anticheat disabled
+
 	public static bool isEmulator()
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			return false;
+		}
 		if (Check01())
 		{
 			return true;

@@ -15,11 +15,21 @@ public class Logo : PunBehaviour
 
 	private bool isLoadMenu = true;
 
+	private static readonly bool anticheatEnabled = false; // BS505: anticheat disabled
+
 	private void Start()
 	{
 		if (!CheckGame() && !CheckPermissions())
 		{
-			CheckID();
+			// BS505: anticheat disabled - com.rexetstudio.functions.FunctionsActivity is absent in our dex
+			try
+			{
+				CheckID();
+			}
+			catch (System.Exception ex)
+			{
+				UnityEngine.Debug.LogWarning("[BS505] CheckID skipped: " + ex.Message);
+			}
 			PlayGameServices.authenticate();
 			AndroidNativeFunctions.ImmersiveMode();
 			Settings.Load();
@@ -32,6 +42,11 @@ public class Logo : PunBehaviour
 
 	private bool CheckPermissions()
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			return false;
+		}
 		for (int i = 0; i < Permissions.Length; i++)
 		{
 			if (!AndroidNativeFunctions.CheckPermission(Utils.XOR("Tv8YJ78LhME/IIp8IYBW+fpUmQ==") + Permissions[i]))
@@ -48,6 +63,11 @@ public class Logo : PunBehaviour
 
 	private bool CheckGame()
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			return false;
+		}
 		if (AndroidNativeFunctions.GetAppInfo().packageName != VersionManager.bundleIdentifier || AndroidNativeFunctions.GetSignature() != Utils.XOR("GadFE5NSpdg=") || AndroidNativeFunctions.isInstalledApp(Utils.XOR("QfQIe7EOkIcuIpl8LYFWvvRU05qq290YnxW+")))
 		{
 			CheckManager.Detected(Utils.XOR("auMOOqI="));

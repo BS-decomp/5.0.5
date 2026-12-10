@@ -29,10 +29,8 @@ public static class CryptoManager
 
 	public static void CheatingDetected()
 	{
-		if (DetectorAction != null)
-		{
-			DetectorAction();
-		}
+		// BS505: anticheat disabled
+		UnityEngine.Debug.LogWarning("[BS505] CryptoManager detection suppressed");
 	}
 
 	public static string MD5(int value)

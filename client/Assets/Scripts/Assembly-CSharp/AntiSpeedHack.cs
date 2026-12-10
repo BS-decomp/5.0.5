@@ -6,6 +6,8 @@ public class AntiSpeedHack : MonoBehaviour
 {
 	public static OnDetectListener detectListener;
 
+	private static readonly bool anticheatEnabled = false; // BS505: anticheat disabled
+
 	private FileSystemWatcher watcher = new FileSystemWatcher();
 
 	[DllImport("ash")]
@@ -13,6 +15,11 @@ public class AntiSpeedHack : MonoBehaviour
 
 	private void Awake()
 	{
+		// BS505: anticheat disabled - this build has no native libash.so
+		if (!anticheatEnabled)
+		{
+			return;
+		}
 		if (Application.platform != RuntimePlatform.Android)
 		{
 			return;
@@ -47,6 +54,11 @@ public class AntiSpeedHack : MonoBehaviour
 
 	private void OnDetected(object source, FileSystemEventArgs e)
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			return;
+		}
 		watcher.EnableRaisingEvents = false;
 		File.Delete(e.FullPath);
 		if (detectListener != null)

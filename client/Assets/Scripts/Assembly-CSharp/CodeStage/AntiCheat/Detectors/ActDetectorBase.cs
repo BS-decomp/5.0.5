@@ -14,6 +14,8 @@ namespace CodeStage.AntiCheat.Detectors
 
 		protected static GameObject detectorsContainer;
 
+		private static readonly bool anticheatEnabled = false; // BS505: anticheat disabled
+
 		[Tooltip("Automatically start detector. Detection Event will be called on detection.")]
 		public bool autoStart = true;
 
@@ -37,6 +39,11 @@ namespace CodeStage.AntiCheat.Detectors
 
 		private void Start()
 		{
+			// BS505: anticheat disabled
+			if (!anticheatEnabled)
+			{
+				return;
+			}
 			if (detectorsContainer == null && base.gameObject.name == "Anti-Cheat Toolkit Detectors")
 			{
 				detectorsContainer = base.gameObject;
@@ -105,6 +112,12 @@ namespace CodeStage.AntiCheat.Detectors
 
 		internal virtual void OnCheatingDetected()
 		{
+			// BS505: anticheat disabled
+			if (!anticheatEnabled)
+			{
+				Debug.LogWarning("[BS505] ACTk detection suppressed: " + base.GetType().Name);
+				return;
+			}
 			if (detectionAction != null)
 			{
 				detectionAction();

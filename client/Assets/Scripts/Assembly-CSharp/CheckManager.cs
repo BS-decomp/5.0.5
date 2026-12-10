@@ -24,9 +24,16 @@ public class CheckManager : MonoBehaviour
 
 	private static bool isQuit;
 
+	private static readonly bool anticheatEnabled = false; // BS505: anticheat disabled
+
 	private void Start()
 	{
 		UnityEngine.Object.DontDestroyOnLoad(base.gameObject);
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			return;
+		}
 		AntiSpeedHack.detectListener = (OnDetectListener)Delegate.Combine(AntiSpeedHack.detectListener, (OnDetectListener)(() =>
 		{
 			Detected(Utils.XOR("fOEZMLRCqI4sLg=="));
@@ -61,6 +68,12 @@ public class CheckManager : MonoBehaviour
 
 	public static void Detected(string text, string log)
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			UnityEngine.Debug.LogWarning("[BS505] detection suppressed: " + text);
+			return;
+		}
 		if (!isQuit && !isDetected)
 		{
 			GameSettings.instance.PhotonID = string.Empty;
@@ -79,6 +92,12 @@ public class CheckManager : MonoBehaviour
 
 	public static void Quit()
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			UnityEngine.Debug.LogWarning("[BS505] forced quit suppressed");
+			return;
+		}
 		if (!isQuit)
 		{
 			isQuit = true;
@@ -103,6 +122,11 @@ public class CheckManager : MonoBehaviour
 
 	private void OnApplicationPause(bool pause)
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			return;
+		}
 		if (pause)
 		{
 			if (PauseTimer != null)
@@ -155,6 +179,11 @@ public class CheckManager : MonoBehaviour
 
 	private void CheckRoot()
 	{
+		// BS505: anticheat disabled
+		if (!anticheatEnabled)
+		{
+			return;
+		}
 		string ggName = CryptoPrefs.GetString(Utils.XOR("aNZRG7EPhQ=="));
 		string[] apps = new string[0];
 		if (!PhotonNetwork.inRoom)
