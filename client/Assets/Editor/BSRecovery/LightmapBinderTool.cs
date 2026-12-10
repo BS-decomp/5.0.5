@@ -76,7 +76,7 @@ namespace BSRecovery
         public static void VerifyAll() { Verify(); }
 
         public static void HeadlessBuildAll() { EditorApplication.Exit(Build(null) ? 0 : 8); }
-        public static void HeadlessBuildOne() { EditorApplication.Exit(Build("Assets/Levels/ulXv8A==.unity") ? 0 : 8); }
+        public static void HeadlessBuildOne() { EditorApplication.Exit(Build("Assets/Levels/Menu.unity") ? 0 : 8); }
         public static void HeadlessVerify() { EditorApplication.Exit(Verify() ? 0 : 9); }
 
         // ---------- build ----------

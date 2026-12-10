@@ -8,7 +8,7 @@
  "scenes": [
   {
    "level": "level0",
-   "scenePath": "Assets/Levels/u1#m6g==.unity",
+   "scenePath": "Assets/Levels/Logo.unity",
    "lightmapsMode": 1,
    "bakedColorSpace": 0,
    "lightmaps": [],
@@ -18,7 +18,7 @@
   },
   {
    "level": "level1",
-   "scenePath": "Assets/Levels/ulXv8A==.unity",
+   "scenePath": "Assets/Levels/Menu.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -33,7 +33,7 @@
      "completeImageSize": 4194303,
      "guid": "81e9a2f8ff5d6804799bff40092e4c54",
      "png": {
-      "path": "Assets/Levels/ulXv8A==/LightmapFar-0.png",
+      "path": "Assets/Levels/Menu/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -310,7 +310,7 @@
   },
   {
    "level": "level2",
-   "scenePath": "Assets/Levels/Maps/Tutorials/MainTutorial/ulHo6+mcmYbQf8WI.unity",
+   "scenePath": "Assets/Levels/Maps/Tutorials/MainTutorial/MainTutorial.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -325,7 +325,7 @@
      "completeImageSize": 4194303,
      "guid": "dfde8dc95c32c8241a01301402f0b853",
      "png": {
-      "path": "Assets/Levels/Maps/Tutorials/MainTutorial/ulHo6+mcmYbQf8WI/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Tutorials/MainTutorial/MainTutorial/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -578,7 +578,7 @@
   },
   {
    "level": "level3",
-   "scenePath": "Assets/Levels/Maps/Tutorials/ShootingRange/pFju6smAg46CRMWK#1Q=.unity",
+   "scenePath": "Assets/Levels/Maps/Tutorials/ShootingRange/Shooting Range.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -593,7 +593,7 @@
      "completeImageSize": 4194303,
      "guid": "d16c4d3cefd001a40b8273424858e9b6",
      "png": {
-      "path": "Assets/Levels/Maps/Tutorials/ShootingRange/pFju6smAg46CRMWK#1Q=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Tutorials/ShootingRange/Shooting Range/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -1410,7 +1410,7 @@
   },
   {
    "level": "level4",
-   "scenePath": "Assets/Levels/Maps/Others/Dust/s0Xy8Q==.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Dust/Dust.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -1425,7 +1425,7 @@
      "completeImageSize": 4194303,
      "guid": "b6e14d4f171d5c14fa622cf6d9d7dfdb",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Dust/s0Xy8Q==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Dust/Dust/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -3166,7 +3166,7 @@
   },
   {
    "level": "level5",
-   "scenePath": "Assets/Levels/Maps/Others/Aim/tlns.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Aim/Aim.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -3181,7 +3181,7 @@
      "completeImageSize": 4194303,
      "guid": "a4300013f857ce74388bda7310a003be",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Aim/tlns/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Aim/Aim/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -3266,7 +3266,7 @@
   },
   {
    "level": "level6",
-   "scenePath": "Assets/Levels/Maps/Others/3000/xACxtQ==.unity",
+   "scenePath": "Assets/Levels/Maps/Others/3000/3000.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -3281,7 +3281,7 @@
      "completeImageSize": 4194303,
      "guid": "3f27bfa9e4f409043b64ce0348d4478f",
      "png": {
-      "path": "Assets/Levels/Maps/Others/3000/xACxtQ==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/3000/3000/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -3342,7 +3342,7 @@
   },
   {
    "level": "level7",
-   "scenePath": "Assets/Levels/Maps/Others/Office/uFbn7N6M.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Office/Office.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -3357,7 +3357,7 @@
      "completeImageSize": 4194303,
      "guid": "0b067e640bc903349b183128b2295918",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Office/uFbn7N6M/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Office/Office/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -5506,7 +5506,7 @@
   },
   {
    "level": "level8",
-   "scenePath": "Assets/Levels/Maps/Others/Snow/pF7u8g==.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Snow/Snow.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -5521,7 +5521,7 @@
      "completeImageSize": 4194303,
      "guid": "e3cc717c31c95594b9bb2314e19ee226",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Snow/pF7u8g==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Snow/Snow/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -5678,7 +5678,7 @@
   },
   {
    "level": "level9",
-   "scenePath": "Assets/Levels/Maps/Others/Rast/pVHy8Q==.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Rast/Rast.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -5693,7 +5693,7 @@
      "completeImageSize": 4194303,
      "guid": "e4e010944125f56409d177c094e4a910",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Rast/pVHy8Q==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Rast/Rast/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -5910,7 +5910,7 @@
   },
   {
    "level": "level10",
-   "scenePath": "Assets/Levels/Maps/Others/Nauts/uVH08c4=.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Nauts/Nauts.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -5925,7 +5925,7 @@
      "completeImageSize": 4194303,
      "guid": "7824eb276ca7dde48bc5bebbf32aa648",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Nauts/uVH08c4=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Nauts/Nauts/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -7102,7 +7102,7 @@
   },
   {
    "level": "level11",
-   "scenePath": "Assets/Levels/Maps/DeathRun/Jacuda/vVHi8NmI.unity",
+   "scenePath": "Assets/Levels/Maps/DeathRun/Jacuda/Jacuda.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -7117,7 +7117,7 @@
      "completeImageSize": 4194303,
      "guid": "78fe2e72c506a8442907d6c77dad5c06",
      "png": {
-      "path": "Assets/Levels/Maps/DeathRun/Jacuda/vVHi8NmI/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/DeathRun/Jacuda/Jacuda/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -7454,7 +7454,7 @@
   },
   {
    "level": "level12",
-   "scenePath": "Assets/Levels/Maps/DeathRun/Firati/sVnz5MmA.unity",
+   "scenePath": "Assets/Levels/Maps/DeathRun/Firati/Firati.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -7469,7 +7469,7 @@
      "completeImageSize": 4194303,
      "guid": "f01ea357db51d8a45a364b5a5332337a",
      "png": {
-      "path": "Assets/Levels/Maps/DeathRun/Firati/sVnz5MmA/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/DeathRun/Firati/Firati/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -7842,7 +7842,7 @@
   },
   {
    "level": "level13",
-   "scenePath": "Assets/Levels/Maps/DeathRun/Grade/sELg4dg=.unity",
+   "scenePath": "Assets/Levels/Maps/DeathRun/Grade/Grade.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -7857,7 +7857,7 @@
      "completeImageSize": 4194303,
      "guid": "2de1a59045bd4124dafcf8338e2f1d31",
      "png": {
-      "path": "Assets/Levels/Maps/DeathRun/Grade/sELg4dg=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/DeathRun/Grade/Grade/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -8314,7 +8314,7 @@
   },
   {
    "level": "level14",
-   "scenePath": "Assets/Levels/Maps/Hunter/Military Range/ulnt7MmIn5CCRMWK#1Q=.unity",
+   "scenePath": "Assets/Levels/Maps/Hunter/Military Range/Military Range.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -8329,7 +8329,7 @@
      "completeImageSize": 4194303,
      "guid": "dddcde1c1ff4eba42a6849b6ab41f579",
      "png": {
-      "path": "Assets/Levels/Maps/Hunter/Military Range/ulnt7MmIn5CCRMWK#1Q=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Hunter/Military Range/Military Range/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -8750,7 +8750,7 @@
   },
   {
    "level": "level15",
-   "scenePath": "Assets/Levels/Maps/Hunter/Hill/v1nt6Q==.unity",
+   "scenePath": "Assets/Levels/Maps/Hunter/Hill/Hill.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -8765,7 +8765,7 @@
      "completeImageSize": 4194303,
      "guid": "0cd229f0fb316674c9e1e75c6ecf1ad4",
      "png": {
-      "path": "Assets/Levels/Maps/Hunter/Hill/v1nt6Q==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Hunter/Hill/Hill/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -9294,7 +9294,7 @@
   },
   {
    "level": "level16",
-   "scenePath": "Assets/Levels/Maps/Others/Tecaza/o1Xi5MeI.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Tecaza/Tecaza.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -9309,7 +9309,7 @@
      "completeImageSize": 4194303,
      "guid": "e8175b49adf90c94eadfafd02155d905",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Tecaza/o1Xi5MeI/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Tecaza/Tecaza/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -10174,7 +10174,7 @@
   },
   {
    "level": "level17",
-   "scenePath": "Assets/Levels/Maps/Others/100HP/xgCxze0=.unity",
+   "scenePath": "Assets/Levels/Maps/Others/100HP/100HP.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -10189,7 +10189,7 @@
      "completeImageSize": 4194303,
      "guid": "f25bd02cc6dcb2f478afb133694d3ff2",
      "png": {
-      "path": "Assets/Levels/Maps/Others/100HP/xgCxze0=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/100HP/100HP/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -10274,7 +10274,7 @@
   },
   {
    "level": "level18",
-   "scenePath": "Assets/Levels/Maps/DeathRun/Ciald/tFng6dk=.unity",
+   "scenePath": "Assets/Levels/Maps/DeathRun/Ciald/Ciald.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -10289,7 +10289,7 @@
      "completeImageSize": 4194303,
      "guid": "009ae158d74a3374f9d87f3d7e02b3eb",
      "png": {
-      "path": "Assets/Levels/Maps/DeathRun/Ciald/tFng6dk=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/DeathRun/Ciald/Ciald/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -10770,7 +10770,7 @@
   },
   {
    "level": "level19",
-   "scenePath": "Assets/Levels/Maps/Others/Dust 2x2/s0Xy8Z3blds=.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Dust 2x2/Dust 2x2.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -10785,7 +10785,7 @@
      "completeImageSize": 4194303,
      "guid": "32d19063b69c7f24e818dd9c9b3363f8",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Dust 2x2/s0Xy8Z3blds=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Dust 2x2/Dust 2x2/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -11710,7 +11710,7 @@
   },
   {
    "level": "level20",
-   "scenePath": "Assets/Levels/Maps/Zombie/Battleforce/tVH18dGMi4bQdcE=.unity",
+   "scenePath": "Assets/Levels/Maps/Zombie/Battleforce/Battleforce.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -11725,7 +11725,7 @@
      "completeImageSize": 4194303,
      "guid": "10a11fbca317a7c42b16a2ed6a666183",
      "png": {
-      "path": "Assets/Levels/Maps/Zombie/Battleforce/tVH18dGMi4bQdcE=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Zombie/Battleforce/Battleforce/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -12254,7 +12254,7 @@
   },
   {
    "level": "level21",
-   "scenePath": "Assets/Levels/Maps/DeathRun/Long/u1#v4g==.unity",
+   "scenePath": "Assets/Levels/Maps/DeathRun/Long/Long.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -12269,7 +12269,7 @@
      "completeImageSize": 4194303,
      "guid": "9b4137e8dd7d075458a5d3c5aeba7925",
      "png": {
-      "path": "Assets/Levels/Maps/DeathRun/Long/u1#v4g==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/DeathRun/Long/Long/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -12870,7 +12870,7 @@
   },
   {
    "level": "level22",
-   "scenePath": "Assets/Levels/Maps/Others/Pool/p1#u6Q==.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Pool/Pool.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -12885,7 +12885,7 @@
      "completeImageSize": 4194303,
      "guid": "2a3cf30aed0db7f41ab27fc65a71f56d",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Pool/p1#u6Q==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Pool/Pool/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -13390,7 +13390,7 @@
   },
   {
    "level": "level23",
-   "scenePath": "Assets/Levels/Maps/Others/Villa/oVnt6dw=.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Villa/Villa.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -13405,7 +13405,7 @@
      "completeImageSize": 4194303,
      "guid": "fcf35916437f43645b5edbfa9864d59c",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Villa/oVnt6dw=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Villa/Villa/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -14534,7 +14534,7 @@
   },
   {
    "level": "level24",
-   "scenePath": "Assets/Levels/Maps/BunnyHop/Trainer/o0Lg7NOMnw==.unity",
+   "scenePath": "Assets/Levels/Maps/BunnyHop/Trainer/Trainer.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -14549,7 +14549,7 @@
      "completeImageSize": 4194303,
      "guid": "e1fd7b8d7df2082439e26facf092b7cb",
      "png": {
-      "path": "Assets/Levels/Maps/BunnyHop/Trainer/o0Lg7NOMnw==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/BunnyHop/Trainer/Trainer/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -15486,7 +15486,7 @@
   },
   {
    "level": "level25",
-   "scenePath": "Assets/Levels/Maps/BunnyHop/Speed/pEDk4Nk=.unity",
+   "scenePath": "Assets/Levels/Maps/BunnyHop/Speed/Speed.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -15501,7 +15501,7 @@
      "completeImageSize": 4194303,
      "guid": "7e7e9528d73b9c24d813551c26df22f3",
      "png": {
-      "path": "Assets/Levels/Maps/BunnyHop/Speed/pEDk4Nk=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/BunnyHop/Speed/Speed/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -16462,7 +16462,7 @@
   },
   {
    "level": "level26",
-   "scenePath": "Assets/Levels/Maps/Others/Skyline/pFv46dSHiA==.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Skyline/Skyline.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -16477,7 +16477,7 @@
      "completeImageSize": 4194303,
      "guid": "3782e936efdf1bc4ea1a0da503bf44b4",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Skyline/pFv46dSHiA==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Skyline/Skyline/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -17714,7 +17714,7 @@
   },
   {
    "level": "level27",
-   "scenePath": "Assets/Levels/Maps/BunnyHop/Fall/sVHt6Q==.unity",
+   "scenePath": "Assets/Levels/Maps/BunnyHop/Fall/Fall.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -17729,7 +17729,7 @@
      "completeImageSize": 4194303,
      "guid": "e96b5a0c86eb58e47ad707e294b675d7",
      "png": {
-      "path": "Assets/Levels/Maps/BunnyHop/Fall/sVHt6Q==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/BunnyHop/Fall/Fall/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -18666,7 +18666,7 @@
   },
   {
    "level": "level28",
-   "scenePath": "Assets/Levels/Maps/BunnyHop/Eazy/slH7#A==.unity",
+   "scenePath": "Assets/Levels/Maps/BunnyHop/Eazy/Eazy.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -18681,7 +18681,7 @@
      "completeImageSize": 4194303,
      "guid": "c3ac26a8b27932a4494f6dcc408f37e0",
      "png": {
-      "path": "Assets/Levels/Maps/BunnyHop/Eazy/slH7#A==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/BunnyHop/Eazy/Eazy/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -19978,7 +19978,7 @@
   },
   {
    "level": "level29",
-   "scenePath": "Assets/Levels/Maps/HungerGames/Pyramids/p0nz5NCAiZo=.unity",
+   "scenePath": "Assets/Levels/Maps/HungerGames/Pyramids/Pyramids.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -19993,7 +19993,7 @@
      "completeImageSize": 4194303,
      "guid": "e9f8e14a652a3b349ad1cd71fc264eb6",
      "png": {
-      "path": "Assets/Levels/Maps/HungerGames/Pyramids/p0nz5NCAiZo=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/HungerGames/Pyramids/Pyramids/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -22142,7 +22142,7 @@
   },
   {
    "level": "level30",
-   "scenePath": "Assets/Levels/Maps/HungerGames/Coliseum/tF#t7M6MmIQ=.unity",
+   "scenePath": "Assets/Levels/Maps/HungerGames/Coliseum/Coliseum.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -22157,7 +22157,7 @@
      "completeImageSize": 4194303,
      "guid": "808f6b638da01384a89a66bbee6ce4ba",
      "png": {
-      "path": "Assets/Levels/Maps/HungerGames/Coliseum/tF#t7M6MmIQ=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/HungerGames/Coliseum/Coliseum/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -23910,7 +23910,7 @@
   },
   {
    "level": "level31",
-   "scenePath": "Assets/Levels/Maps/BunnyHop/Stronger/pETz6tOOiJs=.unity",
+   "scenePath": "Assets/Levels/Maps/BunnyHop/Stronger/Stronger.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -23925,7 +23925,7 @@
      "completeImageSize": 4194303,
      "guid": "9f90456cd227e214aa6275bbff1b63bc",
      "png": {
-      "path": "Assets/Levels/Maps/BunnyHop/Stronger/pETz6tOOiJs=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/BunnyHop/Stronger/Stronger/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -25114,7 +25114,7 @@
   },
   {
    "level": "level32",
-   "scenePath": "Assets/Levels/Maps/DeathRun/Stander/pETg69mMnw==.unity",
+   "scenePath": "Assets/Levels/Maps/DeathRun/Stander/Stander.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -25129,7 +25129,7 @@
      "completeImageSize": 4194303,
      "guid": "e49c892937db2dd40aef2ba8502de872",
      "png": {
-      "path": "Assets/Levels/Maps/DeathRun/Stander/pETg69mMnw==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/DeathRun/Stander/Stander/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -25766,7 +25766,7 @@
   },
   {
    "level": "level33",
-   "scenePath": "Assets/Levels/Maps/BunnyHop/Jumpout/vUXs9dKcmQ==.unity",
+   "scenePath": "Assets/Levels/Maps/BunnyHop/Jumpout/Jumpout.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -25781,7 +25781,7 @@
      "completeImageSize": 4194303,
      "guid": "db092bc6c59403f49b66a834900d5d23",
      "png": {
-      "path": "Assets/Levels/Maps/BunnyHop/Jumpout/vUXs9dKcmQ==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/BunnyHop/Jumpout/Jumpout/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -27162,7 +27162,7 @@
   },
   {
    "level": "level34",
-   "scenePath": "Assets/Levels/Maps/Others/Turbine/o0Xz59SHiA==.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Turbine/Turbine.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -27177,7 +27177,7 @@
      "completeImageSize": 4194303,
      "guid": "79991438818765245875dff1f1d6ea5a",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Turbine/o0Xz59SHiA==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Turbine/Turbine/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -28078,7 +28078,7 @@
   },
   {
    "level": "level35",
-   "scenePath": "Assets/Levels/Maps/Others/Compact/tF#s9dyKmQ==.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Compact/Compact.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -28093,7 +28093,7 @@
      "completeImageSize": 4194303,
      "guid": "bb89010c22b0c2f4f988270667661b4a",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Compact/tF#s9dyKmQ==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Compact/Compact/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -28418,7 +28418,7 @@
   },
   {
    "level": "level36",
-   "scenePath": "Assets/Levels/Maps/Others/Upload/okDt6tyN.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Upload/Upload.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -28433,7 +28433,7 @@
      "completeImageSize": 4194303,
      "guid": "bfc62f2e7b9b0d9459fb1dc1f1d91b25",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Upload/okDt6tyN/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Upload/Upload/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -28722,7 +28722,7 @@
   },
   {
    "level": "level37",
-   "scenePath": "Assets/Levels/Maps/DeathRun/Fractal/sULg5smIgQ==.unity",
+   "scenePath": "Assets/Levels/Maps/DeathRun/Fractal/Fractal.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -28737,7 +28737,7 @@
      "completeImageSize": 4194303,
      "guid": "236aa2d7d7bc61e4b99543270a4c074d",
      "png": {
-      "path": "Assets/Levels/Maps/DeathRun/Fractal/sULg5smIgQ==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/DeathRun/Fractal/Fractal/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -29626,7 +29626,7 @@
   },
   {
    "level": "level38",
-   "scenePath": "Assets/Levels/Maps/Others/India/vl7l7Nw=.unity",
+   "scenePath": "Assets/Levels/Maps/Others/India/India.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -29641,7 +29641,7 @@
      "completeImageSize": 4194303,
      "guid": "0d7e8af5dab54824199101e541ba07dc",
      "png": {
-      "path": "Assets/Levels/Maps/Others/India/vl7l7Nw=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/India/India/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -29882,7 +29882,7 @@
   },
   {
    "level": "level39",
-   "scenePath": "Assets/Levels/Maps/HungerGames/Labyrinth/u1Hj#M+Ag53K.unity",
+   "scenePath": "Assets/Levels/Maps/HungerGames/Labyrinth/Labyrinth.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -29897,7 +29897,7 @@
      "completeImageSize": 4194303,
      "guid": "44e6c8f295e1cbf4d83c9f8f3a4be14d",
      "png": {
-      "path": "Assets/Levels/Maps/HungerGames/Labyrinth/u1Hj#M+Ag53K/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/HungerGames/Labyrinth/Labyrinth/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -32310,7 +32310,7 @@
   },
   {
    "level": "level40",
-   "scenePath": "Assets/Levels/Maps/Hunter/Rise/pVny4A==.unity",
+   "scenePath": "Assets/Levels/Maps/Hunter/Rise/Rise.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -32325,7 +32325,7 @@
      "completeImageSize": 4194303,
      "guid": "cfdda0d4a5358ce4fbd40d2c89ca440f",
      "png": {
-      "path": "Assets/Levels/Maps/Hunter/Rise/pVny4A==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Hunter/Rise/Rise/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -32950,7 +32950,7 @@
   },
   {
    "level": "level41",
-   "scenePath": "Assets/Levels/Maps/Others/Dust 2/s0Xy8Z3b.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Dust 2/Dust 2.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -32965,7 +32965,7 @@
      "completeImageSize": 4194303,
      "guid": "b36200cd638ec86429f0993e9072f173",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Dust 2/s0Xy8Z3b/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Dust 2/Dust 2/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -34154,7 +34154,7 @@
   },
   {
    "level": "level42",
-   "scenePath": "Assets/Levels/Maps/Others/Apache/tkDg5tWM.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Apache/Apache.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -34169,7 +34169,7 @@
      "completeImageSize": 4194303,
      "guid": "fa2d4a93c517f094a88a831386110012",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Apache/tkDg5tWM/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Apache/Apache/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -34554,7 +34554,7 @@
   },
   {
    "level": "level43",
-   "scenePath": "Assets/Levels/Maps/BunnyHop/Harder/v1Hz4dib.unity",
+   "scenePath": "Assets/Levels/Maps/BunnyHop/Harder/Harder.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -34569,7 +34569,7 @@
      "completeImageSize": 4194303,
      "guid": "4bc11eed3bb066e49b36115b0f7482a1",
      "png": {
-      "path": "Assets/Levels/Maps/BunnyHop/Harder/v1Hz4dib/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/BunnyHop/Harder/Harder/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -37102,7 +37102,7 @@
   },
   {
    "level": "level44",
-   "scenePath": "Assets/Levels/Maps/DeathRun/Journey/vV#099OMlA==.unity",
+   "scenePath": "Assets/Levels/Maps/DeathRun/Journey/Journey.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -37117,7 +37117,7 @@
      "completeImageSize": 4194303,
      "guid": "54cf800e124c8bc4d8946501df924d84",
      "png": {
-      "path": "Assets/Levels/Maps/DeathRun/Journey/vV#099OMlA==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/DeathRun/Journey/Journey/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -38258,7 +38258,7 @@
   },
   {
    "level": "level45",
-   "scenePath": "Assets/Levels/Maps/MiniGames/Football/Skyfield/pFv449SMgY0=.unity",
+   "scenePath": "Assets/Levels/Maps/MiniGames/Football/Skyfield/Skyfield.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -38273,7 +38273,7 @@
      "completeImageSize": 4194303,
      "guid": "b4777875c2268094f9d684ae349900b6",
      "png": {
-      "path": "Assets/Levels/Maps/MiniGames/Football/Skyfield/pFv449SMgY0=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/MiniGames/Football/Skyfield/Skyfield/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -38334,7 +38334,7 @@
   },
   {
    "level": "level46",
-   "scenePath": "Assets/Levels/Maps/Others/Harage/v1Hz5NqM.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Harage/Harage.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -38349,7 +38349,7 @@
      "completeImageSize": 4194303,
      "guid": "edfeab239ab803f44bd6c074cb10ec1a",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Harage/v1Hz5NqM/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Harage/Harage/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -41014,7 +41014,7 @@
   },
   {
    "level": "level47",
-   "scenePath": "Assets/Levels/Maps/MiniGames/Football/Sunshine/sV#u8d+IgYU=.unity",
+   "scenePath": "Assets/Levels/Maps/MiniGames/Football/Sunshine/Football.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -41029,7 +41029,7 @@
      "completeImageSize": 4194303,
      "guid": "3be2d0799ec280c4ba10b26ebc611b9f",
      "png": {
-      "path": "Assets/Levels/Maps/MiniGames/Football/Sunshine/sV#u8d+IgYU=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/MiniGames/Football/Sunshine/Football/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -41066,7 +41066,7 @@
   },
   {
    "level": "level48",
-   "scenePath": "Assets/Levels/Maps/Others/Storage/pETu99yOiA==.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Storage/Storage.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -41081,7 +41081,7 @@
      "completeImageSize": 4194303,
      "guid": "27c99a7d3663c4f47894816ee31b5c3e",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Storage/pETu99yOiA==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Storage/Storage/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -41418,7 +41418,7 @@
   },
   {
    "level": "level49",
-   "scenePath": "Assets/Levels/Maps/Zombie/Playground/p1zg#NqbgpzMcg==.unity",
+   "scenePath": "Assets/Levels/Maps/Zombie/Playground/Playground.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -41433,7 +41433,7 @@
      "completeImageSize": 4194303,
      "guid": "929d289344defa7408ba3e0dce3c4a80",
      "png": {
-      "path": "Assets/Levels/Maps/Zombie/Playground/p1zg#NqbgpzMcg==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Zombie/Playground/Playground/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -43282,7 +43282,7 @@
   },
   {
    "level": "level50",
-   "scenePath": "Assets/Levels/Maps/BunnyHop/Better/tVX18dib.unity",
+   "scenePath": "Assets/Levels/Maps/BunnyHop/Better/Better.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -43297,7 +43297,7 @@
      "completeImageSize": 4194303,
      "guid": "b18112d109d33db43817da082ff02fd6",
      "png": {
-      "path": "Assets/Levels/Maps/BunnyHop/Better/tVX18dib/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/BunnyHop/Better/Better/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -45446,7 +45446,7 @@
   },
   {
    "level": "level51",
-   "scenePath": "Assets/Levels/Maps/Surf/Jet/vVX1.unity",
+   "scenePath": "Assets/Levels/Maps/Surf/Jet/Jet.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -45461,7 +45461,7 @@
      "completeImageSize": 4194303,
      "guid": "3c42c842b20170a4098122767b7f07b5",
      "png": {
-      "path": "Assets/Levels/Maps/Surf/Jet/vVX1/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Surf/Jet/Jet/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -46374,7 +46374,7 @@
   },
   {
    "level": "level52",
-   "scenePath": "Assets/Levels/Maps/Others/Casta/tFHy8dw=.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Casta/Casta.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -46389,7 +46389,7 @@
      "completeImageSize": 4194303,
      "guid": "2c007e25189dbb94682cb1c14ad8bfe3",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Casta/tFHy8dw=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Casta/Casta/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -46906,7 +46906,7 @@
   },
   {
    "level": "level53",
-   "scenePath": "Assets/Levels/Maps/Surf/Deep/s1Xk9Q==.unity",
+   "scenePath": "Assets/Levels/Maps/Surf/Deep/Deep.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -46921,7 +46921,7 @@
      "completeImageSize": 4194303,
      "guid": "289346da57318f142ac012324423f9cb",
      "png": {
-      "path": "Assets/Levels/Maps/Surf/Deep/s1Xk9Q==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Surf/Deep/Deep/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -47354,7 +47354,7 @@
   },
   {
    "level": "level54",
-   "scenePath": "Assets/Levels/Maps/Others/Lenstown/u1Xv9smGmoc=.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Lenstown/Lenstown.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -47369,7 +47369,7 @@
      "completeImageSize": 4194303,
      "guid": "ca09c7e95f78f664899bd3f6fb5b8fff",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Lenstown/u1Xv9smGmoc=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Lenstown/Lenstown/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -47490,7 +47490,7 @@
   },
   {
    "level": "level55",
-   "scenePath": "Assets/Levels/Maps/Others/District/s1ny8c+Ajp0=.unity",
+   "scenePath": "Assets/Levels/Maps/Others/District/District.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -47505,7 +47505,7 @@
      "completeImageSize": 4194303,
      "guid": "ffe0bbc9b9b562c47a9d86ba6a3083b4",
      "png": {
-      "path": "Assets/Levels/Maps/Others/District/s1ny8c+Ajp0=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/District/District/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -49318,7 +49318,7 @@
   },
   {
    "level": "level56",
-   "scenePath": "Assets/Levels/Maps/BunnyHop/Various/oVHz7NKcng==.unity",
+   "scenePath": "Assets/Levels/Maps/BunnyHop/Various/Various.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -49333,7 +49333,7 @@
      "completeImageSize": 4194303,
      "guid": "34404b6eb445cad4c99c642e38eb0221",
      "png": {
-      "path": "Assets/Levels/Maps/BunnyHop/Various/oVHz7NKcng==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/BunnyHop/Various/Various/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -51770,7 +51770,7 @@
   },
   {
    "level": "level57",
-   "scenePath": "Assets/Levels/Maps/MiniGames/50Traps/wgDV99yZng==.unity",
+   "scenePath": "Assets/Levels/Maps/MiniGames/50Traps/50Traps.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -51785,7 +51785,7 @@
      "completeImageSize": 4194303,
      "guid": "cb9e8b9cf5e65994dae412815e9a3a8b",
      "png": {
-      "path": "Assets/Levels/Maps/MiniGames/BoxRoad/tV#519KIiQ==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/MiniGames/BoxRoad/BoxRoad/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -55458,7 +55458,7 @@
   },
   {
    "level": "level58",
-   "scenePath": "Assets/Levels/Maps/DeathRun/Simple/pFns9dGM.unity",
+   "scenePath": "Assets/Levels/Maps/DeathRun/Simple/Simple.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -55473,7 +55473,7 @@
      "completeImageSize": 4194303,
      "guid": "24abb38af9faeb44f8af3c52b0d3483f",
      "png": {
-      "path": "Assets/Levels/Maps/DeathRun/Simple/pFns9dGM/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/DeathRun/Simple/Simple/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -56938,7 +56938,7 @@
   },
   {
    "level": "level59",
-   "scenePath": "Assets/Levels/Maps/MiniGames/BoxRoad/tV#519KIiQ==.unity",
+   "scenePath": "Assets/Levels/Maps/MiniGames/BoxRoad/BoxRoad.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -56953,7 +56953,7 @@
      "completeImageSize": 4194303,
      "guid": "cb9e8b9cf5e65994dae412815e9a3a8b",
      "png": {
-      "path": "Assets/Levels/Maps/MiniGames/BoxRoad/tV#519KIiQ==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/MiniGames/BoxRoad/BoxRoad/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -56965,7 +56965,7 @@
   },
   {
    "level": "level60",
-   "scenePath": "Assets/Levels/Maps/MiniGames/Spleef/pEDt4NiP.unity",
+   "scenePath": "Assets/Levels/Maps/MiniGames/Spleef/Spleef.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -56980,7 +56980,7 @@
      "completeImageSize": 4194303,
      "guid": "f8a72741943fab34b94106dfb1c48443",
      "png": {
-      "path": "Assets/Levels/Maps/MiniGames/Spleef/pEDt4NiP/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/MiniGames/Spleef/Spleef/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -57005,7 +57005,7 @@
   },
   {
    "level": "level61",
-   "scenePath": "Assets/Levels/Maps/MiniGames/Push/p0Xy7Q==.unity",
+   "scenePath": "Assets/Levels/Maps/MiniGames/Push/Push.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -57020,7 +57020,7 @@
      "completeImageSize": 4194303,
      "guid": "c91b642e796e6eb41ace90971fd1b388",
      "png": {
-      "path": "Assets/Levels/Maps/MiniGames/Push/p0Xy7Q==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/MiniGames/Push/Push/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -57045,7 +57045,7 @@
   },
   {
    "level": "level62",
-   "scenePath": "Assets/Levels/Maps/Others/Range/pVHv4tg=.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Range/Range.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -57060,7 +57060,7 @@
      "completeImageSize": 4194303,
      "guid": "fd6864447f21f5344b36df5b59a561ba",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Range/pVHv4tg=/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Range/Range/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -57769,7 +57769,7 @@
   },
   {
    "level": "level63",
-   "scenePath": "Assets/Levels/Maps/Others/Gravity/sELg89SdlA==.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Gravity/Gravity.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -57784,7 +57784,7 @@
      "completeImageSize": 4194303,
      "guid": "0429369e377a34c4e811745cc842519c",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Gravity/sELg89SdlA==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Gravity/Gravity/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -58661,7 +58661,7 @@
   },
   {
    "level": "level64",
-   "scenePath": "Assets/Levels/Maps/Zombie/Upland/okDt5NON.unity",
+   "scenePath": "Assets/Levels/Maps/Zombie/Upland/Upland.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -58676,7 +58676,7 @@
      "completeImageSize": 4194303,
      "guid": "70f6a143e80e8d9458dddab4de27e1d9",
      "png": {
-      "path": "Assets/Levels/Maps/Zombie/Upland/okDt5NON/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Zombie/Upland/Upland/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -59217,7 +59217,7 @@
   },
   {
    "level": "level65",
-   "scenePath": "Assets/Levels/Maps/Zombie/Escape/skPi5M2M.unity",
+   "scenePath": "Assets/Levels/Maps/Zombie/Escape/Escape.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -59232,7 +59232,7 @@
      "completeImageSize": 4194303,
      "guid": "93af3760860df4c45bf1269b5a6b80be",
      "png": {
-      "path": "Assets/Levels/Maps/Zombie/Escape/skPi5M2M/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Zombie/Escape/Escape/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -59893,7 +59893,7 @@
   },
   {
    "level": "level66",
-   "scenePath": "Assets/Levels/Maps/Others/Sector/pFXi8dKb.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Sector/Sector.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -59908,7 +59908,7 @@
      "completeImageSize": 4194303,
      "guid": "4e8c55bc204dd2e438603c10d10a040d",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Sector/pFXi8dKb/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Sector/Sector/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -62165,7 +62165,7 @@
   },
   {
    "level": "level67",
-   "scenePath": "Assets/Levels/Maps/Others/Carnage/tFHz69yOiA==.unity",
+   "scenePath": "Assets/Levels/Maps/Others/Carnage/Carnage.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -62180,7 +62180,7 @@
      "completeImageSize": 4194303,
      "guid": "28178a2efa067bc4fbe400608ee0e634",
      "png": {
-      "path": "Assets/Levels/Maps/Others/Carnage/tFHz69yOiA==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Others/Carnage/Carnage/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -62553,7 +62553,7 @@
   },
   {
    "level": "level68",
-   "scenePath": "Assets/Levels/Maps/MiniGames/BlockParty/tVzu5ta5jJvWbw==.unity",
+   "scenePath": "Assets/Levels/Maps/MiniGames/BlockParty/BlockParty.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -62568,7 +62568,7 @@
      "completeImageSize": 4194303,
      "guid": "c70ba9d4a33089149b317e191ff95fc1",
      "png": {
-      "path": "Assets/Levels/Maps/MiniGames/BlockParty/tVzu5ta5jJvWbw==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/MiniGames/BlockParty/BlockParty/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -62605,7 +62605,7 @@
   },
   {
    "level": "level69",
-   "scenePath": "Assets/Levels/Maps/Meeting/ulXk8dSHig==.unity",
+   "scenePath": "Assets/Levels/Maps/Meeting/Meeting.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -62620,7 +62620,7 @@
      "completeImageSize": 4194303,
      "guid": "fe58a001274ebe549adfab0fb42c1299",
      "png": {
-      "path": "Assets/Levels/Maps/Meeting/ulXk8dSHig==/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/Meeting/Meeting/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -63317,7 +63317,7 @@
   },
   {
    "level": "level70",
-   "scenePath": "Assets/Levels/Maps/MiniGames/Hot Knife/v1#1pfaHhI#H.unity",
+   "scenePath": "Assets/Levels/Maps/MiniGames/Hot Knife/Hot Knife.unity",
    "lightmapsMode": 0,
    "bakedColorSpace": 0,
    "lightmaps": [
@@ -63332,7 +63332,7 @@
      "completeImageSize": 4194303,
      "guid": "871220b3041f60c41b8af59efaf6ef95",
      "png": {
-      "path": "Assets/Levels/Maps/MiniGames/Hot Knife/v1#1pfaHhI#H/LightmapFar-0.png",
+      "path": "Assets/Levels/Maps/MiniGames/Hot Knife/Hot Knife/LightmapFar-0.png",
       "width": 1024,
       "height": 1024
      }
@@ -63961,7 +63961,7 @@
   "scenesWithLightmaps": 70,
   "scenesWithoutLightmaps": 1,
   "scenesWithoutLightmapsPaths": [
-   "Assets/Levels/u1#m6g==.unity"
+   "Assets/Levels/Logo.unity"
   ],
   "meshRenderers": 12573,
   "boundRenderers": 5165,

@@ -1,0 +1,503 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14bf3340015fffa32bc40b63dafd6abd, type: 3}
+  m_Name: LightmapBinding
+  m_EditorClassIdentifier: 
+  scenePath: Assets/Levels/Maps/DeathRun/Simple/Simple.unity
+  lightmapsMode: 0
+  atlases:
+  - {fileID: 2800000, guid: 24abb38af9faeb44f8af3c52b0d3483f, type: 3}
+  entries:
+  - path: Button[21]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.610237, w: 0.240119}
+  - path: Button[15]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.60633, w: 0.243049}
+  - path: Building/Platform[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.063477, y: 0.063477, z: 0.549512, w: 0.822949}
+  - path: Wall/Wall[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.204102, y: 0.204102, z: -0.004082, w: 0.242012}
+  - path: Building/Platform[12]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.145508, y: 0.145508, z: 0.361348, w: 0.317402}
+  - path: Button[15]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.671358, w: 0.229952}
+  - path: Building/Blocks[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.007812, y: 0.007812, z: 0.580898, w: 0.239102}
+  - path: Wall/Wall[7]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.150391, y: 0.150391, z: 0.195234, w: 0.412031}
+  - path: Building/Platform[10]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.09375, y: 0.09375, z: 0.902422, w: 0.11043}
+  - path: Button[2]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.671358, w: 0.220186}
+  - path: Trap/Trap[12]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.098633, y: 0.098633, z: 0.362285, w: 0.53123}
+  - path: Trap/Trap[4]/Trap[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.007812, y: 0.007812, z: 0.580898, w: 0.220547}
+  - path: Button[25]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.60633, w: 0.240119}
+  - path: Building/Blocks[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.007812, y: 0.007812, z: 0.572109, w: 0.238125}
+  - path: Building/Platform[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.227539, y: 0.227539, z: 0.516934, w: -0.004551}
+  - path: Button[21]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.664522, w: 0.229952}
+  - path: Wall/Wall[10]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.186523, y: 0.186523, z: -0.00373, w: 0.791191}
+  - path: Button[18]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.664522, w: 0.220186}
+  - path: Building/Press
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.026367, y: 0.026367, z: 0.320762, w: 0.73873}
+  - path: Building/Platform[8]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.124023, y: 0.124023, z: 0.503379, w: 0.317832}
+  - path: Trap/Trap[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.226563, y: 0.226562, z: 0.714219, w: -0.004531}
+  - path: Wall/RedWall[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.123047, y: 0.123047, z: 0.857891, w: 0.243633}
+  - path: Button[1]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.657686, w: 0.229952}
+  - path: Button[2]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.603401, w: 0.243049}
+  - path: Button[26]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.603401, w: 0.240119}
+  - path: Button[24]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.599494, w: 0.243049}
+  - path: Button[0]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.599494, w: 0.240119}
+  - path: Button[7]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.657686, w: 0.220186}
+  - path: Building/Platform[6]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.069336, y: 0.069336, z: 0.72127, w: 0.484941}
+  - path: Button[19]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.65085, w: 0.229952}
+  - path: Button[9]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.65085, w: 0.220186}
+  - path: Button[0]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.644014, w: 0.229952}
+  - path: Building/Platform[13]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.953223, w: 0.199316}
+  - path: Button[17]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.596565, w: 0.243049}
+  - path: Wall/Wall[6]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.28125, y: 0.28125, z: -0.005625, w: -0.005625}
+  - path: Wall/Wall[5]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.144531, y: 0.144531, z: 0.195352, w: 0.55668}
+  - path: Button[13]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.596565, w: 0.240119}
+  - path: Button[17]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.644014, w: 0.220186}
+  - path: Button[5]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.637178, w: 0.229952}
+  - path: Trap/Trap[19]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.087891, y: 0.087891, z: 0.634961, w: 0.48457}
+  - path: Lava[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Building/Platform[5]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.064453, y: 0.064453, z: 0.847344, w: 0.485039}
+  - path: Building/Platform[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.119141, y: 0.119141, z: 0.741758, w: 0.243711}
+  - path: Button[3]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.637178, w: 0.220186}
+  - path: Button[9]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.592659, w: 0.243049}
+  - path: Building/Platform[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.084961, y: 0.084961, z: 0.362559, w: 0.709238}
+  - path: Button[20]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.630342, w: 0.229952}
+  - path: Wall/Wall[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.549258, w: 0.553164}
+  - path: Trap/Trap[6]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.064453, y: 0.064453, z: 0.549492, w: 0.767266}
+  - path: Button[10]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.592659, w: 0.240119}
+  - path: Button[14]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.630342, w: 0.220186}
+  - path: Button[16]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.623506, w: 0.229952}
+  - path: Trap/Trap[18]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.087891, y: 0.087891, z: 0.549023, w: 0.48457}
+  - path: Trap/TrapPress
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.049805, y: 0.049805, z: 0.903301, w: 0.199199}
+  - path: Wall/RedWall[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.169922, y: 0.169922, z: 0.575703, w: 0.242695}
+  - path: Trap/Trap[8]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.124023, y: 0.124023, z: 0.853965, w: 0.317832}
+  - path: Trap/Trap[25]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.087891, y: 0.087891, z: 0.463086, w: 0.894727}
+  - path: Trap/Trap[4]/Trap[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.007812, y: 0.007812, z: 0.572109, w: 0.229336}
+  - path: Trap/Trap[9]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.087891, y: 0.087891, z: 0.463086, w: 0.826367}
+  - path: Button[22]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.589729, w: 0.243049}
+  - path: Building/Platform[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.069336, y: 0.069336, z: 0.786699, w: 0.484941}
+  - path: Button[8]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.623506, w: 0.220186}
+  - path: Trap/Trap[10]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.041992, y: 0.041992, z: 0.520645, w: 0.219863}
+  - path: Wall/Wall[11]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.193359, y: 0.193359, z: -0.003867, w: 0.617227}
+  - path: Button[12]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.589729, w: 0.240119}
+  - path: Button[12]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.61667, w: 0.229952}
+  - path: Button[1]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.559455, w: 0.241096}
+  - path: Trap/Trap[15]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.587793, w: 0.439355}
+  - path: Button[4]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.556526, w: 0.241096}
+  - path: Trap/Trap[20]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.087891, y: 0.087891, z: 0.463086, w: 0.758008}
+  - path: Trap/Trap[7]/Trap
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.064453, y: 0.064453, z: 0.907891, w: 0.485039}
+  - path: Button[19]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.553596, w: 0.241096}
+  - path: Trap/Trap[24]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.087891, y: 0.087891, z: 0.463086, w: 0.689648}
+  - path: Lava[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Wall/Wall[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.254883, y: 0.254883, z: 0.26834, w: -0.005098}
+  - path: Trap/Trap[16]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.070312, y: 0.070312, z: 0.549375, w: 0.697812}
+  - path: Button[22]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.61667, w: 0.220186}
+  - path: Wall/RedWall[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.126953, y: 0.126953, z: 0.462305, w: 0.437891}
+  - path: Trap/Trap[13]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.114258, y: 0.114258, z: 0.902012, w: -0.002285}
+  - path: Button[7]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.550666, w: 0.241096}
+  - path: Button[24]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.609835, w: 0.229952}
+  - path: Button[18]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.547737, w: 0.241096}
+  - path: Wall/Wall[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.173828, y: 0.173828, z: 0.194766, w: 0.242617}
+  - path: Button[5]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.544807, w: 0.241096}
+  - path: Button[4]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.609835, w: 0.220186}
+  - path: Button[10]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.602999, w: 0.229952}
+  - path: Wall/Wall[9]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.1875, y: 0.1875, z: -0.00375, w: 0.43375}
+  - path: Trap/Trap[26]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.087891, y: 0.087891, z: 0.463086, w: 0.621289}
+  - path: Button[23]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.602999, w: 0.220186}
+  - path: Wall/RedWall[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.163086, y: 0.163086, z: 0.19498, w: 0.855137}
+  - path: Button[16]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.541877, w: 0.241096}
+  - path: Button[3]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.538948, w: 0.241096}
+  - path: Trap/Trap[5]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.102539, y: 0.102539, z: 0.362207, w: 0.438379}
+  - path: Trap/Trap[21]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.087891, y: 0.087891, z: 0.463086, w: 0.55293}
+  - path: Building/Platform[7]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.121094, y: 0.121094, z: 0.624531, w: 0.317891}
+  - path: Trap/Trap[17]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.070312, y: 0.070312, z: 0.549375, w: 0.628477}
+  - path: Trap/Trap[22]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.087891, y: 0.087891, z: 0.463086, w: 0.48457}
+  - path: Button[11]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.536018, w: 0.241096}
+  - path: Button[13]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.596163, w: 0.229952}
+  - path: Button[11]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.596163, w: 0.220186}
+  - path: Button[6]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.533088, w: 0.241096}
+  - path: Button[14]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.530159, w: 0.241096}
+  - path: Trap/Trap[23]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.087891, y: 0.087891, z: 0.3625, w: 0.864453}
+  - path: Trap/Trap[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.040039, y: 0.040039, z: 0.320488, w: 0.699395}
+  - path: Button[23]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.527229, w: 0.241096}
+  - path: Button[26]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.589327, w: 0.229952}
+  - path: Building/Platform[11]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.114258, y: 0.114258, z: 0.742832, w: 0.318027}
+  - path: Building/Platform[9]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.069336, y: 0.069336, z: 0.362871, w: 0.933184}
+  - path: Wall/Wall[8]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.162109, y: 0.162109, z: 0.195, w: 0.696953}
+  - path: Button[20]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.524299, w: 0.241096}
+  - path: Button[6]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.589327, w: 0.220186}
+  - path: Wall/Wall[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.082031, y: 0.082031, z: 0.362617, w: 0.628242}
+  - path: Wall/RedWall[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.217773, y: 0.217773, z: 0.364258, w: 0.246094}
+  - path: Button[8]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.521369, w: 0.241096}
+  - path: Trap/Trap[11]/Trap[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.007812, y: 0.007812, z: 0.572109, w: 0.220547}
+  - path: Trap/Trap[4]/Trap[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.007812, y: 0.007812, z: 0.56332, w: 0.229336}
+  - path: Building/Blocks[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.007812, y: 0.007812, z: 0.56332, w: 0.238125}
+  - path: Lava[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Trap/Trap[11]/Trap[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.007812, y: 0.007812, z: 0.56332, w: 0.220547}
+  - path: Button[25]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.008789, y: 0.008789, z: 0.580538, w: 0.228975}
+  - path: Trap/Trap[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    scaleOffset: {x: 0.080078, y: 0.080078, z: 0.362656, w: 0.785508}

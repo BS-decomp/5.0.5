@@ -69,19 +69,11 @@ public class LevelManager
 
 	public static string GetSceneName()
 	{
-		string loadedLevelName = Application.loadedLevelName;
-		loadedLevelName = loadedLevelName.Replace("#", "/");
-		return Utils.XOR(loadedLevelName, Utils.test, false);
-	}
-
-	private static string GetEncryptSceneName(string name)
-	{
-		string text = Utils.XOR(name, Utils.test, true);
-		return text.Replace("/", "#");
+		return Application.loadedLevelName;
 	}
 
 	public static void LoadLevel(string name)
 	{
-		Application.LoadLevel(GetEncryptSceneName(name));
+		Application.LoadLevel(name);
 	}
 }
