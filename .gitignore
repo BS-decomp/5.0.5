@@ -17,3 +17,7 @@ tmp/
 tools-binaries/
 backups/
 exports/ripper.log
+*.jks
+*.keystore
+*.pass
+certs/*.bks
