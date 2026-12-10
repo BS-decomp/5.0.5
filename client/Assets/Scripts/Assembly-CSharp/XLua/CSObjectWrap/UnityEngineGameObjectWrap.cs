@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Reflection;
 using UnityEngine;
 using XLua.LuaDLL;
 
@@ -513,6 +514,36 @@ namespace XLua.CSObjectWrap
 			return Lua.luaL_error(L, "invalid arguments to UnityEngine.GameObject.BroadcastMessage!");
 		}
 
+		// Unity 4.x had GameObject.AddComponent(string); it was removed in 5.x, and
+		// APIUpdaterRuntimeServices.AddComponent is editor-only (obsolete as error).
+		// Resolve the class name across loaded assemblies - the same lookup the old
+		// API performed - and add the component by Type.
+		private static Component AddComponentByTypeName(GameObject gameObject, string className)
+		{
+			if (string.IsNullOrEmpty(className))
+			{
+				throw new ArgumentException("Component class name is null or empty.");
+			}
+			Type type = Type.GetType(className);
+			if (type == null)
+			{
+				Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
+				for (int i = 0; i < assemblies.Length; i++)
+				{
+					type = assemblies[i].GetType(className);
+					if (type != null)
+					{
+						break;
+					}
+				}
+			}
+			if (type == null || !typeof(Component).IsAssignableFrom(type))
+			{
+				throw new ArgumentException("Cannot find a Component type named '" + className + "'.");
+			}
+			return gameObject.AddComponent(type);
+		}
+
 		[MonoPInvokeCallback(typeof(lua_CSFunction))]
 		private static int _m_AddComponent(IntPtr L)
 		{
@@ -524,7 +555,7 @@ namespace XLua.CSObjectWrap
 				if (num == 2 && (Lua.lua_isnil(L, 2) || Lua.lua_type(L, 2) == LuaTypes.LUA_TSTRING))
 				{
 					string className = Lua.lua_tostring(L, 2);
-					Component o = UnityEngineInternal.APIUpdaterRuntimeServices.AddComponent(gameObject, "Assets/Scripts/Assembly-CSharp/XLua/CSObjectWrap/UnityEngineGameObjectWrap.cs (527,20)", className);
+					Component o = AddComponentByTypeName(gameObject, className);
 					objectTranslator.Push(L, o);
 					return 1;
 				}

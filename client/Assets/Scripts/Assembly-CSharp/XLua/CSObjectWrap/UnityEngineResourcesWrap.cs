@@ -177,9 +177,13 @@ namespace XLua.CSObjectWrap
 				ObjectTranslator objectTranslator = ObjectTranslatorPool.Instance.Find(L);
 				string assetPath = Lua.lua_tostring(L, 1);
 				Type type = (Type)objectTranslator.GetObject(L, 2, typeof(Type));
+#if UNITY_EDITOR
 				UnityEngine.Object o = UnityEditor.AssetDatabase.LoadAssetAtPath(assetPath, type);
 				objectTranslator.Push(L, o);
 				return 1;
+#else
+				return Lua.luaL_error(L, "Resources.LoadAssetAtPath is editor-only (AssetDatabase); use Resources.Load in a player build.");
+#endif
 			}
 			catch (Exception ex)
 			{

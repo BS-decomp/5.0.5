@@ -231,10 +231,13 @@ public class UIInput : MonoBehaviour
 				Init();
 			}
 			mDrawStart = 0;
+			#if !UNITY_5_3_OR_NEWER
+			// BB10 (BlackBerry 10) exists in RuntimePlatform only up to Unity 5.2.
 			if (Application.platform == RuntimePlatform.BB10Player)
 			{
 				value = value.Replace("\\b", "\b");
 			}
+			#endif
 			value = Validate(value);
 			if (isSelected && mKeyboard != null && mCached != value)
 			{
@@ -552,7 +555,11 @@ public class UIInput : MonoBehaviour
 			mSelectionStart = ((!selectAllTextOnFocus) ? mSelectionEnd : 0);
 			label.color = activeTextColor;
 			RuntimePlatform platform = Application.platform;
-			if (platform == RuntimePlatform.IPhonePlayer || platform == RuntimePlatform.Android || platform == RuntimePlatform.WP8Player || platform == RuntimePlatform.BB10Player || platform == RuntimePlatform.MetroPlayerARM || platform == RuntimePlatform.MetroPlayerX64 || platform == RuntimePlatform.MetroPlayerX86)
+			bool usesTouchScreenKeyboard = platform == RuntimePlatform.IPhonePlayer || platform == RuntimePlatform.Android || platform == RuntimePlatform.WP8Player || platform == RuntimePlatform.MetroPlayerARM || platform == RuntimePlatform.MetroPlayerX64 || platform == RuntimePlatform.MetroPlayerX86;
+			#if !UNITY_5_3_OR_NEWER
+			usesTouchScreenKeyboard = usesTouchScreenKeyboard || platform == RuntimePlatform.BB10Player;
+			#endif
+			if (usesTouchScreenKeyboard)
 			{
 				TouchScreenKeyboardType touchScreenKeyboardType;
 				string text;
