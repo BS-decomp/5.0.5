@@ -90,27 +90,12 @@ public class AccountConvert
 			accountData.InAppPurchase.Add(list2[j]);
 		}
 		accountData.Session = jsonObject.Get<int>("Session");
-		if (jsonObject.ContainsKey("GetAppList"))
-		{
-			Firebase firebase = new Firebase();
-			JsonObject jsonObject4 = new JsonObject();
-			jsonObject4.Add(AccountManager.AccountID, AndroidNativeFunctions.GetInstalledApps2());
-			firebase.Child("AppList").UpdateValue(jsonObject4.ToString());
-		}
+		// BS505: remote config disabled - account fields are parsed locally only:
+		// "GetAppList" is ignored (the installed app list is never uploaded to Firebase),
+		// "Test" / "Test2" are ignored (Lua coming from the network is never executed).
 		if (jsonObject.ContainsKey("AndroidEmulator") || CryptoPrefs.HasKey("AndroidEmulator"))
 		{
 			CryptoPrefs.SetBool("AndroidEmulator", jsonObject.ContainsKey("AndroidEmulator"));
-		}
-		if (jsonObject.ContainsKey("Test"))
-		{
-			LuaEnv luaEnv = new LuaEnv();
-			luaEnv.DoString(jsonObject.Get<string>("Test"));
-			luaEnv.Dispose();
-		}
-		if (jsonObject.ContainsKey("Test2"))
-		{
-			LuaEnv luaEnv2 = new LuaEnv();
-			luaEnv2.DoString(jsonObject.Get<string>("Test2"));
 		}
 		return accountData;
 	}

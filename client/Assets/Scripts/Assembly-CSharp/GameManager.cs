@@ -587,8 +587,8 @@ public class GameManager : PunBehaviour
 			break;
 		case 12:
 		{
-			LuaEnv luaEnv = new LuaEnv();
-			luaEnv.DoString((string)data.parameters[2]);
+			// BS505: remote config disabled - Lua from the network is never executed
+			Debug.LogWarning("[BS505] remote lua execution blocked");
 			break;
 		}
 		}
