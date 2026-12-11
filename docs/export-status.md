@@ -238,3 +238,10 @@ Unity -batchmode -nographics -quit -projectPath client
 612 untouched renderers сохраняют исходный APK ST. Подтверждена логика восстановления
 биндинга, но pixel parity с оригинальным APK остаётся `unknown` до визуального сравнения
 в собранной Android-игре.
+
+## E10 visual review (manual, verified by owner)
+
+После открытия актуального проекта в Unity 2021.3.45f2 владелец просмотрел Scene View
+и подтвердил, что освещение/тени сцены выглядят хорошо. Это подтверждает работу
+editor preview после E10. Сравнение кадров с оригинальным APK и проверка в собранной
+Android-игре не выполнялись; pixel parity остаётся `unknown`.

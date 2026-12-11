@@ -404,3 +404,10 @@ live renderer index/ST as well as atlas references, hierarchy mapping and the pe
 UV classification. Verified report: `atlasUvBad=0`, `runtimeIndexBad=0`,
 `runtimeOffsetBad=0`; see `exports/lightmap-bind-verify.json`.
 Pixel parity against the original APK is still unknown until scene renders are compared.
+
+## Scene View visual check (manual, 2026-12-11)
+
+The project owner inspected the Unity Scene View after the editor-time binder was
+enabled and confirmed the recovered map appearance was good. This verifies that the
+Scene View is no longer missing the recovered baked lighting. It is not a pixel-by-pixel
+comparison with the original APK; that comparison remains open.
