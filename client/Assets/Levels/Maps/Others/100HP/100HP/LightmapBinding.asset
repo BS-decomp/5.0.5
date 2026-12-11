@@ -20,24 +20,30 @@ MonoBehaviour:
   - path: Props/Box[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.051758, y: 0.051758, z: 0.447207, w: 0.325137}
   - path: Black Box
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Top
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.162109, y: 0.162109, z: 0.72918, w: -0.003242}
   - path: Wall
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.34668, y: 0.34668, z: 0.389551, w: -0.006934}
   - path: Props/Box[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.051758, y: 0.051758, z: 0.395449, w: 0.325137}
   - path: Floor
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.40918, y: 0.40918, z: -0.008184, w: -0.008184}

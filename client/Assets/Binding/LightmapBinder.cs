@@ -5,9 +5,16 @@
 // Silent by design: with no binding assigned (or an empty one) nothing happens.
 
 using UnityEngine;
+#if UNITY_EDITOR
+using UnityEditor;
+#endif
 
 namespace BSRecovery.Runtime
 {
+    // The exported scene has no valid Unity 2021 LightingDataAsset. Apply its
+    // original atlas/renderer data in Play Mode and when opening the scene in
+    // the Editor, so Scene View can preview the same baked lighting.
+    [ExecuteAlways]
     [DisallowMultipleComponent]
     public sealed class LightmapBinder : MonoBehaviour
     {
@@ -15,9 +22,42 @@ namespace BSRecovery.Runtime
 
         void Awake()
         {
-            Apply();
+            // ExecuteAlways also invokes Awake in Edit Mode; the editor path is
+            // delayed until the complete scene hierarchy has loaded.
+            if (Application.isPlaying) Apply();
         }
 
+        void OnEnable()
+        {
+#if UNITY_EDITOR
+            if (!Application.isPlaying)
+                EditorApplication.delayCall += DelayedEditorApply;
+#endif
+        }
+
+        void OnValidate()
+        {
+#if UNITY_EDITOR
+            if (!Application.isPlaying)
+                EditorApplication.delayCall += DelayedEditorApply;
+#endif
+        }
+
+#if UNITY_EDITOR
+        void OnDisable()
+        {
+            EditorApplication.delayCall -= DelayedEditorApply;
+        }
+
+        void DelayedEditorApply()
+        {
+            if (this == null || !isActiveAndEnabled || Application.isPlaying) return;
+            if (!gameObject.scene.IsValid() || !gameObject.scene.isLoaded) return;
+            Apply();
+        }
+#endif
+
+        [ContextMenu("Apply recovered lightmaps")]
         public void Apply()
         {
             if (binding == null) return;
@@ -33,7 +73,7 @@ namespace BSRecovery.Runtime
 
             var scene = gameObject.scene;
             var roots = scene.GetRootGameObjects();
-            int applied = 0, missing = 0, badIndex = 0;
+            int applied = 0, missing = 0, badIndex = 0, mismatched = 0;
             for (int i = 0; i < binding.entries.Length; i++)
             {
                 var e = binding.entries[i];
@@ -42,7 +82,11 @@ namespace BSRecovery.Runtime
                 if (r == null) { missing++; continue; }
                 if (e.lightmapIndex < 0 || e.lightmapIndex >= lightmaps.Length) { badIndex++; continue; }
                 r.lightmapIndex = e.lightmapIndex;
-                r.lightmapScaleOffset = e.scaleOffset;
+                Vector4 expectedSt = e.atlasUvEncoded
+                    ? new Vector4(1f, 1f, 0f, 0f) : e.scaleOffset;
+                r.lightmapScaleOffset = expectedSt;
+                if (r.lightmapIndex != e.lightmapIndex || !Same(r.lightmapScaleOffset, expectedSt))
+                    mismatched++;
                 applied++;
             }
 
@@ -52,7 +96,13 @@ namespace BSRecovery.Runtime
                 + " applied=" + applied
                 + " missing=" + missing
                 + " badIndex=" + badIndex
-                + " mismatched=0");
+                + " mismatched=" + mismatched);
+        }
+
+        static bool Same(Vector4 a, Vector4 b)
+        {
+            return Mathf.Abs(a.x - b.x) < 1e-5f && Mathf.Abs(a.y - b.y) < 1e-5f
+                && Mathf.Abs(a.z - b.z) < 1e-5f && Mathf.Abs(a.w - b.w) < 1e-5f;
         }
 
         static Renderer RendererOf(Transform t, string typeName)

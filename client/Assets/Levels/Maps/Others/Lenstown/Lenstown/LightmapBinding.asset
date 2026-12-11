@@ -20,36 +20,45 @@ MonoBehaviour:
   - path: Floor/Floor[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.296875, y: 0.296875, z: -0.005938, w: 0.766523}
   - path: Wall
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.439453, y: 0.439453, z: -0.008789, w: -0.008789}
   - path: Floor/Floor[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.355469, y: 0.355469, z: 0.340547, w: -0.007109}
   - path: Building/Building[3]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.305664, y: 0.305664, z: 0.341543, w: 0.33959}
   - path: Building/Building[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.305664, y: 0.305664, z: 0.662109, w: 0}
   - path: Building/Building[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.25, y: 0.25, z: 0.639531, w: 0.340703}
   - path: Floor/Floor[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.355469, y: 0.355469, z: -0.007109, w: 0.419648}
   - path: Building/Building[4]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.105469, y: 0.105469, z: 0.884609, w: 0.445156}
   - path: Building/Building[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.105469, y: 0.105469, z: 0.884609, w: 0.343594}

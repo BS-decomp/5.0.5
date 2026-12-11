@@ -20,48 +20,60 @@ MonoBehaviour:
   - path: Walls/Wall[8]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.133789, y: 0.133789, z: 0.543223, w: 0.192637}
   - path: Walls/Wall[6]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.133789, y: 0.133789, z: -0.002676, w: 0.337168}
   - path: Walls/Wall[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.211914, y: 0.211914, z: 0.54166, w: -0.004238}
   - path: Walls/Wall[7]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.133789, y: 0.133789, z: 0.337168, w: 0.192637}
   - path: Walls/Wall[9]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.133789, y: 0.133789, z: -0.002676, w: 0.468027}
   - path: Walls/Wall[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.15332, y: 0.15332, z: 0.748887, w: 0.146348}
   - path: Walls/Wall[5]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.105469, y: 0.105469, z: -0.002109, w: 0.599453}
   - path: Walls/Wall[4]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.110352, y: 0.110352, z: 0.749746, w: 0.296621}
   - path: Floor
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.352539, y: 0.352539, z: -0.007051, w: -0.007051}
   - path: Black Box
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.05957, y: 0.05957, z: 0.466582, w: 0.194121}
   - path: Walls/Wall[3]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.15332, y: 0.15332, z: 0.748887, w: -0.003066}
   - path: Walls/Wall[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.211914, y: 0.211914, z: 0.335605, w: -0.004238}

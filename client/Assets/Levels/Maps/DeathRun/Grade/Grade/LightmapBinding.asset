@@ -20,148 +20,185 @@ MonoBehaviour:
   - path: Button[6]/GrayBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.011719, y: 0.011719, z: 0.441693, w: 0.590131}
   - path: Map/Traps/Trap[8]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.045898, y: 0.045898, z: 0.065488, w: 0.929746}
   - path: Map/Traps/Trap[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.120117, y: 0.120117, z: 0.354043, w: 0.482949}
   - path: Button[0]/RedBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.477367, w: 0.543773}
   - path: Map/Traps/Trap[11]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.045898, y: 0.045898, z: 0.401426, w: 0.774473}
   - path: Map/Traps/Trap[13]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.045898, y: 0.045898, z: 0.355527, w: 0.774473}
   - path: Button[0]/GrayBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.011719, y: 0.011719, z: 0.441693, w: 0.578412}
   - path: Map/Traps/Trap[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.03125, y: 0.03125, z: 0.065781, w: 0.967148}
   - path: Map/Traps/Trap[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.03125, y: 0.03125, z: 0.447617, w: 0.774766}
   - path: Button[4]/GrayBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.011719, y: 0.011719, z: 0.472943, w: 0.558881}
   - path: Button[5]/RedBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.477367, w: 0.539867}
   - path: Button[6]/RedBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.47346, w: 0.543773}
   - path: Button[7]/RedBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.47346, w: 0.539867}
   - path: Button[3]/GrayBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.011719, y: 0.011719, z: 0.472943, w: 0.547162}
   - path: Button[1]/GrayBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.011719, y: 0.011719, z: 0.472943, w: 0.527631}
   - path: Map/Traps/Trap[6]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.03125, y: 0.03125, z: 0.430039, w: 0.676133}
   - path: Map/Traps/Trap[15]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.111328, y: 0.111328, z: 0.354219, w: 0.600312}
   - path: Black Box
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Button[2]/RedBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.477367, w: 0.512523}
   - path: Map/Traps/Trap[4]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.03125, y: 0.03125, z: 0.441758, w: 0.547227}
   - path: Button[5]/GrayBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.011719, y: 0.011719, z: 0.472943, w: 0.515912}
   - path: Button[3]/RedBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.477367, w: 0.508617}
   - path: Map/Wall
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.5, y: 0.5, z: -0.01, w: -0.01}
   - path: Button[2]/GrayBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.011719, y: 0.011719, z: 0.472943, w: 0.496381}
   - path: Map/Red Trap
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.368164, y: 0.368164, z: -0.007363, w: 0.477988}
   - path: Button[7]/GrayBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.011719, y: 0.011719, z: 0.472943, w: 0.484662}
   - path: Map/Floor
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.300781, y: 0.300781, z: -0.006016, w: 0.827969}
   - path: Map/Traps/Trap[12]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.045898, y: 0.045898, z: 0.427793, w: 0.710996}
   - path: Map/Traps/Trap[7]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.03125, y: 0.03125, z: 0.441758, w: 0.515977}
   - path: Map/Traps/Trap[5]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.03125, y: 0.03125, z: 0.441758, w: 0.484727}
   - path: Map/Traps/Trap[14]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.069336, y: 0.069336, z: -0.001387, w: 0.929277}
   - path: Map/Traps/Lava Trap
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Map/Traps/Trap[10]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.045898, y: 0.045898, z: 0.429746, w: 0.63873}
   - path: Map/Traps/Trap[9]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.045898, y: 0.045898, z: 0.429746, w: 0.601621}
   - path: Button[1]/RedBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.47346, w: 0.512523}
   - path: Button[4]/RedBlock
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.47346, w: 0.508617}
   - path: Map/Traps/Trap[3]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 0.073242, y: 0.073242, z: 0.35498, w: 0.710449}

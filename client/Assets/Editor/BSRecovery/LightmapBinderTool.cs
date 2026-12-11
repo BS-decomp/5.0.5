@@ -38,6 +38,9 @@ namespace BSRecovery
             public int missing;
             public int indexBad;
             public int offsetBad;
+            public int atlasUvBad;
+            public int runtimeIndexBad;
+            public int runtimeOffsetBad;
             public List<string> problems = new List<string>();
         }
 
@@ -55,6 +58,9 @@ namespace BSRecovery
             public int missing;
             public int indexBad;
             public int offsetBad;
+            public int atlasUvBad;
+            public int runtimeIndexBad;
+            public int runtimeOffsetBad;
             public bool ok;
             public List<SceneReport> perScene = new List<SceneReport>();
         }
@@ -78,6 +84,27 @@ namespace BSRecovery
         public static void HeadlessBuildAll() { EditorApplication.Exit(Build(null) ? 0 : 8); }
         public static void HeadlessBuildOne() { EditorApplication.Exit(Build("Assets/Levels/Menu.unity") ? 0 : 8); }
         public static void HeadlessVerify() { EditorApplication.Exit(Verify() ? 0 : 9); }
+
+        // The recovered batch mesh keeps the atlas-space UV2 from the Unity 4
+        // combined mesh. Such renderers must use identity ST; untouched meshes
+        // still need the original APK scale/offset.
+        static bool HasAtlasUvInMesh(Renderer renderer)
+        {
+            Mesh mesh = null;
+            var filter = renderer.GetComponent<MeshFilter>();
+            if (filter != null) mesh = filter.sharedMesh;
+            var atlas = renderer.GetComponent<MeshAtlas>();
+            if (atlas != null && atlas.originalMesh != null) mesh = atlas.originalMesh;
+            string path = mesh == null ? null : AssetDatabase.GetAssetPath(mesh);
+            return !String.IsNullOrEmpty(path)
+                && path.Replace('\\', '/').StartsWith("Assets/RecoveredGeometry/", StringComparison.Ordinal);
+        }
+
+        static bool Same(Vector4 a, Vector4 b)
+        {
+            return Math.Abs(a.x - b.x) < 1e-5f && Math.Abs(a.y - b.y) < 1e-5f
+                && Math.Abs(a.z - b.z) < 1e-5f && Math.Abs(a.w - b.w) < 1e-5f;
+        }
 
         // ---------- build ----------
 
@@ -137,6 +164,7 @@ namespace BSRecovery
                             path = HierarchyPath(r.transform),
                             rendererType = r.GetType().Name,
                             lightmapIndex = e.slot,
+                            atlasUvEncoded = HasAtlasUvInMesh(r),
                             scaleOffset = new Vector4(st[0], st[1], st[2], st[3]),
                         });
                     }
@@ -213,10 +241,10 @@ namespace BSRecovery
             {
                 prop.objectReferenceValue = binderAsset;
                 so.ApplyModifiedPropertiesWithoutUndo();
+                EditorSceneManager.MarkSceneDirty(scene);
+                if (!EditorSceneManager.SaveScene(scene))
+                    throw new Exception("SaveScene failed: " + scene.path);
             }
-            EditorSceneManager.MarkSceneDirty(scene);
-            if (!EditorSceneManager.SaveScene(scene))
-                throw new Exception("SaveScene failed: " + scene.path);
         }
 
         // "Root/Child/Leaf"; "[n]" when siblings share a name
@@ -282,6 +310,24 @@ namespace BSRecovery
                     }
                     report.scenesWithBinding++;
 
+                    LightmapBinder sceneBinder = null;
+                    foreach (var root in scene.GetRootGameObjects())
+                    {
+                        sceneBinder = root.GetComponentInChildren<LightmapBinder>(true);
+                        if (sceneBinder != null) break;
+                    }
+                    if (sceneBinder == null || sceneBinder.binding != binding)
+                    {
+                        rec.problems.Add("scene binder missing or points to a different asset");
+                        rec.runtimeIndexBad++;
+                    }
+                    else
+                    {
+                        // Exercise the same Apply method used by Awake and the
+                        // editor preview, then inspect the live renderer state.
+                        sceneBinder.Apply();
+                    }
+
                     var sorted = new List<BindLightmaps.LightmapEntry>(sc.lightmaps);
                     sorted.Sort((a, b) => a.slot.CompareTo(b.slot));
                     rec.atlasesExpected = sorted.Count;
@@ -331,6 +377,14 @@ namespace BSRecovery
                         }
                         rec.found++;
                         if (got.lightmapIndex != e.slot) rec.indexBad++;
+                        if (got.atlasUvEncoded != HasAtlasUvInMesh(r)) rec.atlasUvBad++;
+                        Vector4 expectedRuntimeSt = got.atlasUvEncoded
+                            ? new Vector4(1f, 1f, 0f, 0f) : got.scaleOffset;
+                        if (sceneBinder != null && sceneBinder.binding == binding)
+                        {
+                            if (r.lightmapIndex != got.lightmapIndex) rec.runtimeIndexBad++;
+                            if (!Same(r.lightmapScaleOffset, expectedRuntimeSt)) rec.runtimeOffsetBad++;
+                        }
                         var st = e.scaleOffset ?? new[] { 1f, 1f, 0f, 0f };
                         var g = got.scaleOffset;
                         if (Math.Abs(g.x - st[0]) > 1e-5f || Math.Abs(g.y - st[1]) > 1e-5f
@@ -341,7 +395,9 @@ namespace BSRecovery
                     Debug.Log("[E8B] " + sc.scenePath + " atlases=" + rec.atlases + "/" + rec.atlasesExpected
                         + " renderers=" + rec.renderers + " found=" + rec.found
                         + " missing=" + rec.missing + " indexBad=" + rec.indexBad
-                        + " offsetBad=" + rec.offsetBad);
+                        + " offsetBad=" + rec.offsetBad + " atlasUvBad=" + rec.atlasUvBad
+                        + " runtimeIndexBad=" + rec.runtimeIndexBad
+                        + " runtimeOffsetBad=" + rec.runtimeOffsetBad);
                 }
                 catch (Exception ex)
                 {
@@ -353,11 +409,15 @@ namespace BSRecovery
                 report.missing += rec.missing;
                 report.indexBad += rec.indexBad;
                 report.offsetBad += rec.offsetBad;
+                report.atlasUvBad += rec.atlasUvBad;
+                report.runtimeIndexBad += rec.runtimeIndexBad;
+                report.runtimeOffsetBad += rec.runtimeOffsetBad;
                 report.perScene.Add(rec);
             }
 
             report.ok = report.scenesWithoutBinding == 0 && report.missing == 0
-                && report.indexBad == 0 && report.offsetBad == 0
+                && report.indexBad == 0 && report.offsetBad == 0 && report.atlasUvBad == 0
+                && report.runtimeIndexBad == 0 && report.runtimeOffsetBad == 0
                 && report.atlases == report.atlasesExpected;
             WriteReport(report);
             Debug.Log("[E8B] VERIFY scenes=" + report.scenes
@@ -366,7 +426,10 @@ namespace BSRecovery
                 + " atlases=" + report.atlases + "/" + report.atlasesExpected
                 + " renderers=" + report.renderers + " found=" + report.found
                 + " missing=" + report.missing + " indexBad=" + report.indexBad
-                + " offsetBad=" + report.offsetBad + " ok=" + report.ok);
+                + " offsetBad=" + report.offsetBad + " atlasUvBad=" + report.atlasUvBad
+                + " runtimeIndexBad=" + report.runtimeIndexBad
+                + " runtimeOffsetBad=" + report.runtimeOffsetBad
+                + " ok=" + report.ok);
             return report.ok;
         }
 

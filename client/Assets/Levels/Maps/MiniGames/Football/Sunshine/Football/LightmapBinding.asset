@@ -20,8 +20,10 @@ MonoBehaviour:
   - path: Wall
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.451172, y: 0.451172, z: 0.500742, w: -0.009023}
   - path: Football place/Field
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.641602, y: 0.641602, z: 0, w: 0}

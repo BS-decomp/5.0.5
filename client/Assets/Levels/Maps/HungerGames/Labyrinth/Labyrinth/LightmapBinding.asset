@@ -20,800 +20,1000 @@ MonoBehaviour:
   - path: Down/Down-detach[16]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.086914, y: 0.086914, z: 0.205293, w: 0.936738}
   - path: Labyrinth/Labyrinth[58]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.073242, y: 0.073242, z: 0.770996, w: 0.483887}
   - path: Labyrinth/Labyrinth[46]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.101562, y: 0.101562, z: -0.002031, w: 0.604414}
   - path: Down/Down-detach[43]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.045898, y: 0.045898, z: 0.736387, w: 0.554746}
   - path: Boxes Palace/Box[3]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.655262, w: 0.346668}
   - path: Down/Down-detach[44]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.054688, y: 0.054688, z: 0.535039, w: 0.865117}
   - path: Down/Down-detach[31]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.082031, y: 0.082031, z: 0.388008, w: 0.875313}
   - path: Props/Platform[7]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.000977, y: 0.000977, z: 0.681621, w: 0.246074}
   - path: Light/Light[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Down/Down-detach[37]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.073242, y: 0.073242, z: 0.884277, w: 0.565918}
   - path: Light/Light[4]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[25]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[25]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.066406, y: 0.066406, z: 0.38832, w: 0.746719}
   - path: Light/Light[31]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[47]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.044922, y: 0.044922, z: 0.535234, w: 0.937578}
   - path: Boxes Basement/Box[11]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.66698, w: 0.352527}
   - path: Light/Light[30]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[3]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.072266, y: 0.072266, z: 0.306172, w: 0.902852}
   - path: Down/Down-detach[15]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.05957, y: 0.05957, z: 0.471465, w: 0.944121}
   - path: Light/Light[5]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Boxes Palace/Box[16]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.678699, w: 0.343738}
   - path: Down/Down-detach[35]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.068359, y: 0.068359, z: 0.608008, w: 0.478125}
   - path: Down/Down-detach[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.083984, y: 0.083984, z: 0.305937, w: 0.483672}
   - path: Light/Light[17]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[21]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.057617, y: 0.057617, z: 0.53498, w: 0.62873}
   - path: Labyrinth/Labyrinth[49]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.026367, y: 0.026367, z: 0.654746, w: 0.282676}
   - path: Props/Platform[8]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.000977, y: 0.000977, z: 0.681621, w: 0.244121}
   - path: Labyrinth/Labyrinth[36]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.063477, y: 0.063477, z: 0.471387, w: 0.700879}
   - path: Boxes Basement/Box[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.663074, w: 0.352527}
   - path: Boxes Palace/Box[7]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.674793, w: 0.343738}
   - path: Light/Light[40]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[32]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.043945, y: 0.043945, z: 0.798926, w: 0.364355}
   - path: Light/Light[34]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[35]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[6]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.091797, y: 0.091797, z: -0.001836, w: 0.897578}
   - path: Light/Light[39]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[35]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.077148, y: 0.077148, z: 0.205488, w: 0.785566}
   - path: Labyrinth/Labyrinth[18]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.080078, y: 0.080078, z: 0.20543, w: 0.553086}
   - path: Down/Down-detach[13]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.048828, y: 0.048828, z: 0.773438, w: 0.586914}
   - path: Light/Light[18]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Wall
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.251953, y: 0.251953, z: 0.489102, w: -0.005039}
   - path: Labyrinth/Labyrinth[24]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.064453, y: 0.064453, z: 0.471367, w: 0.515312}
   - path: Props/Platform[5]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.000977, y: 0.000977, z: 0.681621, w: 0.248027}
   - path: Labyrinth/Labyrinth[54]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.057617, y: 0.057617, z: 0.736152, w: 0.515449}
   - path: Boxes Palace/Box[18]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.670887, w: 0.343738}
   - path: Light/Light[14]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[37]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.0625, y: 0.0625, z: 0.471406, w: 0.639375}
   - path: Down/Down-detach[32]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.048828, y: 0.048828, z: 0.907227, w: 0.505859}
   - path: Props/Platform[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.000977, y: 0.000977, z: 0.681621, w: 0.253887}
   - path: Labyrinth/Labyrinth[3]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.123047, y: 0.123047, z: -0.002461, w: 0.482891}
   - path: Labyrinth/Labyrinth[30]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.09082, y: 0.09082, z: 0.115371, w: 0.483535}
   - path: Light/Light[13]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[32]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[19]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Down/Down-detach[9]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.06543, y: 0.06543, z: 0.708652, w: 0.566074}
   - path: Boxes Palace/Box[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.66698, w: 0.343738}
   - path: Labyrinth/Labyrinth[41]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.087891, y: 0.087891, z: 0.11543, w: 0.747266}
   - path: Boxes Basement/Box[16]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.659168, w: 0.352527}
   - path: Light/Light[36]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[23]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.063477, y: 0.063477, z: 0.534863, w: 0.566113}
   - path: Boxes Palace/Box[15]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.663074, w: 0.343738}
   - path: Light/Light[24]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Down/Down-detach[46]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.21582, y: 0.21582, z: 0.680254, w: -0.004316}
   - path: Down/Down-detach[22]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.030273, y: 0.030273, z: 0.962285, w: 0.396855}
   - path: Labyrinth/Labyrinth[8]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.076172, y: 0.076172, z: 0.607852, w: 0.402773}
   - path: Labyrinth/Labyrinth[4]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.103516, y: 0.103516, z: 0.885625, w: 0.097539}
   - path: Light/Light[12]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[7]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Down/Down-detach[39]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.083008, y: 0.083008, z: 0.49248, w: 0.473926}
   - path: Boxes Palace/Box[4]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.659168, w: 0.343738}
   - path: Down/Down-detach[17]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.068359, y: 0.068359, z: 0.773047, w: 0.566016}
   - path: Boxes Basement/Box[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.655262, w: 0.352527}
   - path: Labyrinth/Labyrinth[31]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.125, y: 0.125, z: 0.83832, w: 0.33832}
   - path: Light/Light[33]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[20]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.057617, y: 0.057617, z: 0.851387, w: 0.515449}
   - path: Down/Down-detach[27]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.053711, y: 0.053711, z: 0.708887, w: 0.589746}
   - path: Labyrinth/Labyrinth[33]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.051758, y: 0.051758, z: 0.535098, w: 0.686465}
   - path: Labyrinth/Labyrinth[14]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.061523, y: 0.061523, z: 0.471426, w: 0.822988}
   - path: Down/Down-detach[42]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.117188, y: 0.117187, z: 0.491797, w: 0.401953}
   - path: Down/Down-detach[26]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.05957, y: 0.05957, z: 0.590605, w: 0.566191}
   - path: Labyrinth/Labyrinth[5]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.063477, y: 0.063477, z: 0.471387, w: 0.881543}
   - path: Labyrinth/Labyrinth[52]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.100586, y: 0.100586, z: -0.002012, w: 0.703066}
   - path: Light/Light[37]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Down/Down-detach[10]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.102539, y: 0.102539, z: 0.20498, w: 0.483301}
   - path: Labyrinth/Labyrinth[28]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.165039, y: 0.165039, z: 0.49084, w: 0.24084}
   - path: Labyrinth/Labyrinth[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.097656, y: 0.097656, z: -0.001953, w: 0.801758}
   - path: Boxes Basement/Box[8]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.678699, w: 0.349597}
   - path: Boxes Palace/Box[14]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.655262, w: 0.343738}
   - path: Labyrinth/Labyrinth[51]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.076172, y: 0.076172, z: 0.306094, w: 0.626406}
   - path: Boxes Palace/Box[8]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.678699, w: 0.340808}
   - path: Boxes Basement/Box[10]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.674793, w: 0.349597}
   - path: Boxes Palace/Box[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.674793, w: 0.340808}
   - path: Light/Light[23]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Down/Down-detach[11]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.083008, y: 0.083008, z: 0.305957, w: 0.768848}
   - path: Labyrinth/Labyrinth[27]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.134766, y: 0.134766, z: 0.838125, w: 0.206289}
   - path: Labyrinth/Labyrinth[9]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.051758, y: 0.051758, z: 0.909121, w: 0.515566}
   - path: Down/Down-detach[5]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.067383, y: 0.067383, z: 0.669551, w: 0.515254}
   - path: Labyrinth/Labyrinth[22]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.089844, y: 0.089844, z: 0.115391, w: 0.571445}
   - path: Ground
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.498047, y: 0.498047, z: 0, w: 0}
   - path: Down/Down-detach[45]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.081055, y: 0.081055, z: 0.305996, w: 0.972988}
   - path: Boxes Basement/Box[14]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.670887, w: 0.349597}
   - path: Boxes Palace/Box[13]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.670887, w: 0.340808}
   - path: Boxes Palace/Box[5]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.66698, w: 0.340808}
   - path: Boxes Palace/Box[9]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.663074, w: 0.340808}
   - path: Down/Down-detach[18]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.084961, y: 0.084961, z: 0.687754, w: 0.483652}
   - path: Props/Platform[6]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.000977, y: 0.000977, z: 0.681621, w: 0.257793}
   - path: Labyrinth/Labyrinth[43]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.051758, y: 0.051758, z: 0.535098, w: 0.738223}
   - path: Labyrinth/Labyrinth[16]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.072266, y: 0.072266, z: 0.388203, w: 0.606953}
   - path: Labyrinth/Labyrinth[57]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.060547, y: 0.060547, z: 0.471445, w: 0.763438}
   - path: Light/Light[16]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[15]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.080078, y: 0.080078, z: 0.20543, w: 0.631211}
   - path: Light/Light[10]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Props/Platform[10]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.000977, y: 0.000977, z: 0.681621, w: 0.261699}
   - path: Boxes Basement/Box[3]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.66698, w: 0.349597}
   - path: Props/Platform[9]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.000977, y: 0.000977, z: 0.681621, w: 0.259746}
   - path: Labyrinth/Labyrinth[6]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.080078, y: 0.080078, z: 0.115586, w: 0.908555}
   - path: Down/Down-detach[36]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.064453, y: 0.064453, z: 0.843437, w: 0.484062}
   - path: Light/Light[29]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[38]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.072266, y: 0.072266, z: 0.306172, w: 0.831563}
   - path: Labyrinth/Labyrinth[17]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.160156, y: 0.160156, z: 0.681367, w: 0.205781}
   - path: Boxes Palace/Box[21]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.659168, w: 0.340808}
   - path: Down/Down-detach[29]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.078125, y: 0.078125, z: 0.388086, w: 0.97207}
   - path: Down/Down-detach[20]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.030273, y: 0.030273, z: 0.962285, w: 0.439824}
   - path: Props/Platform[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.000977, y: 0.000977, z: 0.681621, w: 0.265605}
   - path: Labyrinth/Labyrinth[12]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.058594, y: 0.058594, z: 0.650195, w: 0.566211}
   - path: Labyrinth/Labyrinth[42]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.0625, y: 0.0625, z: 0.471406, w: 0.576875}
   - path: Props/Platform[3]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.000977, y: 0.000977, z: 0.681621, w: 0.251934}
   - path: Labyrinth/Labyrinth[40]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.103516, y: 0.103516, z: 0.885625, w: -0.00207}
   - path: Labyrinth/Labyrinth[39]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.117188, y: 0.117188, z: 0.682227, w: 0.362891}
   - path: Down/Down-detach[25]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.030273, y: 0.030273, z: 0.962285, w: 0.375371}
   - path: Boxes Palace/Box[19]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.655262, w: 0.340808}
   - path: Down/Down-detach[12]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.041016, y: 0.041016, z: 0.884922, w: 0.581211}
   - path: Boxes Basement/Box[4]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.663074, w: 0.349597}
   - path: Light/Light[27]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Props/Platform[11]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.000977, y: 0.000977, z: 0.681621, w: 0.25584}
   - path: Boxes Basement/Box[5]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.659168, w: 0.349597}
   - path: Labyrinth/Labyrinth[19]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.044922, y: 0.044922, z: 0.798906, w: 0.408281}
   - path: Boxes Basement/Box[9]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.655262, w: 0.349597}
   - path: Labyrinth/Labyrinth[45]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.039062, y: 0.039062, z: 0.654492, w: 0.243359}
   - path: Down/Down-detach[28]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.056641, y: 0.056641, z: 0.886563, w: 0.199062}
   - path: Down/Down-detach[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.115234, y: 0.115234, z: 0.470352, w: 0.483047}
   - path: Labyrinth/Labyrinth[34]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.09082, y: 0.09082, z: 0.115371, w: 0.65834}
   - path: Down/Down-detach[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.076172, y: 0.076172, z: 0.388125, w: 0.921328}
   - path: Light/Light[26]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[38]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[56]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.06543, y: 0.06543, z: 0.38834, w: 0.811191}
   - path: Light/Light[28]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[22]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Down/Down-detach[7]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.077148, y: 0.077148, z: 0.388105, w: 0.548262}
   - path: Labyrinth/Labyrinth[50]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.043945, y: 0.043945, z: 0.840918, w: 0.566504}
   - path: Down/Down-detach[38]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.047852, y: 0.047852, z: 0.669941, w: 0.550801}
   - path: Props/Platform[4]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.000977, y: 0.000977, z: 0.681621, w: 0.24998}
   - path: Boxes Palace/Box[17]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.678699, w: 0.337879}
   - path: Down/Down-detach[8]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.09375, y: 0.09375, z: 0.492266, w: 0.458086}
   - path: Down/Down-detach[19]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.106445, y: 0.106445, z: 0.582832, w: 0.483223}
   - path: Labyrinth/Labyrinth[44]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.046875, y: 0.046875, z: 0.535195, w: 0.777383}
   - path: Boxes Basement/Box[12]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.678699, w: 0.346668}
   - path: Labyrinth/Labyrinth[26]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.077148, y: 0.077148, z: 0.205488, w: 0.861738}
   - path: Down/Down-detach[40]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.073242, y: 0.073242, z: 0.534668, w: 0.515137}
   - path: Labyrinth/Labyrinth[10]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.076172, y: 0.076172, z: 0.306094, w: 0.551211}
   - path: Down/Down-detach[24]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.030273, y: 0.030273, z: 0.799199, w: 0.453496}
   - path: Boxes Basement/Box[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.674793, w: 0.346668}
   - path: Down/Down-detach[33]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.055664, y: 0.055664, z: -0.001113, w: 0.987168}
   - path: Boxes Basement/Box[6]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.670887, w: 0.346668}
   - path: Down/Down-detach[21]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.030273, y: 0.030273, z: 0.91834, w: 0.463262}
   - path: Light/Light[21]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[48]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.026367, y: 0.026367, z: 0.654746, w: 0.31002}
   - path: Labyrinth/Labyrinth[7]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.035156, y: 0.035156, z: 0.962188, w: 0.340117}
   - path: Light/Light[15]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Boxes Palace/Box[12]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.674793, w: 0.337879}
   - path: Light/Light[11]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[53]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.057617, y: 0.057617, z: 0.79377, w: 0.515449}
   - path: Boxes Palace/Box[11]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.670887, w: 0.337879}
   - path: Labyrinth/Labyrinth[11]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.080078, y: 0.080078, z: 0.20543, w: 0.708359}
   - path: Down/Down-detach[4]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.084961, y: 0.084961, z: 0.387949, w: 0.483652}
   - path: Boxes Palace/Box[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.66698, w: 0.337879}
   - path: Down/Down-detach[14]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.072266, y: 0.072266, z: 0.906758, w: 0.483906}
   - path: Light/Light[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Boxes Basement/Box[7]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.66698, w: 0.346668}
   - path: Boxes Palace/Box[20]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.663074, w: 0.337879}
   - path: Down/Down-detach[6]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.079102, y: 0.079102, z: 0.839238, w: 0.462285}
   - path: Light/Light[8]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Down/Down-detach[34]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.054688, y: 0.054688, z: 0.535039, w: 0.90125}
   - path: Light/Light[9]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Labyrinth/Labyrinth[55]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.046875, y: 0.046875, z: 0.535195, w: 0.821328}
   - path: Labyrinth/Labyrinth[29]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.069336, y: 0.069336, z: 0.388262, w: 0.678301}
   - path: Down/Down-detach[23]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.030273, y: 0.030273, z: 0.962285, w: 0.41834}
   - path: Boxes Basement/Box[15]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.663074, w: 0.346668}
   - path: Props/Platform[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.000977, y: 0.000977, z: 0.681621, w: 0.263652}
   - path: Boxes Palace/Box[10]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.659168, w: 0.337879}
   - path: Light/Light[20]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Boxes Palace/Box[6]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.655262, w: 0.337879}
   - path: Light/Light[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Boxes Basement/Box[13]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.00293, y: 0.00293, z: 0.659168, w: 0.346668}
   - path: Down/Down-detach[30]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.063477, y: 0.063477, z: 0.607129, w: 0.515332}
   - path: Down/Down-detach[3]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.087891, y: 0.087891, z: 0.11543, w: 0.833203}
   - path: Labyrinth/Labyrinth[13]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.075195, y: 0.075195, z: 0.306113, w: 0.698691}
   - path: Down/Down-detach[41]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.050781, y: 0.050781, z: 0.116172, w: 0.987266}

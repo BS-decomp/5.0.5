@@ -20,8 +20,10 @@ MonoBehaviour:
   - path: Wall
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.532227, y: 0.532227, z: -0.010645, w: -0.010645}
   - path: Line
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 0
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}

@@ -19,6 +19,10 @@ namespace BSRecovery.Runtime
             public string path;
             public string rendererType;
             public int lightmapIndex;
+            // Recovered static-batch meshes already store atlas-space UV2, so
+            // their renderer scale/offset must be identity. Keep the APK ST in
+            // scaleOffset for provenance and use this flag when applying it.
+            public bool atlasUvEncoded;
             public Vector4 scaleOffset;
         }
 

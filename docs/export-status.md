@@ -205,3 +205,36 @@ Unity -batchmode -nographics -quit -projectPath client
 Полный JSON-отчёт второй команды: `exports/geometry-recovery-20261211.json`.
 Геометрическая проверка не доказывает совпадение освещения или изображения с APK;
 освещение вынесено в [issue #3](https://github.com/BS-decomp/5.0.5/issues/3).
+
+## E10 — корректный lightmap ST после восстановления static-batch геометрии (verified)
+
+Проверка нескольких восстановленных UV2 напрямую в combined mesh обнаружила
+двойное преобразование атласа. Для Dust / `Building` (renderer 1869) исходный APK ST
+описывает rectangle `(0.4272461, 0.8530273)`–`(0.5493164, 0.9750977)`, а сохранённые
+UV2 уже находятся внутри этих atlas bounds. Старый runtime binder повторно применял ST
+и семплировал неправильный участок lightmap. Вдобавок он работал только из `Awake`,
+так что Scene View вне Play Mode не получал binding.
+
+Исправление:
+
+- `LightmapBinding.Entry.atlasUvEncoded` помечает записи, у которых source mesh лежит в
+  `Assets/RecoveredGeometry/`;
+- binder использует identity ST для таких мешей и исходный APK ST для неизменённых
+  mesh-ассетов;
+- `[ExecuteAlways]` + отложенный Editor apply дают Scene View тот же runtime binding;
+- генератор не пересохраняет сцены, когда ссылка binder уже актуальна.
+
+Отчёт повторной проверки Unity 2021.3.45f2:
+
+```text
+Unity -batchmode -nographics -quit -projectPath client
+  -executeMethod BSRecovery.LightmapBinderTool.HeadlessVerify
+  -> scenes=70, atlases=70/70, renderers=5165, found=5165,
+     missing=0, indexBad=0, offsetBad=0, atlasUvBad=0,
+     runtimeIndexBad=0, runtimeOffsetBad=0, ok=True
+```
+
+Распределение: 4 553 atlas-encoded recovered renderers используют identity ST;
+612 untouched renderers сохраняют исходный APK ST. Подтверждена логика восстановления
+биндинга, но pixel parity с оригинальным APK остаётся `unknown` до визуального сравнения
+в собранной Android-игре.

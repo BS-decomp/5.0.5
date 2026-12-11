@@ -20,176 +20,220 @@ MonoBehaviour:
   - path: Light/Light[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[7]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Blocks/Blocks[4]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.025391, y: 0.025391, z: 0.9575, w: 0.098125}
   - path: Light/Light[18]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[11]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[17]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[9]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Building/Building[6]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.012695, y: 0.012695, z: 0.965566, w: 0.169668}
   - path: Light/Light[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Building/Building[7]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.012695, y: 0.012695, z: 0.951895, w: 0.169668}
   - path: Light/Light[8]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Building/Building[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.094727, y: 0.094727, z: 0.786191, w: 0.32916}
   - path: Light/Light[15]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Building/Building[4]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.054688, y: 0.054688, z: 0.879766, w: 0.329961}
   - path: Light/Light[22]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[6]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[24]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[21]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Blocks/Blocks[6]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.024414, y: 0.024414, z: 0.95752, w: 0.036621}
   - path: Building/Building[8]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.012695, y: 0.012695, z: 0.984121, w: 0.145254}
   - path: Light/Light[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[10]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Blocks/Blocks[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.017578, y: 0.017578, z: 0.978164, w: 0.124648}
   - path: Light/Light[14]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[20]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Blocks/Blocks[5]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.017578, y: 0.017578, z: 0.980117, w: 0.036758}
   - path: Light/Light[16]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Blocks/Blocks[3]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.022461, y: 0.022461, z: 0.957559, w: 0.062051}
   - path: Light/Light[19]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Blocks/Blocks[8]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.018555, y: 0.018555, z: 0.981074, w: 0.062129}
   - path: Light/Light[5]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Blocks/Blocks[7]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.037109, y: 0.037109, z: 0.957266, w: -0.000742}
   - path: Blocks/Blocks[1]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.019531, y: 0.019531, z: 0.957617, w: 0.124609}
   - path: Building/Building[3]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.025391, y: 0.025391, z: 0.9575, w: 0.145}
   - path: Building/Building[5]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.794922, y: 0.794922, z: 0, w: 0}
   - path: Building/Building[9]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.03125, y: 0.03125, z: 0.957383, w: 0.084336}
   - path: Blocks/Blocks[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.020508, y: 0.020508, z: 0.976152, w: 0.098223}
   - path: Building/Building[0]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.175781, y: 0.175781, z: 0.78457, w: -0.003516}
   - path: Light/Light[12]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[23]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[13]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Building/Building[2]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.167969, y: 0.167969, z: 0.784727, w: 0.166562}
   - path: Light/Light[4]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}
   - path: Light/Light[3]
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 1, y: 1, z: 0, w: 0}

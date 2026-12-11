@@ -376,3 +376,31 @@ bound lightmap in the manifest.
   `< 0`, `255` and `65535` as "not lightmapped".
 * The colour-space byte offset inside the 216-byte 4.7 `PlayerSettings` object is
   not pinned; the value is confirmed by three independent sources instead.
+
+## Geometry/lightmap UV interaction (verified, 2026-12-11)
+
+The initial runtime binding copied every APK `lightmapScaleOffset` unchanged. After
+static-batch geometry recovery, that was wrong for recovered batch meshes: their UV2
+already contains the atlas-space coordinates. Reapplying the original ST transforms the
+atlas rectangle a second time and samples the wrong part of the lightmap.
+
+Direct sample from Dust's combined mesh (`Building`, renderer 1869): APK ST is
+`(0.1220703, 0.1220703, 0.4272461, 0.8530273)`, giving atlas bounds
+`(0.4272461, 0.8530273)`–`(0.5493164, 0.9750977)`. The preserved UV2 bounds for its
+submeshes are already within that rectangle (`0.4297–0.5474`, `0.8555–0.9736`). This
+confirms UV2 carries the atlas placement for the recovered mesh; renderer ST must be
+identity. The original APK ST remains in the manifest and binding asset for provenance.
+
+`LightmapBinding.Entry.atlasUvEncoded` now records whether a renderer uses one of the
+recovered meshes under `Assets/RecoveredGeometry/`. Runtime/editor binding applies
+identity ST for those entries and original APK ST for untouched meshes. The distinction
+matters: 4,553 of 5,165 lightmapped renderers use recovered geometry, while 612 use
+untouched meshes. `LightmapBinder` also applies the binding when opening a scene in
+Edit Mode, after hierarchy loading, so Scene View can preview the same atlases. It still
+uses the same `Apply()` path in Play Mode.
+
+Updated verification reopens all 70 scenes, calls the binder's `Apply()` and checks the
+live renderer index/ST as well as atlas references, hierarchy mapping and the per-entry
+UV classification. Verified report: `atlasUvBad=0`, `runtimeIndexBad=0`,
+`runtimeOffsetBad=0`; see `exports/lightmap-bind-verify.json`.
+Pixel parity against the original APK is still unknown until scene renders are compared.

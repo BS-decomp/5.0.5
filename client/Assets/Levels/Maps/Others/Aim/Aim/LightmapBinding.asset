@@ -20,24 +20,30 @@ MonoBehaviour:
   - path: Black Box
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.080078, y: 0.080078, z: -0.001602, w: 0.810898}
   - path: Building
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.517578, y: 0.517578, z: -0.010352, w: -0.010352}
   - path: Tower
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.228516, y: 0.228516, z: 0.49543, w: 0.503242}
   - path: Tower/Tower float
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.054688, y: 0.054688, z: -0.001094, w: 0.890508}
   - path: Floor
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.507812, y: 0.507812, z: -0.008938, w: 0.493016}
   - path: Wall
     rendererType: MeshRenderer
     lightmapIndex: 0
+    atlasUvEncoded: 1
     scaleOffset: {x: 0.52832, y: 0.52832, z: 0.486475, w: -0.013525}
