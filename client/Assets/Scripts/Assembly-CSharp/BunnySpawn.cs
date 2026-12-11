@@ -1,0 +1,23 @@
+using UnityEngine;
+
+public class BunnySpawn : MonoBehaviour
+{
+	public bool FinishSpawn;
+
+	public CryptoInt XP;
+
+	private void OnTriggerEnter(Collider other)
+	{
+		PlayerInput component = other.GetComponent<PlayerInput>();
+		if (component != null)
+		{
+			if (FinishSpawn)
+			{
+				BunnyHop.FinishMap(XP);
+				return;
+			}
+			GameManager.GetTeamSpawn().GetTransform().position = base.transform.position;
+			GameManager.GetTeamSpawn().GetTransform().rotation = base.transform.rotation;
+		}
+	}
+}

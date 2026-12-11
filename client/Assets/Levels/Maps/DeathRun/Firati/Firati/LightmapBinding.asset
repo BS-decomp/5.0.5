@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14bf3340015fffa32bc40b63dafd6abd, type: 3}
+  m_Name: LightmapBinding
+  m_EditorClassIdentifier: 
+  scenePath: Assets/Levels/Maps/DeathRun/Firati/Firati.unity
+  lightmapsMode: 0
+  atlases:
+  - {fileID: 2800000, guid: f01ea357db51d8a45a364b5a5332337a, type: 3}
+  entries:
+  - path: Map/pb-Cube-1973672[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.027344, y: 0.027344, z: 0.948672, w: 0.168398}
+  - path: Map/pb-Cube-2037902
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.158203, y: 0.158203, z: 0.610117, w: 0.092539}
+  - path: Map/pb-Cube-2074568
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.137695, y: 0.137695, z: 0.610527, w: 0.239434}
+  - path: Lava
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Buttons/Red/Button[3]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.009766, y: 0.009766, z: 0.946691, w: 0.082433}
+  - path: Buttons/Red/Button[1]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.970588, w: 0.082893}
+  - path: Map/pb-Cube-2626382
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.631836, y: 0.631836, z: -0.012637, w: -0.012637}
+  - path: Buttons/Red/Button[0]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.967659, w: 0.091682}
+  - path: Buttons/Red/Button[1]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.009766, y: 0.009766, z: 0.939855, w: 0.082433}
+  - path: Buttons/Red/Button[0]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.009766, y: 0.009766, z: 0.933019, w: 0.082433}
+  - path: Buttons/Red/Button[2]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.009766, y: 0.009766, z: 0.926183, w: 0.082433}
+  - path: Map/pb-Cube-1973672[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.027344, y: 0.027344, z: 0.921328, w: 0.195742}
+  - path: Buttons/Red/Button[4]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.009766, y: 0.009766, z: 0.919347, w: 0.082433}
+  - path: Buttons/Button[0]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.970588, w: 0.088752}
+  - path: Map/pb-Cube-49854
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.113281, y: 0.113281, z: 0.611016, w: 0.373711}
+  - path: Map/pb-Cube-2517346
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.100586, y: 0.100586, z: 0.73627, w: 0.240176}
+  - path: Map/pb-Cube-3963034
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.317383, y: 0.317383, z: 0.606934, w: -0.006348}
+  - path: Map/pb-Cube-4923688
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.084961, y: 0.084961, z: 0.918223, w: -0.001699}
+  - path: Map/pb-Cube-1973672[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.027344, y: 0.027344, z: 0.921328, w: 0.168398}
+  - path: Map/pb-Cube-1973672[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.027344, y: 0.027344, z: 0.948672, w: 0.141055}
+  - path: Buttons/Button[0]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.009766, y: 0.009766, z: 0.960363, w: 0.082433}
+  - path: Buttons/Red/Button[2]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.967659, w: 0.088752}
+  - path: Map/pb-Cube-2444002
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.045898, y: 0.045898, z: 0.920957, w: 0.094785}
+  - path: Map/pb-Cube-1973672[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.027344, y: 0.027344, z: 0.921328, w: 0.141055}
+  - path: Buttons/Button[1]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.009766, y: 0.009766, z: 0.953527, w: 0.082433}
+  - path: Map/pb-Cube-1797402
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.158203, y: 0.158203, z: 0.764414, w: 0.092539}
+  - path: Buttons/Button[1]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.970588, w: 0.085823}
+  - path: Buttons/Red/Button[3]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.967659, w: 0.085823}
+  - path: Buttons/Red/Button[4]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.001953, y: 0.001953, z: 0.967659, w: 0.082893}
+  - path: Map/pb-Cube-1973672[5]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.027344, y: 0.027344, z: 0.964297, w: 0.095156}

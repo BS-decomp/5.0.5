@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14bf3340015fffa32bc40b63dafd6abd, type: 3}
+  m_Name: LightmapBinding
+  m_EditorClassIdentifier: 
+  scenePath: Assets/Levels/Menu.unity
+  lightmapsMode: 0
+  atlases:
+  - {fileID: 2800000, guid: 81e9a2f8ff5d6804799bff40092e4c54, type: 3}
+  entries:
+  - path: Map/AK-47/Object001
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/AWP/Object001
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/Building/Props/Box[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.019531, y: 0.019531, z: 0.165625, w: 0.348242}
+  - path: Map/Building/Props/Box[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.025391, y: 0.025391, z: 0.120586, w: 0.348125}
+  - path: Map/Galil/Galil
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/M4A1/Object002
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/AK-47/Object004
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/M4A1/M4A1
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/Building/Props/Table Small
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.026367, y: 0.026367, z: 0.094199, w: 0.348105}
+  - path: Map/Building/Wall
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.358398, y: 0.358398, z: -0.007168, w: -0.007168}
+  - path: Map/AWP/Awp
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/AK-47/Object003
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/Building/Props/Box[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.029297, y: 0.029297, z: 0.035547, w: 0.348047}
+  - path: Map/Building/Props/TV
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.017578, y: 0.017578, z: 0.186172, w: 0.348281}
+  - path: Map/AWP/Object002
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/Building/Props/Box[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.029297, y: 0.029297, z: 0.064844, w: 0.348047}
+  - path: Map/AK-47/Object002
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/Building/Props/Door
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.026367, y: 0.026367, z: 0.145957, w: 0.348105}
+  - path: Map/M4A1/Object001
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/Galil/Object001
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/Building/Props/Box[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.036133, y: 0.036133, z: -0.000723, w: 0.34791}
+  - path: Map/Building/Light
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}

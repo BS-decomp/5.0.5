@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14bf3340015fffa32bc40b63dafd6abd, type: 3}
+  m_Name: LightmapBinding
+  m_EditorClassIdentifier: 
+  scenePath: Assets/Levels/Maps/DeathRun/Jacuda/Jacuda.unity
+  lightmapsMode: 0
+  atlases:
+  - {fileID: 2800000, guid: 78fe2e72c506a8442907d6c77dad5c06, type: 3}
+  entries:
+  - path: Map/Traps/Trap[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.056641, y: 0.056641, z: 0.318203, w: 0.671719}
+  - path: Map/Red Platform
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.263672, y: 0.263672, z: -0.005273, w: 0.515234}
+  - path: Map/Statics/Static[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.049805, y: 0.049805, z: 0.374004, w: 0.671855}
+  - path: Map/Red Platform/Button[0]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.00293, y: 0.00293, z: 0.248851, w: 0.787914}
+  - path: Map/Statics/Static[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.227539, y: 0.227539, z: -0.004551, w: 0.771816}
+  - path: Map/Traps/Trap[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.064453, y: 0.064453, z: 0.255547, w: 0.734062}
+  - path: Map/Red Platform/Button[0]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.011719, y: 0.011719, z: 0.22099, w: 0.787397}
+  - path: Button[1]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.011719, y: 0.011719, z: 0.236615, w: 0.787397}
+  - path: Button[1]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.00293, y: 0.00293, z: 0.244945, w: 0.79182}
+  - path: Map/Statics/Static[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.538086, y: 0.538086, z: -0.010762, w: -0.010762}
+  - path: Map/Traps/Trap[5]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.063477, y: 0.063477, z: 0.255566, w: 0.671582}
+  - path: Map/Lava
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/Red Platform/Button[3]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.011719, y: 0.011719, z: 0.244428, w: 0.775678}
+  - path: Map/Red Platform/Button[2]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.00293, y: 0.00293, z: 0.244945, w: 0.787914}
+  - path: Map/Traps/Trap[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.041992, y: 0.041992, z: 0.465957, w: 0.672012}
+  - path: Button[0]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.00293, y: 0.00293, z: 0.252757, w: 0.787914}
+  - path: Button[0]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.011719, y: 0.011719, z: 0.228803, w: 0.787397}
+  - path: Map/Red Platform/Button[1]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.011719, y: 0.011719, z: 0.236615, w: 0.775678}
+  - path: Map/Red Platform/Button[4]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.00293, y: 0.00293, z: 0.252757, w: 0.784007}
+  - path: Map/Statics/Static[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.075195, y: 0.075195, z: 0.408652, w: 0.603965}
+  - path: Map/Red Platform/Button[2]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.011719, y: 0.011719, z: 0.228803, w: 0.775678}
+  - path: Map/Red Platform/Button[1]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.00293, y: 0.00293, z: 0.252757, w: 0.780101}
+  - path: Map/Red Platform/Button[4]/GrayBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.011719, y: 0.011719, z: 0.22099, w: 0.775678}
+  - path: Map/Statics/Static[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.15625, y: 0.15625, z: 0.253711, w: 0.517383}
+  - path: Map/Traps/Trap[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.089844, y: 0.089844, z: 0.408359, w: 0.518711}
+  - path: Map/Traps/Trap[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.041992, y: 0.041992, z: 0.423965, w: 0.672012}
+  - path: Map/Red Platform/Button[3]/RedBlock
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 0
+    scaleOffset: {x: 0.00293, y: 0.00293, z: 0.252757, w: 0.776195}

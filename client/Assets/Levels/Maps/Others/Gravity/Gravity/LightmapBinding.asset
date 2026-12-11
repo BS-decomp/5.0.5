@@ -1,0 +1,379 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14bf3340015fffa32bc40b63dafd6abd, type: 3}
+  m_Name: LightmapBinding
+  m_EditorClassIdentifier: 
+  scenePath: Assets/Levels/Maps/Others/Gravity/Gravity.unity
+  lightmapsMode: 0
+  atlases:
+  - {fileID: 2800000, guid: 0429369e377a34c4e811745cc842519c, type: 3}
+  entries:
+  - path: Platform/Platform[53]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.755957, w: 0.089941}
+  - path: Platform/Platform[41]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.041992, y: 0.041992, z: 0.869277, w: 0.08998}
+  - path: Platform/Platform[30]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.074219, y: 0.074219, z: 0.546367, w: 0.788555}
+  - path: Platform/Platform[44]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.791289, w: 0.208281}
+  - path: Platform/Platform[59]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.032227, y: 0.032227, z: 0.967129, w: 0.173184}
+  - path: Platform/Platform[65]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.756133, w: 0.208281}
+  - path: Platform/Platform[28]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.068359, y: 0.068359, z: 0.546484, w: 0.846289}
+  - path: Platform/Platform[22]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.111328, y: 0.111328, z: 0.205781, w: 0.787812}
+  - path: Platform/Platform[64]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.931914, w: 0.173125}
+  - path: Platform/Platform[13]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.045898, y: 0.045898, z: 0.693418, w: 0.890684}
+  - path: Platform/Platform[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.057617, y: 0.057617, z: 0.619941, w: 0.788887}
+  - path: Platform/Platform[67]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.896758, w: 0.173125}
+  - path: Platform/Platform[24]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.112305, y: 0.112305, z: 0.315137, w: 0.787793}
+  - path: Platform/Platform[38]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.040039, y: 0.040039, z: 0.945488, w: 0.09002}
+  - path: Platform/Platform[62]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.039062, y: 0.039062, z: 0.756055, w: 0.133984}
+  - path: Platform/Platform[43]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.861602, w: 0.173125}
+  - path: Platform/Platform[34]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.051758, y: 0.051758, z: 0.598574, w: 0.846621}
+  - path: Platform/Platform[60]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.02832, y: 0.02832, z: 0.316816, w: 0.978926}
+  - path: Platform/Platform[7]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.041992, y: 0.041992, z: 0.907363, w: 0.08998}
+  - path: Platform/Platform[29]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.037109, y: 0.037109, z: 0.647695, w: 0.969961}
+  - path: Platform/Platform[17]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.129883, y: 0.129883, z: -0.002598, w: 0.787441}
+  - path: Platform/Platform[52]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.941504, w: 0.045996}
+  - path: Platform/Platform[33]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.03418, y: 0.03418, z: 0.547168, w: 0.972949}
+  - path: Platform/Platform[25]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.083008, y: 0.083008, z: 0.397754, w: 0.887012}
+  - path: Platform/Platform[63]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.826445, w: 0.173125}
+  - path: Platform/Platform[11]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.045898, y: 0.045898, z: 0.64752, w: 0.890684}
+  - path: Platform/Platform[21]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.095703, y: 0.095703, z: -0.001914, w: 0.915078}
+  - path: Platform/Platform[68]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.032227, y: 0.032227, z: 0.826504, w: 0.20834}
+  - path: Platform/Platform[47]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.791289, w: 0.173125}
+  - path: Platform/Platform[31]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.048828, y: 0.048828, z: 0.650391, w: 0.84668}
+  - path: Platform/Platform[40]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.041992, y: 0.041992, z: 0.831191, w: 0.08998}
+  - path: Platform/Platform[23]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.047852, y: 0.047852, z: 0.598652, w: 0.936543}
+  - path: Platform/Platform[32]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.078125, y: 0.078125, z: 0.484766, w: 0.788477}
+  - path: Platform/Platform[50]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.904395, w: 0.045996}
+  - path: Platform/Platform[58]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.867285, w: 0.045996}
+  - path: Platform/Platform[27]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.051758, y: 0.051758, z: 0.669863, w: 0.789004}
+  - path: Platform/Platform[56]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.830176, w: 0.045996}
+  - path: Platform/Platform[39]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.287383, w: 0.885039}
+  - path: Platform/Platform[5]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.118164, y: 0.118164, z: 0.099199, w: 0.787676}
+  - path: Platform/Platform[26]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.032227, y: 0.032227, z: 0.287441, w: 0.920254}
+  - path: Platform/Platform[48]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.756133, w: 0.173125}
+  - path: Platform/Platform[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.070312, y: 0.070312, z: 0.484922, w: 0.865781}
+  - path: Platform/Platform[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.05957, y: 0.05957, z: 0.54666, w: 0.913848}
+  - path: Platform/Platform[45]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.934844, w: 0.134062}
+  - path: Platform/Platform[8]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.038086, y: 0.038086, z: 0.444551, w: 0.960176}
+  - path: Platform/Platform[70]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.02832, y: 0.02832, z: 0.28752, w: 0.97209}
+  - path: Platform/Platform[14]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.046875, y: 0.046875, z: 0.755898, w: -0.000937}
+  - path: Platform/Platform[9]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.045898, y: 0.045898, z: 0.699277, w: 0.846738}
+  - path: Platform/Platform[35]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.793066, w: 0.045996}
+  - path: Wall
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.820312, y: 0.820312, z: -0.016406, w: -0.016406}
+  - path: Platform/Platform[46]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.899688, w: 0.134062}
+  - path: Platform/Platform[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.048828, y: 0.048828, z: 0.598633, w: 0.890625}
+  - path: Platform/Platform[61]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.864531, w: 0.134062}
+  - path: Platform/Platform[20]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.09082, y: 0.09082, z: 0.099746, w: 0.903457}
+  - path: Platform/Platform[6]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.115234, y: 0.115234, z: 0.205703, w: 0.883438}
+  - path: Platform/Platform[19]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.081055, y: 0.081055, z: 0.315762, w: 0.897793}
+  - path: Platform/Platform[12]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.046875, y: 0.046875, z: 0.720742, w: 0.789102}
+  - path: Platform/Platform[51]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.755957, w: 0.045996}
+  - path: Platform/Platform[10]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.647559, w: 0.929785}
+  - path: Platform/Platform[42]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.041992, y: 0.041992, z: 0.793105, w: 0.08998}
+  - path: Platform/Platform[49]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.829375, w: 0.134062}
+  - path: Platform/Platform[16]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.691504, w: 0.929785}
+  - path: Platform/Platform[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.0625, y: 0.0625, z: 0.485078, w: 0.935273}
+  - path: Platform/Platform[37]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.939551, w: -0.000879}
+  - path: Platform/Platform[15]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.045898, y: 0.045898, z: 0.398496, w: 0.96002}
+  - path: Platform/Platform[57]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.902441, w: -0.000879}
+  - path: Platform/Platform[36]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.865332, w: -0.000879}
+  - path: Platform/Platform[66]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.035156, y: 0.035156, z: 0.794219, w: 0.134062}
+  - path: Platform/Platform[69]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.02832, y: 0.02832, z: 0.28752, w: 0.952559}
+  - path: Platform/Platform[18]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.100586, y: 0.100586, z: 0.397402, w: 0.788027}
+  - path: Platform/Platform[55]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.828223, w: -0.000879}
+  - path: Platform/Platform[54]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.043945, y: 0.043945, z: 0.791113, w: -0.000879}

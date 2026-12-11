@@ -1,0 +1,234 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14bf3340015fffa32bc40b63dafd6abd, type: 3}
+  m_Name: LightmapBinding
+  m_EditorClassIdentifier: 
+  scenePath: Assets/Levels/Maps/Hunter/Hill/Hill.unity
+  lightmapsMode: 0
+  atlases:
+  - {fileID: 2800000, guid: 0cd229f0fb316674c9e1e75c6ecf1ad4, type: 3}
+  entries:
+  - path: AK-47/Object002
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/pb-Cube-1148804
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.719727, y: 0.719727, z: -0.014395, w: -0.014395}
+  - path: Map/pb-Cube-1449000[3]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: -0.001074, w: 0.670801}
+  - path: Map/pb-Cube-1449000[18]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: -0.001074, w: 0.621973}
+  - path: Map/pb-Cube-1449000[6]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.911035, w: 0.537988}
+  - path: Map/pb-Cube-1449000[32]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.911035, w: 0.48916}
+  - path: Map/pb-Cube-1449000[7]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.857324, w: 0.537988}
+  - path: Map/pb-Cube-1449000[27]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.857324, w: 0.48916}
+  - path: Map/pb-Cube-1449000[15]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.911035, w: 0.440332}
+  - path: AK-47/Object003
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/pb-Cube-1449000[36]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.857324, w: 0.440332}
+  - path: Map/pb-Cube-1449000[34]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.803613, w: 0.537988}
+  - path: Map/pb-Cube-1449000[26]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.695742, w: 0.315859}
+  - path: Map/pb-Cube-1449000[5]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.803613, w: 0.48916}
+  - path: Map/pb-Cube-1449000[13]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.921328, w: 0.240664}
+  - path: Map/pb-Cube-1449000[0]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.803613, w: 0.440332}
+  - path: Map/pb-Cube-1449000[1]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.911035, w: 0.391504}
+  - path: Map/pb-Cube-1449000[9]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.857324, w: 0.391504}
+  - path: Map/pb-Cube-1449000[30]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.846133, w: 0.240664}
+  - path: Map/pb-Cube-1449000[2]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.803613, w: 0.391504}
+  - path: Map/pb-Cube-1449000[23]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.749902, w: 0.537988}
+  - path: Map/pb-Cube-1449000[33]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.749902, w: 0.48916}
+  - path: Map/pb-Cube-1449000[24]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.749902, w: 0.440332}
+  - path: Map/pb-Cube-1449000[20]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.770938, w: 0.240664}
+  - path: Map/pb-Cube-1449000[35]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.749902, w: 0.391504}
+  - path: Map/pb-Cube-1449000[21]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.695742, w: 0.240664}
+  - path: Map/pb-Cube-1449000[10]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.921328, w: 0.165469}
+  - path: AK-47/Object004
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/pb-Cube-1449000[19]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.696191, w: 0.537988}
+  - path: AK-47/Object001
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 1, y: 1, z: 0, w: 0}
+  - path: Map/pb-Cube-1449000[12]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.846133, w: 0.165469}
+  - path: Map/pb-Cube-897374
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.200195, y: 0.200195, z: 0.693262, w: -0.004004}
+  - path: Map/pb-Cube-1449000[4]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.696191, w: 0.48916}
+  - path: Map/pb-Cube-1449000[11]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.770938, w: 0.165469}
+  - path: Map/pb-Cube-1449000[14]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.696191, w: 0.440332}
+  - path: Map/pb-Cube-1449000[16]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.696191, w: 0.391504}
+  - path: Map/pb-Cube-1449000[25]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.695742, w: 0.165469}
+  - path: Map/pb-Cube-1449000[29]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.890078, w: 0.073672}
+  - path: Map/pb-Cube-1449000[31]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.93252, w: 0.316309}
+  - path: Map/pb-Cube-1449000[22]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.076172, y: 0.076172, z: 0.890078, w: -0.001523}
+  - path: Map/pb-Cube-1449000[28]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.878809, w: 0.316309}
+  - path: Map/pb-Cube-1449000[8]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.825098, w: 0.316309}
+  - path: Map/pb-Cube-1449000[17]
+    rendererType: MeshRenderer
+    lightmapIndex: 0
+    atlasUvEncoded: 1
+    scaleOffset: {x: 0.053711, y: 0.053711, z: 0.771387, w: 0.316309}
