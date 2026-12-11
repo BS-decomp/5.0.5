@@ -180,3 +180,28 @@ decompiling the shader blobs from the bundles or substituting equivalent shaders
   в `docs/unity2021-port.md`.
 - Ни один скрипт, компонент, коллайдер, GUID или `.meta` не удалён ради ошибки;
   игровая логика не переписывалась.
+
+## E9 — восстановление геометрии static batch в локальном пространстве (verified)
+
+При проверке сцен в Unity выяснилось, что старый экспорт оставлял batch/world-space
+позиции мешей вместе с исходными Transform. Это повторно применяло трансформацию и
+разбрасывало геометрию. Исправление сделано в Editor tool
+`StaticBatchGeometryRecovery505`: позиция преобразуется полным `worldToLocalMatrix`,
+сохраняются UV2/индексы/материалы, очищаются поля batch, ссылки сцен указывают на
+восстановленные ассеты. Имена mesh-объектов теперь совпадают с именами `Renderer-*.asset`.
+
+Команды, выполненные в Unity 2021.3.45f2 на изолированной копии актуальной ветки:
+
+```text
+Unity -batchmode -nographics -quit -projectPath client
+  -executeMethod BSRecovery.StaticBatchGeometryRecovery505.RecoverAllHeadless
+  -> 70 сцен, 6144 renderers, 374684 vertices, 0 errors
+
+Unity -batchmode -nographics -quit -projectPath client
+  -executeMethod BSRecovery.StaticBatchGeometryRecovery505.ValidateAllHeadless
+  -> 70 сцен validated, 6144 renderers, 374684 vertices, 0 errors
+```
+
+Полный JSON-отчёт второй команды: `exports/geometry-recovery-20261211.json`.
+Геометрическая проверка не доказывает совпадение освещения или изображения с APK;
+освещение вынесено в [issue #3](https://github.com/BS-decomp/5.0.5/issues/3).

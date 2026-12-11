@@ -1,7 +1,14 @@
 #!/usr/bin/env python3
-"""Slice Unity 4.7 static-batch combined meshes into per-renderer meshes and
-patch the exported scenes, using the manifests built by
-tools/build_geometry_manifests.py.
+"""Historical byte-level slicer for Unity 4.7 static-batch combined meshes.
+
+This utility copies vertex positions in the combined mesh coordinate frame.
+It does NOT apply each renderer's inverse world transform. Its output therefore
+is not safe to use as final scene geometry while the original Transform is kept.
+Use the Unity Editor tool
+BSRecovery.StaticBatchGeometryRecovery505.RecoverAllHeadless for recovery.
+
+The legacy --apply path is now guarded and requires --allow-raw-world-space.
+That override is only for forensic regeneration of the original raw subsets.
 
 For every renderer in a manifest:
   * the combined mesh asset named by meshGuid is sliced by m_SubsetIndices:
@@ -466,6 +473,8 @@ def main():
     ap.add_argument("--backups", default="backups")
     ap.add_argument("--scene")
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--allow-raw-world-space", action="store_true",
+                    help="explicitly allow legacy raw-coordinate output (not scene-ready)")
     ap.add_argument("--revert")
     args = ap.parse_args()
 
@@ -489,6 +498,12 @@ def main():
         m = load_manifest(paths[0])
         backup_root = os.path.join(args.backups, m["token"])
         return 0 if revert(m, args.client, backup_root) else 1
+
+    if args.apply and not args.allow_raw_world_space:
+        print("refusing unsafe raw-space apply: this slicer does not invert renderer "
+              "transforms; use BSRecovery.StaticBatchGeometryRecovery505.RecoverAllHeadless",
+              file=sys.stderr)
+        return 2
 
     failed = 0
     sum_assets = sum_bytes = 0
