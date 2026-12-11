@@ -245,3 +245,30 @@ Unity -batchmode -nographics -quit -projectPath client
 и подтвердил, что освещение/тени сцены выглядят хорошо. Это подтверждает работу
 editor preview после E10. Сравнение кадров с оригинальным APK и проверка в собранной
 Android-игре не выполнялись; pixel parity остаётся `unknown`.
+
+## E11 — offline gameplay startup triage (probable; fix not yet runtime-verified)
+
+Unity's persistent diagnostic log records a normal boot through `Logo` into `MainTutorial`
+at 2026-12-11 14:31. `GameManager.Awake()` did not report a missing room, but
+`GameManager.Start()` then failed inside `PhotonNetwork.Instantiate` at
+`NetworkingPeer.DoInstantiate`, reading the instantiate event's timestamp field. The
+same log later records a separate editor run that started directly in `MainTutorial`;
+that run had a null Photon room and produced `GetGameMode`/`GenerateEncryptKey`
+exceptions. These are two distinct cases: the direct-scene errors do not establish that
+Photon's offline room creation is broken.
+
+The legacy Photon sources contain an in-memory offline room and local instantiate path;
+network server connection is disabled in this decompilation. The startup failure points
+to incomplete offline instantiate metadata. `NetworkingPeer.DoInstantiate` now uses the
+local Photon timestamp when the timestamp field is absent in offline mode, while keeping
+missing online metadata as an error. This is a targeted probable fix; it has not yet been
+reproduced after the change or verified in a player build. The separate direct-scene test
+still needs a room/bootstrap before gameplay `Awake` callbacks.
+
+Evidence command:
+
+```text
+tail -n 160 "$HOME/.config/unity3d/byvlal/vlalStrike 5.0.5/bs505-diag.log"
+-> Logo -> MainTutorial; NetworkingPeer.DoInstantiate / GameManager.Start NullReferenceException
+-> later direct MainTutorial editor start; GetGameMode and GenerateEncryptKey null-room exceptions
+```

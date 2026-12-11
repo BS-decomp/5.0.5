@@ -2308,8 +2308,31 @@ internal class NetworkingPeer : LoadBalancingPeer, IPhotonPeerListener
 
 	internal GameObject DoInstantiate(ExitGames.Client.Photon.Hashtable evData, PhotonPlayer photonPlayer, GameObject resourceGameObject)
 	{
+		if (evData == null)
+		{
+			Debug.LogError("PhotonNetwork.Instantiate failed: the instantiate event data is null.");
+			return null;
+		}
 		string text = (string)evData[(byte)0];
-		int timestamp = (int)evData[(byte)6];
+		object timestampValue = evData[(byte)6];
+		int timestamp;
+		if (timestampValue is int)
+		{
+			timestamp = (int)timestampValue;
+		}
+		else if (PhotonNetwork.offlineMode)
+		{
+			// Offline mode still uses the shared instantiate path, but no Photon server
+			// is available to provide/normalize the event timestamp. Use the local clock
+			// so a missing timestamp does not abort creation of the local player.
+			timestamp = PhotonNetwork.ServerTimestamp;
+			Debug.LogWarning("Photon offline instantiate had no timestamp; using the local timestamp.");
+		}
+		else
+		{
+			Debug.LogError("PhotonNetwork.Instantiate failed: the online instantiate event has no valid timestamp.");
+			return null;
+		}
 		int num = (int)evData[(byte)7];
 		Vector3 position = ((!evData.ContainsKey((byte)1)) ? Vector3.zero : ((Vector3)evData[(byte)1]));
 		Quaternion rotation = Quaternion.identity;
