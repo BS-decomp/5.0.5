@@ -18,6 +18,11 @@ public class UIReport : MonoBehaviour
 	[SkipRename]
 	public void SendReport()
 	{
+		if (AccountManager.IsOfflineProfile)
+		{
+			UIToast.Show("Reports are unavailable in this offline build.");
+			return;
+		}
 		if (AccountManager.GetLevel() < 15)
 		{
 			UIToast.Show(Localization.Get("Required level greater than 15"));

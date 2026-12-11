@@ -12,6 +12,10 @@ public class InAppManager : MonoBehaviour
 	private void Start()
 	{
 		instance = this;
+		if (AccountManager.IsOfflineProfile)
+		{
+			return;
+		}
 		Init();
 	}
 
@@ -39,6 +43,10 @@ public class InAppManager : MonoBehaviour
 
 	public static void Init()
 	{
+		if (AccountManager.IsOfflineProfile)
+		{
+			return;
+		}
 		GoogleIAB.init(Utils.XOR(GameSettings.instance.InAppPublicKey));
 		GoogleIAB.setAutoVerifySignatures(true);
 	}
@@ -87,6 +95,11 @@ public class InAppManager : MonoBehaviour
 
 	public static void Purchase(string sku)
 	{
+		if (AccountManager.IsOfflineProfile)
+		{
+			UIToast.Show("Purchases are unavailable in this offline build.");
+			return;
+		}
 		GoogleIAB.purchaseProduct(sku);
 	}
 
@@ -131,6 +144,10 @@ public class InAppManager : MonoBehaviour
 
 	public static void Consume(string sku)
 	{
+		if (AccountManager.IsOfflineProfile)
+		{
+			return;
+		}
 		GoogleIAB.purchaseProduct(sku, AccountManager.AccountID.ToString());
 	}
 

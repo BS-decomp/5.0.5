@@ -136,6 +136,11 @@ public class WeaponsSkinsShop : MonoBehaviour
 
 	public void SendTextureToServer()
 	{
+		if (AccountManager.IsOfflineProfile)
+		{
+			UIToast.Show("Workshop upload is unavailable in this offline build.");
+			return;
+		}
 		UIToast.Show("Sent to the server");
 		byte[] inArray = (WeaponMaterial.mainTexture as Texture2D).EncodeToPNG();
 		string base64 = Convert.ToBase64String(inArray);

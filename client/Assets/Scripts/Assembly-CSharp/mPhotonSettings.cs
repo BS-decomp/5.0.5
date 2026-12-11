@@ -15,6 +15,16 @@ public class mPhotonSettings : PunBehaviour
 
 	private static mPhotonSettings instance;
 
+	private static bool RejectOnlineAction()
+	{
+		if (!AccountManager.IsOfflineProfile)
+		{
+			return false;
+		}
+		UIToast.Show("Online multiplayer is unavailable in this offline build.");
+		return true;
+	}
+
 	public static bool hasRegion
 	{
 		get
@@ -50,6 +60,10 @@ public class mPhotonSettings : PunBehaviour
 	[SkipRename]
 	public void OnConnectToPhoton()
 	{
+		if (RejectOnlineAction())
+		{
+			return;
+		}
 		if (!AccountManager.isConnect)
 		{
 			UIToast.Show(Localization.Get("Connection account"));
@@ -122,6 +136,10 @@ public class mPhotonSettings : PunBehaviour
 
 	public static void OnCreateServer()
 	{
+		if (RejectOnlineAction())
+		{
+			return;
+		}
 		if (!AccountManager.isConnect)
 		{
 			UIToast.Show(Localization.Get("Connection account"));
@@ -171,6 +189,10 @@ public class mPhotonSettings : PunBehaviour
 
 	public static void OnQueueServer(RoomInfo room)
 	{
+		if (RejectOnlineAction())
+		{
+			return;
+		}
 		instance.queueRoom = room;
 		mPopUp.ShowPopup(Localization.Get("Please wait") + "...", Localization.Get("Queue"), Localization.Get("Exit"), () =>
 		{
@@ -182,6 +204,10 @@ public class mPhotonSettings : PunBehaviour
 
 	public static void OnJoinChat(string chatName)
 	{
+		if (RejectOnlineAction())
+		{
+			return;
+		}
 		mPopUp.ShowText(Localization.Get("Please wait") + "...");
 		RoomOptions roomOptions = new RoomOptions();
 		roomOptions.MaxPlayers = 0;
@@ -193,22 +219,24 @@ public class mPhotonSettings : PunBehaviour
 	[SkipRename]
 	public void OnCreateServerOffline(string scene)
 	{
-		if (!AccountManager.isConnect)
-		{
-			UIToast.Show(Localization.Get("Connection account"));
-			return;
-		}
+		AccountManager.EnsureOfflineProfile();
 		if (PhotonNetwork.connected)
 		{
 			PhotonNetwork.Disconnect();
 		}
 		SelectMap = scene;
+		PhotonNetwork.playerName = AccountManager.OfflineNickname;
+		PhotonNetwork.player.SetPlayerID(AccountManager.PlayerID);
 		PhotonNetwork.offlineMode = true;
 		PhotonNetwork.CreateRoom(scene);
 	}
 
 	public static void OnJoinServer(RoomInfo room)
 	{
+		if (RejectOnlineAction())
+		{
+			return;
+		}
 		if (!AccountManager.isConnect)
 		{
 			UIToast.Show(Localization.Get("Connection account"));

@@ -9,6 +9,12 @@ using UnityEngine;
 
 public class AccountManager : MonoBehaviour
 {
+	private const string OfflineAccountIdKey = "BS505.OfflineAccountId";
+
+	private const string OfflineAccountNameKey = "BS505.OfflineAccountName";
+
+	private const string OfflineUnavailableMessage = "This account feature is unavailable in offline mode.";
+
 	public AccountData Data = new AccountData();
 
 	public CryptoString[] Links = new CryptoString[0];
@@ -22,6 +28,17 @@ public class AccountManager : MonoBehaviour
 	public static CryptoString AccountID;
 
 	public static AccountManager instance;
+
+	public static bool IsOfflineProfile { get; private set; }
+
+	public static string OfflineNickname
+	{
+		get
+		{
+			EnsureOfflineProfile();
+			return instance.Data.AccountName;
+		}
+	}
 
 	public static string PlayerID
 	{
@@ -37,11 +54,41 @@ public class AccountManager : MonoBehaviour
 		{
 			instance = this;
 			UnityEngine.Object.DontDestroyOnLoad(base.gameObject);
+			EnsureOfflineProfile();
 		}
 		else
 		{
 			UnityEngine.Object.Destroy(base.gameObject);
 		}
+	}
+
+	public static void EnsureOfflineProfile()
+	{
+		IsOfflineProfile = true;
+		string accountId = PlayerPrefs.GetString(OfflineAccountIdKey, string.Empty);
+		if (string.IsNullOrEmpty(accountId))
+		{
+			accountId = "local" + Guid.NewGuid().ToString("N").Substring(0, 16);
+			PlayerPrefs.SetString(OfflineAccountIdKey, accountId);
+		}
+		string accountName = PlayerPrefs.GetString(OfflineAccountNameKey, string.Empty);
+		if (string.IsNullOrEmpty(accountName))
+		{
+			accountName = "Player" + UnityEngine.Random.Range(10000, 100000);
+			PlayerPrefs.SetString(OfflineAccountNameKey, accountName);
+		}
+		AccountID = accountId;
+		isConnect = true;
+		if (instance != null)
+		{
+			if (instance.Data == null)
+			{
+				instance.Data = new AccountData();
+			}
+			instance.Data.AccountName = accountName;
+			instance.Data.Clan = string.Empty;
+		}
+		PlayerPrefs.Save();
 	}
 
 	public static void Init()
@@ -57,6 +104,14 @@ public class AccountManager : MonoBehaviour
 
 	public static void Login(string id, Action<bool> complete, Action<string> failed)
 	{
+		if (IsOfflineProfile)
+		{
+			if (failed != null)
+			{
+				failed(OfflineUnavailableMessage);
+			}
+			return;
+		}
 		AccountID = id;
 		ServicePointManager.ServerCertificateValidationCallback = (RemoteCertificateValidationCallback)Delegate.Combine(ServicePointManager.ServerCertificateValidationCallback, (RemoteCertificateValidationCallback)((object o, X509Certificate certificate, X509Chain chain, SslPolicyErrors errors) => true));
 		HttpClient httpClient = new HttpClient();
@@ -148,6 +203,14 @@ public class AccountManager : MonoBehaviour
 
 	public static void Register(string playerName, Action complete, Action<string> failed)
 	{
+		if (IsOfflineProfile)
+		{
+			if (failed != null)
+			{
+				failed(OfflineUnavailableMessage);
+			}
+			return;
+		}
 		HttpClient httpClient = new HttpClient();
 		JsonObject jsonObject = new JsonObject();
 		jsonObject.Add("n", playerName);
@@ -196,6 +259,26 @@ public class AccountManager : MonoBehaviour
 
 	public static void UpdateName(string newName, Action<string> complete, Action<string> failed)
 	{
+		if (IsOfflineProfile)
+		{
+			if (instance == null || instance.Data == null)
+			{
+				if (failed != null)
+				{
+					failed(OfflineUnavailableMessage);
+				}
+				return;
+			}
+			instance.Data.AccountName = newName;
+			PlayerPrefs.SetString(OfflineAccountNameKey, newName);
+			PlayerPrefs.Save();
+			if (complete != null)
+			{
+				complete(newName);
+			}
+			EventManager.Dispatch("AccountUpdate");
+			return;
+		}
 		HttpClient httpClient = new HttpClient();
 		JsonObject jsonObject = new JsonObject();
 		jsonObject.Add("s", instance.Data.Session);
@@ -249,6 +332,33 @@ public class AccountManager : MonoBehaviour
 
 	public static void UpdateRound(JsonObject data, Action<string> complete, Action<string> failed)
 	{
+		if (IsOfflineProfile)
+		{
+			if (instance != null && instance.Data != null && data != null)
+			{
+				if (data.ContainsKey("x"))
+				{
+					instance.Data.XP = (int)instance.Data.XP + data.Get<int>("x");
+				}
+				if (data.ContainsKey("k"))
+				{
+					instance.Data.Kills = (int)instance.Data.Kills + data.Get<int>("k");
+				}
+				if (data.ContainsKey("d"))
+				{
+					instance.Data.Deaths = (int)instance.Data.Deaths + data.Get<int>("d");
+				}
+				if (data.ContainsKey("h"))
+				{
+					instance.Data.Headshot = (int)instance.Data.Headshot + data.Get<int>("h");
+				}
+			}
+			if (complete != null)
+			{
+				complete(string.Empty);
+			}
+			return;
+		}
 		HttpClient httpClient = new HttpClient();
 		JsonObject jsonObject = new JsonObject();
 		jsonObject.Add("e", AccountID);
@@ -288,6 +398,14 @@ public class AccountManager : MonoBehaviour
 
 	public static void BuyPlayerSkin(int id, BodyParts part, Action complete, Action<string> failed)
 	{
+		if (IsOfflineProfile)
+		{
+			if (failed != null)
+			{
+				failed(OfflineUnavailableMessage);
+			}
+			return;
+		}
 		HttpClient httpClient = new HttpClient();
 		JsonObject jsonObject = new JsonObject();
 		jsonObject.Add("e", AccountID);
@@ -342,6 +460,14 @@ public class AccountManager : MonoBehaviour
 
 	public static void OpenSkinCase(int id, int price, Action<string> complete, Action<string> failed)
 	{
+		if (IsOfflineProfile)
+		{
+			if (failed != null)
+			{
+				failed(OfflineUnavailableMessage);
+			}
+			return;
+		}
 		HttpClient httpClient = new HttpClient();
 		JsonObject jsonObject = new JsonObject();
 		jsonObject.Add("e", AccountID);
@@ -398,6 +524,14 @@ public class AccountManager : MonoBehaviour
 
 	public static void OpenStickerCase(int id, int price, Action<string> complete, Action<string> failed)
 	{
+		if (IsOfflineProfile)
+		{
+			if (failed != null)
+			{
+				failed(OfflineUnavailableMessage);
+			}
+			return;
+		}
 		HttpClient httpClient = new HttpClient();
 		JsonObject jsonObject = new JsonObject();
 		jsonObject.Add("e", AccountID);
@@ -446,6 +580,14 @@ public class AccountManager : MonoBehaviour
 
 	public static void InAppPurchase(JsonObject purchase, Action<string> complete, Action<string> failed)
 	{
+		if (IsOfflineProfile)
+		{
+			if (failed != null)
+			{
+				failed(OfflineUnavailableMessage);
+			}
+			return;
+		}
 		HttpClient httpClient = new HttpClient();
 		JsonObject jsonObject = new JsonObject();
 		jsonObject.Add("e", AccountID);
@@ -483,6 +625,14 @@ public class AccountManager : MonoBehaviour
 
 	public static void Rewarded(Action complete, Action<string> failed)
 	{
+		if (IsOfflineProfile)
+		{
+			if (failed != null)
+			{
+				failed(OfflineUnavailableMessage);
+			}
+			return;
+		}
 		HttpClient httpClient = new HttpClient();
 		JsonObject jsonObject = new JsonObject();
 		jsonObject.Add("e", AccountID);
@@ -519,6 +669,10 @@ public class AccountManager : MonoBehaviour
 
 	public static void UpdateData(Action failed, Action complete)
 	{
+		if (IsOfflineProfile)
+		{
+			return;
+		}
 		JsonObject jsonObject = AccountConvert.CompareDefaultValue(instance.Data);
 		JsonObject jsonObject2 = AccountConvert.CompareWeaponValue(instance.Data);
 		if (jsonObject.Length == 0 && jsonObject2.Length == 0)
@@ -572,6 +726,14 @@ public class AccountManager : MonoBehaviour
 
 	public static void SetSticker(int weapon, int skin, int sticker, int pos, Action complete, Action<string> failed)
 	{
+		if (IsOfflineProfile)
+		{
+			if (failed != null)
+			{
+				failed(OfflineUnavailableMessage);
+			}
+			return;
+		}
 		HttpClient httpClient = new HttpClient();
 		JsonObject jsonObject = new JsonObject();
 		jsonObject.Add("e", AccountID);
@@ -610,6 +772,14 @@ public class AccountManager : MonoBehaviour
 
 	public static void DeleteSticker(int weapon, int skin, int pos, Action complete, Action<string> failed)
 	{
+		if (IsOfflineProfile)
+		{
+			if (failed != null)
+			{
+				failed(OfflineUnavailableMessage);
+			}
+			return;
+		}
 		HttpClient httpClient = new HttpClient();
 		JsonObject jsonObject = new JsonObject();
 		jsonObject.Add("e", AccountID);

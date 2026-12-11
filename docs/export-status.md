@@ -275,3 +275,18 @@ tail -n 160 "$HOME/.config/unity3d/byvlal/vlalStrike 5.0.5/bs505-diag.log"
 -> after timestamp fallback: missing view ID field (key 7) at NetworkingPeer.DoInstantiate
 -> later direct MainTutorial editor start; GetGameMode and GenerateEncryptKey null-room exceptions
 ```
+
+## E12 — persistent offline account profile (probable; runtime not yet verified)
+
+`AccountManager.Awake` now creates a device-local profile the first time the game starts:
+it generates an ID and a `Player` + five-digit nickname, stores them under
+`BS505.OfflineAccountId` and `BS505.OfflineAccountName` in Unity `PlayerPrefs`, and reuses
+them on later launches. The local profile sets `AccountManager.isConnect`, so `mAccount`
+skips Google Sign-In; tutorial and offline-server entry assign the same nickname and ID to
+the local Photon player. Offline account edits and match-stat updates stay in local account
+data. HTTP calls, reports, workshop uploads, purchases, and online Photon actions are blocked for
+this profile so its generated ID is not treated as a real server account.
+
+This source change has passed `git diff --check` only. It has not yet been imported,
+compiled, or exercised in Unity; persistence and the full menu flow remain `unknown` until
+a fresh run verifies the same nickname/ID after restart and starts tutorial/offline play.

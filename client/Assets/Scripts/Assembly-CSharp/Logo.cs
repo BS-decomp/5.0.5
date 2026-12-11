@@ -244,7 +244,10 @@ public class Logo : PunBehaviour
 
 	private void LoadTutorial()
 	{
+		AccountManager.EnsureOfflineProfile();
 		PhotonClassesManager.Add(this);
+		PhotonNetwork.playerName = AccountManager.OfflineNickname;
+		PhotonNetwork.player.SetPlayerID(AccountManager.PlayerID);
 		PhotonNetwork.offlineMode = true;
 		PhotonNetwork.CreateRoom(Utils.XOR("W+QIOqILgYM="));
 	}

@@ -8,6 +8,10 @@ public class mAccount : MonoBehaviour
 
 	private void Start()
 	{
+		if (AccountManager.IsOfflineProfile)
+		{
+			return;
+		}
 		if ((bool)AccountManager.isConnect)
 		{
 			return;
