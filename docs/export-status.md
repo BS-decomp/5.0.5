@@ -257,18 +257,21 @@ that run had a null Photon room and produced `GetGameMode`/`GenerateEncryptKey`
 exceptions. These are two distinct cases: the direct-scene errors do not establish that
 Photon's offline room creation is broken.
 
-The legacy Photon sources contain an in-memory offline room and local instantiate path;
-network server connection is disabled in this decompilation. The startup failure points
-to incomplete offline instantiate metadata. `NetworkingPeer.DoInstantiate` now uses the
-local Photon timestamp when the timestamp field is absent in offline mode, while keeping
-missing online metadata as an error. This is a targeted probable fix; it has not yet been
-reproduced after the change or verified in a player build. The separate direct-scene test
-still needs a room/bootstrap before gameplay `Awake` callbacks.
+The legacy Photon sources contain an in-memory offline room, but the first workaround
+only substituted the absent timestamp. A fresh normal tutorial boot at 14:45 then passed
+that read and failed at the next required field, view ID (key 7), proving that the offline
+instantiate has multiple missing event fields. The offline branch now bypasses the
+serialized Photon event and clones the local Resources prefab directly, assigning the
+allocated `PhotonView` IDs and instantiation data. Online instantiation retains the original
+Photon event path. This is a probable fix based on the observed failure; the new local path
+has not yet been reproduced successfully or verified in a player build. The separate
+direct-scene test still needs a room/bootstrap before gameplay `Awake` callbacks.
 
 Evidence command:
 
 ```text
 tail -n 160 "$HOME/.config/unity3d/byvlal/vlalStrike 5.0.5/bs505-diag.log"
 -> Logo -> MainTutorial; NetworkingPeer.DoInstantiate / GameManager.Start NullReferenceException
+-> after timestamp fallback: missing view ID field (key 7) at NetworkingPeer.DoInstantiate
 -> later direct MainTutorial editor start; GetGameMode and GenerateEncryptKey null-room exceptions
 ```

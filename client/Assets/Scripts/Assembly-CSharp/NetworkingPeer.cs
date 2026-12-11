@@ -2314,25 +2314,7 @@ internal class NetworkingPeer : LoadBalancingPeer, IPhotonPeerListener
 			return null;
 		}
 		string text = (string)evData[(byte)0];
-		object timestampValue = evData[(byte)6];
-		int timestamp;
-		if (timestampValue is int)
-		{
-			timestamp = (int)timestampValue;
-		}
-		else if (PhotonNetwork.offlineMode)
-		{
-			// Offline mode still uses the shared instantiate path, but no Photon server
-			// is available to provide/normalize the event timestamp. Use the local clock
-			// so a missing timestamp does not abort creation of the local player.
-			timestamp = PhotonNetwork.ServerTimestamp;
-			Debug.LogWarning("Photon offline instantiate had no timestamp; using the local timestamp.");
-		}
-		else
-		{
-			Debug.LogError("PhotonNetwork.Instantiate failed: the online instantiate event has no valid timestamp.");
-			return null;
-		}
+		int timestamp = (int)evData[(byte)6];
 		int num = (int)evData[(byte)7];
 		Vector3 position = ((!evData.ContainsKey((byte)1)) ? Vector3.zero : ((Vector3)evData[(byte)1]));
 		Quaternion rotation = Quaternion.identity;
@@ -2419,6 +2401,83 @@ internal class NetworkingPeer : LoadBalancingPeer, IPhotonPeerListener
 		RemoveInstantiationData(num);
 		gameObject2.SendMessage(OnPhotonInstantiateString, new PhotonMessageInfo(photonPlayer, timestamp, null), SendMessageOptions.DontRequireReceiver);
 		return gameObject2;
+	}
+
+	internal GameObject DoInstantiateOffline(string prefabName, Vector3 position, Quaternion rotation, byte group, int[] viewIDs, object[] data, GameObject resourceGameObject)
+	{
+		if (resourceGameObject == null || viewIDs == null || viewIDs.Length == 0)
+		{
+			Debug.LogError("Photon offline instantiate failed: prefab or view IDs are missing for " + prefabName + ".");
+			return null;
+		}
+		int instantiationId = viewIDs[0];
+		int timestamp = PhotonNetwork.ServerTimestamp;
+		GameObject instance;
+		if (ObjectPool != null)
+		{
+			instance = ObjectPool.Instantiate(prefabName, position, rotation);
+			if (instance == null)
+			{
+				Debug.LogError("Photon offline prefab pool returned null for " + prefabName + ".");
+				return null;
+			}
+			PhotonView[] pooledViews = instance.GetPhotonViewsInChildren();
+			if (pooledViews.Length != viewIDs.Length)
+			{
+				throw new Exception("Error in offline instantiation! The prefab's PhotonView count is not the same as the allocated view ID count.");
+			}
+			for (int i = 0; i < pooledViews.Length; i++)
+			{
+				pooledViews[i].didAwake = false;
+				pooledViews[i].viewID = 0;
+				pooledViews[i].prefix = currentLevelPrefix;
+				pooledViews[i].instantiationId = instantiationId;
+				pooledViews[i].isRuntimeInstantiated = true;
+				pooledViews[i].instantiationDataField = data;
+				pooledViews[i].group = group;
+				pooledViews[i].didAwake = true;
+				pooledViews[i].viewID = viewIDs[i];
+			}
+		}
+		else
+		{
+			PhotonView[] sourceViews = resourceGameObject.GetPhotonViewsInChildren();
+			if (sourceViews.Length != viewIDs.Length)
+			{
+				throw new Exception("Error in offline instantiation! The prefab's PhotonView count is not the same as the allocated view ID count.");
+			}
+			for (int i = 0; i < sourceViews.Length; i++)
+			{
+				sourceViews[i].didAwake = false;
+				sourceViews[i].viewID = 0;
+				sourceViews[i].prefix = currentLevelPrefix;
+				sourceViews[i].instantiationId = instantiationId;
+				sourceViews[i].isRuntimeInstantiated = true;
+				sourceViews[i].instantiationDataField = data;
+				sourceViews[i].group = group;
+				sourceViews[i].didAwake = true;
+				sourceViews[i].viewID = viewIDs[i];
+			}
+			StoreInstantiationData(instantiationId, data);
+			try
+			{
+				instance = (GameObject)UnityEngine.Object.Instantiate(resourceGameObject, position, rotation);
+			}
+			finally
+			{
+				for (int j = 0; j < sourceViews.Length; j++)
+				{
+					sourceViews[j].viewID = 0;
+					sourceViews[j].prefix = -1;
+					sourceViews[j].prefixBackup = -1;
+					sourceViews[j].instantiationId = -1;
+					sourceViews[j].isRuntimeInstantiated = false;
+				}
+				RemoveInstantiationData(instantiationId);
+			}
+		}
+		instance.SendMessage(OnPhotonInstantiateString, new PhotonMessageInfo(LocalPlayer, timestamp, null), SendMessageOptions.DontRequireReceiver);
+		return instance;
 	}
 
 	private void StoreInstantiationData(int instantiationId, object[] instantiationData)

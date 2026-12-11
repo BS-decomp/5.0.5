@@ -1390,6 +1390,10 @@ public static class PhotonNetwork
 		{
 			array[i] = AllocateViewID(player.ID);
 		}
+		if (offlineMode)
+		{
+			return networkingPeer.DoInstantiateOffline(prefabName, position, rotation, group, array, data, value);
+		}
 		Hashtable evData = networkingPeer.SendInstantiate(prefabName, position, rotation, group, array, data, false);
 		return networkingPeer.DoInstantiate(evData, networkingPeer.LocalPlayer, value);
 	}
